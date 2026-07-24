@@ -1,0 +1,79 @@
+{% extends "rahmen.html" %}
+{% block inhalt %}
+
+<div class="kacheln">
+  <div class="kachel"><div class="k-titel">Beobachtet</div>
+    <div class="k-wert">{{ zaehler.wikifolios }} wikifolio{{ '' if zaehler.wikifolios == 1 else 's' }}</div></div>
+  <div class="kachel"><div class="k-titel">Neue Trades</div>
+    <div class="k-wert {{ 'gruen' if zaehler.neu }}">{{ zaehler.neu }}</div></div>
+  <div class="kachel"><div class="k-titel">Trades diese Woche</div>
+    <div class="k-wert">{{ zaehler.woche }}</div></div>
+  <div class="kachel"><div class="k-titel">Letzter Trade</div>
+    <div class="k-wert klein-wert">{{ zaehler.letzter.z|zeit if zaehler.letzter else '—' }}</div></div>
+</div>
+
+<div class="karte">
+  <h2>Trades
+    <span class="zahl">{{ 'alle' if filter.tage == 0 else 'letzte %d Tage'|format(filter.tage) }}</span>
+    {% if zaehler.neu %}<button class="btn-leer klein" id="btn-gesehen">Neu-Markierungen löschen</button>{% endif %}
+  </h2>
+
+  <form class="filter" method="get">
+    <select name="wikifolio" onchange="this.form.submit()">
+      <option value="">Alle wikifolios</option>
+      {% for w in wikifolios %}
+        <option value="{{ w.id }}" {{ 'selected' if filter.wikifolio == w.id }}>{{ w.name }}</option>
+      {% endfor %}
+    </select>
+    <select name="richtung" onchange="this.form.submit()">
+      <option value="">Kauf und Verkauf</option>
+      <option value="Kauf" {{ 'selected' if filter.richtung == 'Kauf' }}>Nur Käufe</option>
+      <option value="Verkauf" {{ 'selected' if filter.richtung == 'Verkauf' }}>Nur Verkäufe</option>
+    </select>
+    <select name="tage" onchange="this.form.submit()">
+      {% for t, beschriftung in [(1, 'Heute'), (7, 'Letzte 7 Tage'), (30, 'Letzte 30 Tage'), (365, 'Letztes Jahr'), (0, 'Alles')] %}
+        <option value="{{ t }}" {{ 'selected' if filter.tage == t }}>{{ beschriftung }}</option>
+      {% endfor %}
+    </select>
+    <input type="text" name="suche" value="{{ filter.suche }}" placeholder="Aktie oder ISIN suchen…">
+    <button class="btn-leer" type="submit">Suchen</button>
+  </form>
+
+  {% if trades %}
+  <div class="tabelle-rollen">
+  <table>
+    <thead><tr>
+      <th>Zeitpunkt</th><th>wikifolio</th><th>Art</th><th>Wertpapier</th>
+      <th class="rechts">Stück</th><th class="rechts">Kurs</th><th class="rechts">Anteil danach</th>
+    </tr></thead>
+    <tbody>
+      {% for t in trades %}
+      <tr class="{{ 'neu' if t.ist_neu }}">
+        <td>{{ t.zeitpunkt|zeit if t.zeitpunkt else t.zuerst_gesehen|zeit }}
+          {% if t.ist_neu %}<span class="marke">NEU</span>{% endif %}</td>
+        <td><div class="wf-name">{{ t.wf_name }}</div><div class="wf-sym">{{ t.wf_symbol }}</div></td>
+        <td class="{{ 'kauf' if t.richtung == 'Kauf' else ('verkauf' if t.richtung == 'Verkauf' else '') }}">
+          {{ t.richtung or '?' }}</td>
+        <td><div class="wf-name">{{ t.wertpapier }}</div>
+          {% if t.isin %}<div class="wf-sym">{{ t.isin }}</div>{% endif %}</td>
+        <td class="rechts">{{ t.stueck|zahl(0) }}</td>
+        <td class="rechts">{{ t.kurs|zahl }}</td>
+        <td class="rechts">{{ t.anteil_danach|prozent }}</td>
+      </tr>
+      {% endfor %}
+    </tbody>
+  </table>
+  </div>
+  {% else %}
+  <div class="leer">
+    {% if not wikifolios %}
+      Noch keine wikifolios eingetragen.
+      <a href="{{ url_for('seite_einstellungen') }}">Jetzt eintragen</a>
+    {% else %}
+      Keine Trades in diesem Zeitraum. Über „Jetzt prüfen“ oben rechts holst du die neuesten.
+    {% endif %}
+  </div>
+  {% endif %}
+</div>
+
+{% endblock %}

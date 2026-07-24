@@ -1,0 +1,70 @@
+{% extends "rahmen.html" %}
+{% block inhalt %}
+
+<div class="karte">
+  <h2>Beobachtete wikifolios <span class="zahl">{{ wikifolios|length }}</span></h2>
+  {% if wikifolios %}
+  <div class="tabelle-rollen">
+  <table>
+    <thead><tr>
+      <th>wikifolio</th><th class="rechts">Kurs (Geld)</th><th class="rechts">Kurs (Brief)</th>
+      <th class="rechts">Trades 30 Tage</th><th class="rechts">Stand</th><th></th>
+    </tr></thead>
+    <tbody>
+      {% for w in wikifolios %}
+      {% set k = kurse.get(w.id) %}
+      <tr class="{{ 'gewaehlt' if w.id == gewaehlt }}">
+        <td><div class="wf-name">{{ w.name }}</div>
+            <div class="wf-sym">{{ w.symbol }}{% if w.trader %} · {{ w.trader }}{% endif %}</div></td>
+        <td class="rechts">{{ (k.geld if k else None)|zahl }} {{ (k.waehrung if k else '') or '' }}</td>
+        <td class="rechts">{{ (k.brief if k else None)|zahl }} {{ (k.waehrung if k else '') or '' }}</td>
+        <td class="rechts">{{ trades_anzahl.get(w.id, 0) }}</td>
+        <td class="rechts klein-text">{{ (k.stand if k else None)|zeit }}</td>
+        <td class="rechts">
+          <a class="btn-leer klein" href="{{ url_for('seite_portfolios', wikifolio=w.id) }}">Positionen</a>
+          <a class="btn-leer klein" target="_blank" rel="noopener"
+             href="https://www.wikifolio.com/de/de/w/{{ w.symbol }}">bei wikifolio</a>
+        </td>
+      </tr>
+      {% endfor %}
+    </tbody>
+  </table>
+  </div>
+  {% else %}
+  <div class="leer">Noch keine wikifolios eingetragen.
+    <a href="{{ url_for('seite_einstellungen') }}">Jetzt eintragen</a></div>
+  {% endif %}
+</div>
+
+{% if gewaehlt %}
+{% set gewaehltes = (wikifolios | selectattr('id', 'equalto', gewaehlt) | list | first) %}
+<div class="karte">
+  <h2>Aktuelle Positionen — {{ gewaehltes.name if gewaehltes else '' }}
+    <span class="zahl">{{ gewaehltes.symbol if gewaehltes else '' }}</span></h2>
+  {% if positionen %}
+  <div class="tabelle-rollen">
+  <table>
+    <thead><tr><th>Wertpapier</th><th class="rechts">Anteil</th><th class="balken-spalte"></th>
+      <th class="rechts">Kurs</th><th class="rechts">Gewinn/Verlust</th></tr></thead>
+    <tbody>
+      {% for p in positionen %}
+      <tr>
+        <td><div class="wf-name">{{ p.name }}</div>
+          {% if p.isin %}<div class="wf-sym">{{ p.isin }}</div>{% endif %}</td>
+        <td class="rechts">{{ p.anteil|prozent }}</td>
+        <td><div class="balken"><i style="width: {{ [(p.anteil or 0), 100]|min }}%"></i></div></td>
+        <td class="rechts">{{ p.kurs|zahl }}</td>
+        <td class="rechts {{ 'plus' if (p.gewinn or 0) > 0 else ('minus' if (p.gewinn or 0) < 0 else '') }}">
+          {{ p.gewinn|prozent }}</td>
+      </tr>
+      {% endfor %}
+    </tbody>
+  </table>
+  </div>
+  {% else %}
+  <div class="leer">Noch keine Positionen geholt. Dafür ist eine Anmeldung bei wikifolio nötig.</div>
+  {% endif %}
+</div>
+{% endif %}
+
+{% endblock %}

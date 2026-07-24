@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>wikifolio-Tracker</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='stil.css') }}">
+</head>
+<body>
+
+<header>
+  <div class="logo">wikifolio<span>·</span>Tracker</div>
+  <div class="stand">
+    <span id="anmelde-lampe" class="punkt grau" title="wird geprüft…"></span>
+    <span id="anmelde-text">Anmeldung wird geprüft…</span>
+    <span class="trenner">·</span>
+    <span>Zuletzt geprüft:
+      {% if kopf.letzter_lauf %}{{ kopf.letzter_lauf.zeitpunkt|zeit }}{% else %}noch nie{% endif %}
+    </span>
+    <button class="btn-leer klein" id="btn-pruefen">Jetzt prüfen</button>
+  </div>
+</header>
+
+<main>
+  {% if request.args.get('meldung') %}
+    <div class="hinweis {{ 'gut' if request.args.get('ok') == '1' else 'schlecht' }}">
+      {{ request.args.get('meldung') }}
+    </div>
+  {% endif %}
+
+  <div id="anmelde-warnung" class="hinweis schlecht versteckt">
+    <strong>Nicht bei wikifolio angemeldet.</strong>
+    Ohne Anmeldung zeigt wikifolio keine Trades — nur Kurse.
+    <button class="btn" id="btn-anmelden">Jetzt bei wikifolio anmelden</button>
+    <div class="klein-text">Es öffnet sich ein Browserfenster. Du tippst dort selbst —
+      die App speichert dein Passwort nicht.</div>
+  </div>
+
+  <div class="tabs">
+    <a class="tab {{ 'aktiv' if seite == 'trades' }}" href="{{ url_for('seite_trades') }}">Trades</a>
+    <a class="tab {{ 'aktiv' if seite == 'portfolios' }}" href="{{ url_for('seite_portfolios') }}">Portfolios</a>
+    <a class="tab {{ 'aktiv' if seite == 'einstellungen' }}" href="{{ url_for('seite_einstellungen') }}">Einstellungen</a>
+  </div>
+
+  {% block inhalt %}{% endblock %}
+</main>
+
+<div class="fuss">
+  läuft lokal auf diesem Mac · Trades zeigt wikifolio verzögert, nicht in Echtzeit
+</div>
+
+<script src="{{ url_for('static', filename='tracker.js') }}"></script>
+</body>
+</html>

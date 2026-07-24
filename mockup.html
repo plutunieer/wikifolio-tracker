@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>wikifolio-Tracker — Mockup</title>
+<style>
+  :root{
+    --gruen:#95C11F; --gruen-d:#7ea31a; --dunkel:#333; --grau:#6b7280;
+    --linie:#e5e7eb; --bg:#f4f5f7; --rot:#d92d20; --karte:#fff;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;font-family:-apple-system,"Helvetica Neue",Arial,sans-serif;background:var(--bg);color:var(--dunkel);font-size:15px}
+  .mock-hinweis{background:#fff8e1;border-bottom:1px solid #f0d98a;padding:8px 20px;font-size:13px;color:#7a5c00;text-align:center}
+  header{background:var(--dunkel);color:#fff;padding:14px 20px;display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+  header .logo{font-weight:700;font-size:19px}
+  header .logo span{color:var(--gruen)}
+  header .stand{margin-left:auto;font-size:13px;color:#c8c8c8;display:flex;align-items:center;gap:10px}
+  .punkt{width:8px;height:8px;border-radius:50%;background:var(--gruen);display:inline-block}
+  button{font:inherit;cursor:pointer;border-radius:6px;border:1px solid transparent;padding:8px 14px}
+  .btn{background:var(--gruen);color:#fff;font-weight:600}
+  .btn:hover{background:var(--gruen-d)}
+  .btn-leer{background:#fff;border-color:var(--linie);color:var(--dunkel)}
+  .btn-leer:hover{background:#f7f7f7}
+  main{max-width:1180px;margin:0 auto;padding:20px}
+  .tabs{display:flex;gap:6px;margin-bottom:18px;border-bottom:1px solid var(--linie)}
+  .tab{padding:10px 16px;border:0;background:none;color:var(--grau);font-weight:600;border-bottom:3px solid transparent;border-radius:0}
+  .tab.aktiv{color:var(--dunkel);border-bottom-color:var(--gruen)}
+  .karte{background:var(--karte);border:1px solid var(--linie);border-radius:10px;margin-bottom:18px}
+  .karte h2{margin:0;padding:14px 18px;font-size:16px;border-bottom:1px solid var(--linie);display:flex;align-items:center;gap:10px}
+  .karte h2 .zahl{background:var(--bg);color:var(--grau);font-size:12px;padding:2px 8px;border-radius:20px;font-weight:600}
+  .inhalt{padding:18px}
+  .kacheln{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:14px;margin-bottom:18px}
+  .kachel{background:var(--karte);border:1px solid var(--linie);border-radius:10px;padding:14px 16px}
+  .kachel .k-titel{font-size:12px;color:var(--grau);text-transform:uppercase;letter-spacing:.4px}
+  .kachel .k-wert{font-size:26px;font-weight:700;margin-top:6px}
+  table{width:100%;border-collapse:collapse}
+  th{text-align:left;font-size:12px;color:var(--grau);text-transform:uppercase;letter-spacing:.4px;padding:10px 14px;border-bottom:1px solid var(--linie);white-space:nowrap}
+  td{padding:12px 14px;border-bottom:1px solid #f1f2f4;vertical-align:middle}
+  tbody tr:last-child td{border-bottom:0}
+  tbody tr.neu{background:#f6fbe9}
+  .marke{display:inline-block;font-size:11px;font-weight:700;padding:2px 7px;border-radius:4px;background:var(--gruen);color:#fff;margin-left:6px}
+  .kauf{color:var(--gruen-d);font-weight:700}
+  .verkauf{color:var(--rot);font-weight:700}
+  .plus{color:var(--gruen-d);font-weight:600}
+  .minus{color:var(--rot);font-weight:600}
+  .wf-name{font-weight:600}
+  .wf-sym{font-size:12px;color:var(--grau);font-family:ui-monospace,Menlo,monospace}
+  .rechts{text-align:right}
+  .filter{display:flex;gap:10px;flex-wrap:wrap;padding:14px 18px;border-bottom:1px solid var(--linie);align-items:center}
+  select,input[type=text],input[type=password],input[type=email]{font:inherit;padding:7px 10px;border:1px solid var(--linie);border-radius:6px;background:#fff}
+  .balken{height:8px;background:var(--bg);border-radius:4px;overflow:hidden;min-width:70px}
+  .balken i{display:block;height:100%;background:var(--gruen)}
+  .leer{padding:34px;text-align:center;color:var(--grau)}
+  .zeile{display:flex;align-items:center;justify-content:space-between;padding:12px 18px;border-bottom:1px solid #f1f2f4;gap:12px;flex-wrap:wrap}
+  .zeile:last-child{border-bottom:0}
+  .hilfe{font-size:13px;color:var(--grau);margin-top:6px}
+  .seite{display:none}
+  .seite.aktiv{display:block}
+  .fuss{color:var(--grau);font-size:12px;text-align:center;padding:22px}
+  .warn{background:#fef3f2;border:1px solid #fecdc9;color:#912018;padding:10px 14px;border-radius:8px;font-size:13px;margin-bottom:14px}
+  @media(max-width:700px){ .verstecken{display:none} }
+</style>
+</head>
+<body>
+
+<div class="mock-hinweis">Mockup — alle Zahlen sind erfunden. Die Knöpfe schalten nur zwischen den Ansichten um.</div>
+
+<header>
+  <div class="logo">wikifolio<span>·</span>Tracker</div>
+  <div class="stand"><span class="punkt"></span> Zuletzt geprüft: heute 14:32 Uhr &nbsp;<button class="btn-leer" style="padding:5px 10px;font-size:13px">Jetzt prüfen</button></div>
+</header>
+
+<main>
+  <div class="tabs">
+    <button class="tab aktiv" onclick="zeig('trades',this)">Trades</button>
+    <button class="tab" onclick="zeig('portfolio',this)">Portfolios</button>
+    <button class="tab" onclick="zeig('einst',this)">Einstellungen</button>
+  </div>
+
+  <!-- ================= TRADES ================= -->
+  <section id="trades" class="seite aktiv">
+    <div class="kacheln">
+      <div class="kachel"><div class="k-titel">Beobachtet</div><div class="k-wert">4 wikifolios</div></div>
+      <div class="kachel"><div class="k-titel">Neue Trades heute</div><div class="k-wert" style="color:var(--gruen-d)">3</div></div>
+      <div class="kachel"><div class="k-titel">Trades diese Woche</div><div class="k-wert">17</div></div>
+      <div class="kachel"><div class="k-titel">Letzter Trade</div><div class="k-wert" style="font-size:19px">vor 22 Min.</div></div>
+    </div>
+
+    <div class="karte">
+      <h2>Trades <span class="zahl">letzte 30 Tage</span></h2>
+      <div class="filter">
+        <select><option>Alle wikifolios</option><option>Alpha Capital</option><option>Dividenden Deutschland</option><option>Momentum Tech</option><option>Value Europa</option></select>
+        <select><option>Kauf und Verkauf</option><option>Nur Käufe</option><option>Nur Verkäufe</option></select>
+        <select><option>Letzte 30 Tage</option><option>Heute</option><option>Letzte 7 Tage</option><option>Alles</option></select>
+        <input type="text" placeholder="Aktie suchen…" style="flex:1;min-width:150px">
+        <button class="btn-leer">Als CSV speichern</button>
+      </div>
+      <table>
+        <thead><tr>
+          <th>Zeitpunkt</th><th>wikifolio</th><th>Art</th><th>Wertpapier</th>
+          <th class="rechts verstecken">Stück</th><th class="rechts">Kurs</th>
+          <th class="rechts verstecken">Wert</th><th class="rechts">Anteil danach</th>
+        </tr></thead>
+        <tbody>
+          <tr class="neu">
+            <td>24.07. 14:10 <span class="marke">NEU</span></td>
+            <td><div class="wf-name">Momentum Tech</div><div class="wf-sym">wfmomtech1</div></td>
+            <td class="kauf">Kauf</td>
+            <td><div class="wf-name">ASML Holding</div><div class="wf-sym">NL0010273215</div></td>
+            <td class="rechts verstecken">12</td><td class="rechts">712,40 €</td>
+            <td class="rechts verstecken">8.548 €</td>
+            <td class="rechts">6,1 %</td>
+          </tr>
+          <tr class="neu">
+            <td>24.07. 11:47 <span class="marke">NEU</span></td>
+            <td><div class="wf-name">Alpha Capital</div><div class="wf-sym">wfcapitala</div></td>
+            <td class="verkauf">Verkauf</td>
+            <td><div class="wf-name">Rheinmetall</div><div class="wf-sym">DE0007030009</div></td>
+            <td class="rechts verstecken">40</td><td class="rechts">1.588,00 €</td>
+            <td class="rechts verstecken">63.520 €</td>
+            <td class="rechts">0,0 %</td>
+          </tr>
+          <tr class="neu">
+            <td>24.07. 09:32 <span class="marke">NEU</span></td>
+            <td><div class="wf-name">Value Europa</div><div class="wf-sym">wfvaleuro1</div></td>
+            <td class="kauf">Kauf</td>
+            <td><div class="wf-name">Münchener Rück</div><div class="wf-sym">DE0008430026</div></td>
+            <td class="rechts verstecken">25</td><td class="rechts">521,80 €</td>
+            <td class="rechts verstecken">13.045 €</td>
+            <td class="rechts">4,4 %</td>
+          </tr>
+          <tr>
+            <td>23.07. 16:55</td>
+            <td><div class="wf-name">Dividenden Deutschland</div><div class="wf-sym">wfdivde001</div></td>
+            <td class="kauf">Kauf</td>
+            <td><div class="wf-name">Allianz</div><div class="wf-sym">DE0008404005</div></td>
+            <td class="rechts verstecken">30</td><td class="rechts">352,10 €</td>
+            <td class="rechts verstecken">10.563 €</td>
+            <td class="rechts">7,8 %</td>
+          </tr>
+          <tr>
+            <td>23.07. 10:12</td>
+            <td><div class="wf-name">Momentum Tech</div><div class="wf-sym">wfmomtech1</div></td>
+            <td class="verkauf">Verkauf</td>
+            <td><div class="wf-name">Nvidia</div><div class="wf-sym">US67066G1040</div></td>
+            <td class="rechts verstecken">55</td><td class="rechts">168,90 €</td>
+            <td class="rechts verstecken">9.290 €</td>
+            <td class="rechts">3,2 %</td>
+          </tr>
+          <tr>
+            <td>22.07. 15:03</td>
+            <td><div class="wf-name">Alpha Capital</div><div class="wf-sym">wfcapitala</div></td>
+            <td class="kauf">Kauf</td>
+            <td><div class="wf-name">SAP</div><div class="wf-sym">DE0007164600</div></td>
+            <td class="rechts verstecken">120</td><td class="rechts">241,55 €</td>
+            <td class="rechts verstecken">28.986 €</td>
+            <td class="rechts">9,3 %</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- ================= PORTFOLIO ================= -->
+  <section id="portfolio" class="seite">
+    <div class="karte">
+      <h2>Beobachtete wikifolios <span class="zahl">4</span></h2>
+      <table>
+        <thead><tr>
+          <th>wikifolio</th><th class="rechts">Kurs</th><th class="rechts">1 Monat</th>
+          <th class="rechts verstecken">1 Jahr</th><th class="rechts verstecken">Seit Start</th>
+          <th class="rechts verstecken">Investiert</th><th class="rechts">Trades 30 T.</th>
+        </tr></thead>
+        <tbody>
+          <tr>
+            <td><div class="wf-name">Alpha Capital</div><div class="wf-sym">wfcapitala · Michael Bichlmeier</div></td>
+            <td class="rechts">284,60 €</td><td class="rechts plus">+4,2 %</td>
+            <td class="rechts plus verstecken">+31,8 %</td><td class="rechts plus verstecken">+184,6 %</td>
+            <td class="rechts verstecken">12,4 Mio. €</td><td class="rechts">6</td>
+          </tr>
+          <tr>
+            <td><div class="wf-name">Momentum Tech</div><div class="wf-sym">wfmomtech1 · T. Berger</div></td>
+            <td class="rechts">162,15 €</td><td class="rechts minus">−2,7 %</td>
+            <td class="rechts plus verstecken">+48,1 %</td><td class="rechts plus verstecken">+62,2 %</td>
+            <td class="rechts verstecken">3,1 Mio. €</td><td class="rechts">8</td>
+          </tr>
+          <tr>
+            <td><div class="wf-name">Dividenden Deutschland</div><div class="wf-sym">wfdivde001 · S. Kaufmann</div></td>
+            <td class="rechts">118,90 €</td><td class="rechts plus">+1,1 %</td>
+            <td class="rechts plus verstecken">+9,4 %</td><td class="rechts plus verstecken">+18,9 %</td>
+            <td class="rechts verstecken">870 Tsd. €</td><td class="rechts">2</td>
+          </tr>
+          <tr>
+            <td><div class="wf-name">Value Europa</div><div class="wf-sym">wfvaleuro1 · M. Lorenz</div></td>
+            <td class="rechts">97,30 €</td><td class="rechts minus">−0,4 %</td>
+            <td class="rechts minus verstecken">−3,2 %</td><td class="rechts minus verstecken">−2,7 %</td>
+            <td class="rechts verstecken">210 Tsd. €</td><td class="rechts">1</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="karte">
+      <h2>Aktuelle Positionen — Alpha Capital <span class="zahl">wfcapitala</span></h2>
+      <table>
+        <thead><tr><th>Wertpapier</th><th class="rechts">Anteil</th><th style="width:180px">&nbsp;</th><th class="rechts verstecken">Kurs</th><th class="rechts">Gewinn/Verlust</th></tr></thead>
+        <tbody>
+          <tr><td><div class="wf-name">SAP</div><div class="wf-sym">DE0007164600</div></td><td class="rechts">9,3 %</td><td><div class="balken"><i style="width:93%"></i></div></td><td class="rechts verstecken">241,55 €</td><td class="rechts plus">+12,4 %</td></tr>
+          <tr><td><div class="wf-name">Siemens</div><div class="wf-sym">DE0007236101</div></td><td class="rechts">8,1 %</td><td><div class="balken"><i style="width:81%"></i></div></td><td class="rechts verstecken">218,30 €</td><td class="rechts plus">+6,8 %</td></tr>
+          <tr><td><div class="wf-name">Allianz</div><div class="wf-sym">DE0008404005</div></td><td class="rechts">6,5 %</td><td><div class="balken"><i style="width:65%"></i></div></td><td class="rechts verstecken">352,10 €</td><td class="rechts minus">−1,9 %</td></tr>
+          <tr><td><div class="wf-name">Barmittel (Cash)</div><div class="wf-sym">liquide Mittel</div></td><td class="rechts">21,7 %</td><td><div class="balken"><i style="width:100%;background:#bbb"></i></div></td><td class="rechts verstecken">—</td><td class="rechts">—</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- ================= EINSTELLUNGEN ================= -->
+  <section id="einst" class="seite">
+    <div class="karte">
+      <h2>wikifolios, die überwacht werden</h2>
+      <div class="filter">
+        <input type="text" placeholder="Symbol oder Link einfügen, z.B. wfcapitala" style="flex:1;min-width:200px">
+        <button class="btn">Hinzufügen</button>
+      </div>
+      <div class="zeile"><div><span class="wf-name">Alpha Capital</span> <span class="wf-sym">wfcapitala</span></div><button class="btn-leer">Entfernen</button></div>
+      <div class="zeile"><div><span class="wf-name">Momentum Tech</span> <span class="wf-sym">wfmomtech1</span></div><button class="btn-leer">Entfernen</button></div>
+      <div class="zeile"><div><span class="wf-name">Dividenden Deutschland</span> <span class="wf-sym">wfdivde001</span></div><button class="btn-leer">Entfernen</button></div>
+      <div class="zeile"><div><span class="wf-name">Value Europa</span> <span class="wf-sym">wfvaleuro1</span></div><button class="btn-leer">Entfernen</button></div>
+    </div>
+
+    <div class="karte">
+      <h2>Zugang zu wikifolio.com</h2>
+      <div class="inhalt">
+        <div class="warn">Ohne Login zeigt wikifolio keine Trades. Ein kostenloses Konto genügt — es muss kein Geld eingezahlt werden.</div>
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px;max-width:560px">
+          <div><label class="hilfe">E-Mail</label><input type="email" value="max.muster@beispiel.de" style="width:100%"></div>
+          <div><label class="hilfe">Passwort</label><input type="password" value="········" style="width:100%"></div>
+        </div>
+        <div style="margin-top:12px"><button class="btn">Anmeldung prüfen</button> <span class="hilfe">Zuletzt geprüft: heute 14:32 — <span class="plus">in Ordnung</span></span></div>
+        <div class="hilfe">Wird nur lokal auf diesem Mac gespeichert (Datei <code>.env</code>), geht nirgendwo sonst hin.</div>
+      </div>
+    </div>
+
+    <div class="karte">
+      <h2>Wie oft nachgeschaut wird</h2>
+      <div class="inhalt">
+        <select><option>alle 15 Minuten</option><option>alle 30 Minuten</option><option>jede Stunde</option><option>nur wenn ich auf „Jetzt prüfen" klicke</option></select>
+        <div class="hilfe">Läuft im Hintergrund, solange der Mac an ist. Neue Trades werden oben mit <span class="marke">NEU</span> markiert.</div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<div class="fuss">Mockup · wikifolio-Tracker · erfundene Daten</div>
+
+<script>
+function zeig(id, knopf){
+  document.querySelectorAll('.seite').forEach(s=>s.classList.remove('aktiv'));
+  document.getElementById(id).classList.add('aktiv');
+  document.querySelectorAll('.tab').forEach(t=>t.classList.remove('aktiv'));
+  knopf.classList.add('aktiv');
+  window.scrollTo(0,0);
+}
+</script>
+</body>
+</html>

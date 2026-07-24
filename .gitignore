@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+*.log
+# Daten und Anmeldung liegen ausserhalb (~/Library/Application Support/wikifolio-tracker),
+# diese Eintraege fangen nur aeltere Fassungen ab:
+profile/
+rohdaten/
+tracker.db

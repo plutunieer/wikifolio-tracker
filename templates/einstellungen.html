@@ -1,0 +1,60 @@
+{% extends "rahmen.html" %}
+{% block inhalt %}
+
+<div class="karte">
+  <h2>wikifolios, die überwacht werden <span class="zahl">{{ wikifolios|length }}</span></h2>
+  <form class="filter" method="post" action="{{ url_for('aktion_hinzufuegen') }}">
+    <input type="text" name="eingabe" required
+           placeholder="Symbol oder Link, z.B. wfcapitala oder https://www.wikifolio.com/de/de/w/wfcapitala">
+    <button class="btn" type="submit">Hinzufügen</button>
+  </form>
+  {% for w in wikifolios %}
+  <div class="zeile">
+    <div><span class="wf-name">{{ w.name }}</span>
+      <span class="wf-sym">{{ w.symbol }}{% if w.trader %} · {{ w.trader }}{% endif %}</span></div>
+    <form method="post" action="{{ url_for('aktion_entfernen') }}"
+          class="entfernen-form" data-name="{{ w.name }}">
+      <input type="hidden" name="id" value="{{ w.id }}">
+      <button class="btn-leer" type="submit">Entfernen</button>
+    </form>
+  </div>
+  {% else %}
+  <div class="leer">Noch nichts eingetragen. Trag oben ein Symbol ein.</div>
+  {% endfor %}
+</div>
+
+<div class="karte">
+  <h2>Zugang zu wikifolio.com</h2>
+  <div class="inhalt">
+    <p>Trades und Portfolio zeigt wikifolio nur angemeldeten Nutzern. Ein
+       <strong>kostenloses Konto</strong> genügt — es muss kein Geld eingezahlt werden.</p>
+    <p class="klein-text">Die App speichert <strong>kein Passwort</strong>. Du meldest dich
+       einmal in einem echten Browserfenster selbst an; gespeichert wird nur die Sitzung
+       (Ordner <code>profile/</code>). Läuft sie ab, meldest du dich einmal neu an.</p>
+    <div class="knopfzeile">
+      <button class="btn" id="btn-anmelden-2">Bei wikifolio anmelden</button>
+      <span id="anmelde-text-2" class="klein-text">Status wird geprüft…</span>
+    </div>
+  </div>
+</div>
+
+<div class="karte">
+  <h2>Wie oft nachgeschaut wird</h2>
+  <form class="inhalt" method="post" action="{{ url_for('aktion_einstellungen') }}">
+    <select name="takt_minuten">
+      {% for wert, beschriftung in [('5', 'alle 5 Minuten'), ('15', 'alle 15 Minuten'),
+                                    ('30', 'alle 30 Minuten'), ('60', 'jede Stunde'),
+                                    ('9999', 'nur wenn ich auf „Jetzt prüfen“ klicke')] %}
+        <option value="{{ wert }}" {{ 'selected' if takt == wert }}>{{ beschriftung }}</option>
+      {% endfor %}
+    </select>
+    <label class="haken">
+      <input type="checkbox" name="nur_handelszeiten" {{ 'checked' if nur_handelszeiten }}>
+      nur werktags zwischen 8 und 22 Uhr nachschauen
+    </label>
+    <div class="klein-text">Schont die Verbindung zu wikifolio. Nachts passiert ohnehin nichts.</div>
+    <div class="knopfzeile"><button class="btn" type="submit">Speichern</button></div>
+  </form>
+</div>
+
+{% endblock %}
