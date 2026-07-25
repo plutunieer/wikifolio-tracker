@@ -221,6 +221,55 @@ def _anmeldung_testen(kekse: dict, pruef_id: str = "") -> bool:
     return antwort.status_code == 200
 
 
+# Schlichte Anmeldeseite von wikifolio. Bewusst NICHT die Startseite: dort liegt
+# ein Cookie-Banner und ein Werbe-Fenster ueber dem Login, das Anmeldeformular ist
+# gar nicht sichtbar (geprueft 2026-07-25). Diese Seite zeigt es direkt.
+LOGIN_SEITE = f"{BASIS}/dynamic/{SPRACHE}/{LAND}/login/login"
+
+# Der Hinweis, der oben in das Anmeldefenster gesetzt wird, damit klar ist, wozu
+# das Fenster da ist. Die Seite bringt kein eigenes Aussehen mit. Wird als
+# Start-Skript hinterlegt, damit er auch nach einem Tippfehler und dem erneuten
+# Laden der Seite noch da ist — nur auf der Anmeldeseite, nicht danach.
+LOGIN_HINWEIS = """
+(() => {
+  const einbauen = () => {
+    if (!location.pathname.includes('/login')) return;
+    if (document.getElementById('tracker-hinweis')) return;
+    if (!document.body) return;
+  const stil = document.createElement('style');
+  stil.textContent = `
+    body { font-family: -apple-system, "Helvetica Neue", Arial, sans-serif;
+           max-width: 460px; margin: 0 auto; padding: 24px; color: #333; }
+    h2 { font-size: 22px; margin: 8px 0 16px; }
+    input[type=email], input[type=password], input[type=text] {
+      width: 100%; padding: 11px 12px; margin-bottom: 10px; font-size: 15px;
+      border: 1px solid #d8dade; border-radius: 6px; box-sizing: border-box; }
+    button, input[type=submit] {
+      background: #95C11F; color: #fff; border: 0; border-radius: 6px;
+      padding: 11px 20px; font-size: 15px; font-weight: 600; cursor: pointer; }
+    a { color: #7ea31a; }
+    hr { border: 0; border-top: 1px solid #eceef0; margin: 22px 0; }
+    #tracker-hinweis {
+      background: #f6fbe9; border: 1px solid #cfe8a0; border-radius: 8px;
+      padding: 14px 16px; margin-bottom: 20px; font-size: 14px; line-height: 1.5; }
+    #tracker-hinweis b { display: block; font-size: 15px; margin-bottom: 4px; }`;
+  document.head.appendChild(stil);
+  const kasten = document.createElement('div');
+  kasten.id = 'tracker-hinweis';
+  kasten.innerHTML = '<b>Anmeldefenster des wikifolio-Trackers</b>' +
+    'Melde dich hier mit deinem wikifolio-Konto an. Das Fenster schließt sich ' +
+    'danach von selbst und die Trades werden geholt. Dein Passwort wird nicht gespeichert.';
+    document.body.insertBefore(kasten, document.body.firstChild);
+  };
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', einbauen);
+  } else {
+    einbauen();
+  }
+})();
+"""
+
+
 def login_fenster_oeffnen(zeitlimit_sek: int = 600, pruef_id: str = "") -> bool:
     """
     Oeffnet ein echtes Browserfenster auf der wikifolio-Anmeldeseite.
@@ -235,13 +284,34 @@ def login_fenster_oeffnen(zeitlimit_sek: int = 600, pruef_id: str = "") -> bool:
             browser = pw.chromium.launch_persistent_context(
                 user_data_dir=str(PROFIL), headless=False, user_agent=BROWSER_KENNUNG,
                 viewport={"width": 1280, "height": 900})
+            # Start-Skript: laeuft bei JEDEM Seitenaufbau im Fenster, also auch
+            # nach einem Tippfehler und erneutem Laden.
+            try:
+                browser.add_init_script(LOGIN_HINWEIS)
+            except Exception:
+                pass
+
             seite = browser.pages[0] if browser.pages else browser.new_page()
             try:
-                seite.goto(f"{BASIS}/{SPRACHE}/{LAND}/home#login", timeout=60_000)
+                antwort = seite.goto(LOGIN_SEITE, timeout=60_000)
+                # Ist der alte Endpunkt weg (404), wenigstens auf die Startseite
+                # ausweichen — sonst starrt der Nutzer 10 Minuten auf eine Fehlerseite.
+                if antwort is None or antwort.status >= 400:
+                    seite.goto(f"{BASIS}/{SPRACHE}/{LAND}/home#login", timeout=60_000)
+            except Exception:
+                try:
+                    browser.close()
+                except Exception:
+                    pass
+                return False        # ohne geladene Seite hat das Warten keinen Sinn
+
+            try:
+                seite.evaluate(LOGIN_HINWEIS)      # fuer die bereits geladene Seite
             except Exception:
                 pass
 
             angemeldet_ja, frische_kekse = False, {}
+            letzte_kekse = None
             ende = time.monotonic() + zeitlimit_sek
             while time.monotonic() < ende:
                 if not browser.pages:            # Nutzer hat das Fenster geschlossen
@@ -250,9 +320,13 @@ def login_fenster_oeffnen(zeitlimit_sek: int = 600, pruef_id: str = "") -> bool:
                     kekse = {c["name"]: c["value"] for c in browser.cookies(BASIS)}
                 except Exception:
                     break
-                if kekse and _anmeldung_testen(kekse, pruef_id):
-                    angemeldet_ja, frische_kekse = True, kekse
-                    break
+                # Nur nachfragen, wenn sich die Kekse geaendert haben. Sonst waeren
+                # es bis zu 200 Anfragen pro Anmeldung — unnoetiges Sperr-Risiko.
+                if kekse and kekse != letzte_kekse:
+                    letzte_kekse = kekse
+                    if _anmeldung_testen(kekse, pruef_id):
+                        angemeldet_ja, frische_kekse = True, kekse
+                        break
                 time.sleep(3)
 
             try:
