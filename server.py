@@ -98,7 +98,8 @@ def alles_abrufen() -> tuple[bool, str, int]:
                 continue
             try:
                 neue_gesamt += db.trades_speichern(wid, wf.trades(wid))
-                db.positionen_speichern(wid, wf.portfolio(wid))
+                # Der Portfolio-Endpunkt will das Symbol, nicht die Id.
+                db.positionen_speichern(wid, wf.portfolio(eintrag["symbol"]))
             except wf.NichtAngemeldet as f:
                 angemeldet = False
                 probleme.append(str(f))

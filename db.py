@@ -274,6 +274,10 @@ def trades_pro_wikifolio(tage: int = 30) -> dict:
 # ------------------------------------------------------------ Positionen / Kurse
 
 def positionen_speichern(wikifolio_id: str, liste: list[dict]) -> None:
+    # Leere Liste = fast sicher eine Schnittstellen-Aenderung, nicht "alles verkauft"
+    # (die Liquiditaet ist immer eine Position). Alten Stand lieber behalten.
+    if not liste:
+        return
     with _sperre, closing(verbindung()) as v, v:
         v.execute("DELETE FROM positionen WHERE wikifolio_id = ?", (wikifolio_id,))
         for nummer, p in enumerate(liste):

@@ -32,6 +32,7 @@ PROFIL = DATENHEIM / "profile"      # Browser-Profil mit der gespeicherten Anmel
 ROHDATEN = DATENHEIM / "rohdaten"   # letzte Antworten als .json, nur zur Fehlersuche
 
 BASIS = "https://www.wikifolio.com"
+SUCHE_API = "https://search-api.wikifolio.com/api/v1/search/autocomplete"
 LAND, SPRACHE = "de", "de"
 BROWSER_KENNUNG = (
     "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 "
@@ -395,14 +396,48 @@ def _hole(pfad: str, *, mit_anmeldung: bool, params: dict | None = None, merken:
     return daten
 
 
-def wikifolio_finden(eingabe: str) -> Wikifolio:
+def _symbol_suchen(text: str) -> str:
     """
-    Macht aus einem Symbol oder einem Link ein wikifolio mit Id und Namen.
-    Liest dazu die oeffentliche Detailseite (kein Login noetig).
+    Fragt die oeffentliche Such-API von wikifolio (dieselbe wie das Suchfeld der
+    Website) und liefert das Symbol des besten Treffers. So funktionieren auch
+    ISINs (z.B. DE000LS9EQQ9) und Namen — die gehoeren zum Zertifikat und stehen
+    nie in der wikifolio-Adresse.
+    """
+    _takt_halten()
+    try:
+        antwort = requests.post(
+            SUCHE_API, timeout=25,
+            json={"fullText": text, "country": LAND, "language": SPRACHE,
+                  "wikifoliosCount": 1},
+            headers={"User-Agent": BROWSER_KENNUNG, "Origin": BASIS})
+        daten = antwort.json() if antwort.ok else {}
+    except (requests.RequestException, ValueError):
+        daten = {}
+    treffer = daten.get("wikifolios") if isinstance(daten, dict) else None
+    if not (isinstance(treffer, list) and treffer and isinstance(treffer[0], dict)):
+        return ""
+    kennung = str(treffer[0].get("resourceIdentifier") or "")
+    return kennung.strip().lower()
+
+
+def wikifolio_finden(eingabe: str, schon_gesucht: bool = False) -> Wikifolio:
+    """
+    Macht aus einem Symbol, einem Link, einer ISIN oder einem Namen ein wikifolio
+    mit Id und Namen. Liest dazu die oeffentliche Detailseite (kein Login noetig).
+    `schon_gesucht` verhindert, dass die Such-Ausweichung sich im Kreis dreht.
     """
     text = (eingabe or "").strip()
     treffer = re.search(r"/w/([a-zA-Z0-9]+)", text)
     symbol = (treffer.group(1) if treffer else text).strip().lower()
+
+    # ISINs (2 Buchstaben + 10 Zeichen) direkt ueber die Suche aufloesen — der
+    # /w/-Aufruf unten wuerde damit immer 404 liefern.
+    if not schon_gesucht and re.fullmatch(r"[a-z]{2}[a-z0-9]{9}[0-9]", symbol):
+        gefunden = _symbol_suchen(symbol)
+        if not gefunden:
+            raise WikifolioFehler(
+                f"Zu '{symbol.upper()}' hat die wikifolio-Suche nichts gefunden.")
+        symbol, schon_gesucht = gefunden, True
     if not re.fullmatch(r"[a-z0-9]{3,20}", symbol):
         raise WikifolioFehler("Das sieht nicht nach einem wikifolio-Symbol aus.")
 
@@ -413,6 +448,11 @@ def wikifolio_finden(eingabe: str) -> Wikifolio:
     except requests.RequestException as f:
         raise WikifolioFehler(f"Keine Verbindung zu wikifolio: {f}") from f
     if antwort.status_code == 404:
+        # Kein Symbol? Vielleicht ein Name — EINMAL ueber die Suche probieren.
+        if not schon_gesucht:
+            gefunden = _symbol_suchen(symbol)
+            if gefunden and gefunden != symbol:
+                return wikifolio_finden(gefunden, schon_gesucht=True)
         raise WikifolioFehler(f"Es gibt kein wikifolio mit dem Symbol '{symbol}'.")
     if not antwort.ok:
         raise WikifolioFehler(f"wikifolio antwortete mit {antwort.status_code}.")
@@ -433,9 +473,16 @@ def wikifolio_finden(eingabe: str) -> Wikifolio:
         raise WikifolioFehler("Kein wikifolio auf dieser Seite gefunden.")
     trader = (t.get("nickName") or t.get("companyName")
               or " ".join(x for x in (t.get("firstName"), t.get("lastName")) if x) or "")
+    # Beide Werte landen spaeter in API-Pfaden — nur Erwartetes durchlassen.
+    kennung = str(w["id"])
+    if not re.fullmatch(r"[a-zA-Z0-9-]{8,40}", kennung):
+        raise WikifolioFehler("Die Kennung von wikifolio sieht anders aus als erwartet.")
+    seiten_symbol = str(w.get("symbol") or "").strip().lower()
+    if not re.fullmatch(r"[a-z0-9]{3,20}", seiten_symbol):
+        seiten_symbol = symbol
     return Wikifolio(
-        id=str(w["id"]),
-        symbol=w.get("symbol") or symbol,
+        id=kennung,
+        symbol=seiten_symbol,
         name=w.get("shortDescription") or w.get("fullName") or symbol,
         trader=trader.strip(),
     )
@@ -463,36 +510,65 @@ def kursverlauf(wikifolio_id: str, zeitraum: str = "1m") -> dict:
     }
 
 
-def portfolio(wikifolio_id: str) -> list[dict]:
-    """Aktuelle Positionen. BRAUCHT Anmeldung."""
-    daten = _hole(f"/api/wikifolio/{wikifolio_id}/portfolio", mit_anmeldung=True,
-                  merken=f"portfolio_{wikifolio_id}")
+def _anteil_prozent(wert):
+    """
+    wikifolio liefert Anteile als Bruch (0.165 = 16,5 %) — die App rechnet in
+    Prozent. Werte ueber 1 gelten als bereits umgerechnet und bleiben stehen.
+    """
+    zahl = _als_zahl(wert)
+    if zahl is None:
+        return None
+    return zahl * 100 if abs(zahl) <= 1 else zahl
+
+
+def portfolio(symbol: str) -> list[dict]:
+    """
+    Aktuelle Positionen. BRAUCHT Anmeldung.
+    Achtung: dieser Endpunkt will das SYMBOL (z.B. 'wfumbrella') — mit der Id
+    antwortet wikifolio 404 (live geprueft 2026-08-02).
+    Antwort: {"groups": [{"type": ..., "items": [Positionen...]}]}.
+    """
+    daten = _hole(f"/api/wikifolio/{symbol}/portfolio", mit_anmeldung=True,
+                  merken=f"portfolio_{symbol}")
     positionen = []
-    for p in _erste_liste(daten, "underlyings", "positions", "items", "portfolio"):
-        if not isinstance(p, dict):
+    for gruppe in _erste_liste(daten, "groups"):
+        if not isinstance(gruppe, dict):
             continue
-        positionen.append({
-            "name": _feld(p, "name", "securityName", "title", standard="—"),
-            "isin": _feld(p, "isin", "securityIsin", standard="") or "",
-            "anteil": _als_zahl(_feld(p, "percentage", "quota", "weight", "share")),
-            "stueck": _als_zahl(_feld(p, "quantity", "amount", "pieces")),
-            "kurs": _als_zahl(_feld(p, "price", "currentPrice", "lastPrice")),
-            "gewinn": _als_zahl(_feld(p, "performance", "profitLoss", "performanceSinceBuy")),
-            "art": _feld(p, "underlyingType", "type", "assetClass", standard="") or "",
-        })
+        for p in _erste_liste(gruppe, "items", "underlyings", "positions"):
+            if not isinstance(p, dict):
+                continue
+            kauf = _als_zahl(_feld(p, "averagePurchasePrice"))
+            kurs = _als_zahl(_feld(p, "mid", "close", "price", "currentPrice"))
+            # Gewinn liefert wikifolio nicht mit — aus Kaufkurs und Kurs rechnen.
+            gewinn = (kurs / kauf - 1) * 100 if kauf and kurs else None
+            positionen.append({
+                "name": _feld(p, "name", "securityName", "title", standard="—"),
+                "isin": _feld(p, "isin", "securityIsin", standard="") or "",
+                "anteil": _anteil_prozent(_feld(p, "percentage")),
+                "stueck": _als_zahl(_feld(p, "quantity", "amount", "pieces")),
+                "kurs": kurs,
+                "gewinn": gewinn,
+                "art": str(_feld(p, "underlyingType", "assetClass", standard="") or ""),
+            })
     return positionen
 
 
-def trades(wikifolio_id: str, seite: int = 0, pro_seite: int = 50) -> list[dict]:
+def trades(wikifolio_id: str, seite: int = 0, pro_seite: int = 20) -> list[dict]:
     """
     Trades (Kaeufe/Verkaeufe) eines wikifolios. BRAUCHT Anmeldung.
     wikifolio zeigt Trades verzoegert — nicht in Echtzeit.
+    Mehr als 20 pro Seite lehnt wikifolio mit 400 ab (live geprueft 2026-08-02).
+    Antwort: {"tradeHistory": {"orders": [Trades...]}}; eine Stueckzahl gibt es
+    dort nicht.
     """
     daten = _hole(f"/api/wikifolio/{wikifolio_id}/tradehistory", mit_anmeldung=True,
-                  params={"page": seite, "pageSize": pro_seite},
+                  params={"page": seite, "pageSize": max(1, min(pro_seite, 20))},
                   merken=f"trades_{wikifolio_id}")
+    kern = _feld(daten, "tradeHistory")
+    if not isinstance(kern, dict):
+        kern = daten
     ergebnis = []
-    for t in _erste_liste(daten, "tradings", "trades", "items", "tradeHistory", "results"):
+    for t in _erste_liste(kern, "orders", "tradings", "trades", "items", "results"):
         if not isinstance(t, dict):
             continue
         ergebnis.append({
@@ -504,9 +580,8 @@ def trades(wikifolio_id: str, seite: int = 0, pro_seite: int = 50) -> list[dict]
                                 "title", standard="—"),
             "isin": _feld(t, "isin", "securityIsin", standard="") or "",
             "stueck": _als_zahl(_feld(t, "quantity", "amount", "pieces")),
-            "kurs": _als_zahl(_feld(t, "price", "executionPrice", "rate")),
-            "anteil_danach": _als_zahl(_feld(t, "weight", "percentage",
-                                             "quotaAfterTrade", "portfolioWeight")),
+            "kurs": _als_zahl(_feld(t, "executionPrice", "price", "rate")),
+            "anteil_danach": _anteil_prozent(_feld(t, "weightage")),
         })
     return ergebnis
 
@@ -521,7 +596,8 @@ def _richtung(t: dict) -> str:
     text = str(wert or "").strip().lower()
     if not text:
         return "?"
-    if any(x in text for x in ("sell", "verkauf", "short")):
+    # StopLoss/TakeProfit sind ausgeloeste Verkaeufe, enthalten aber weder buy noch sell.
+    if any(x in text for x in ("sell", "verkauf", "short", "stoploss", "takeprofit")):
         return "Verkauf"
     if any(x in text for x in ("buy", "kauf", "long")) or text == "b":
         return "Kauf"
