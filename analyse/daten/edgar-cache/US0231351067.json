@@ -1,0 +1,172 @@
+{
+ "isin": "US0231351067",
+ "name": "Amazon",
+ "cik": 1018724,
+ "quelle": "SEC EDGAR",
+ "firma_laut_sec": "AMAZON COM INC",
+ "kaufdatum": "2022-01-10",
+ "roh": {
+  "umsatz": {
+   "wert": 386064000000,
+   "bilanzstichtag": "2020-12-31",
+   "eingereicht": "2021-02-03",
+   "einheit": "USD",
+   "begriff": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax"
+  },
+  "eps": {
+   "wert": 41.83,
+   "bilanzstichtag": "2020-12-31",
+   "eingereicht": "2021-02-03",
+   "einheit": "USD/shares",
+   "begriff": "us-gaap:EarningsPerShareDiluted"
+  },
+  "gewinn": {
+   "wert": 21331000000,
+   "bilanzstichtag": "2020-12-31",
+   "eingereicht": "2021-02-03",
+   "einheit": "USD",
+   "begriff": "us-gaap:NetIncomeLoss"
+  },
+  "ebit": {
+   "wert": 22899000000,
+   "bilanzstichtag": "2020-12-31",
+   "eingereicht": "2021-02-03",
+   "einheit": "USD",
+   "begriff": "us-gaap:OperatingIncomeLoss"
+  },
+  "abschreibung": {
+   "wert": 25251000000,
+   "bilanzstichtag": "2020-12-31",
+   "eingereicht": "2021-02-03",
+   "einheit": "USD",
+   "begriff": "us-gaap:DepreciationDepletionAndAmortization"
+  },
+  "abschr_sach": {
+   "wert": 16239000000,
+   "bilanzstichtag": "2020-12-31",
+   "eingereicht": "2021-02-03",
+   "einheit": "USD",
+   "begriff": "us-gaap:Depreciation"
+  },
+  "abschr_immat": {
+   "wert": 509000000,
+   "bilanzstichtag": "2020-12-31",
+   "eingereicht": "2021-02-03",
+   "einheit": "USD",
+   "begriff": "us-gaap:AmortizationOfIntangibleAssets"
+  },
+  "zins": {
+   "wert": 1647000000,
+   "bilanzstichtag": "2020-12-31",
+   "eingereicht": "2021-02-03",
+   "einheit": "USD",
+   "begriff": "us-gaap:InterestExpense"
+  },
+  "steuern": {
+   "wert": 2863000000,
+   "bilanzstichtag": "2020-12-31",
+   "eingereicht": "2021-02-03",
+   "einheit": "USD",
+   "begriff": "us-gaap:IncomeTaxExpenseBenefit"
+  },
+  "vorsteuer": {
+   "wert": 24178000000,
+   "bilanzstichtag": "2020-12-31",
+   "eingereicht": "2021-02-03",
+   "einheit": "USD",
+   "begriff": "us-gaap:IncomeLossFromContinuingOperationsBeforeIncomeTaxesMinorityInterestAndIncomeLossFromEquityMethodInvestments"
+  },
+  "ek": {
+   "wert": 93404000000,
+   "bilanzstichtag": "2020-12-31",
+   "eingereicht": "2021-02-03",
+   "einheit": "USD",
+   "begriff": "us-gaap:StockholdersEquity"
+  },
+  "aktiva": {
+   "wert": 321195000000,
+   "bilanzstichtag": "2020-12-31",
+   "eingereicht": "2021-02-03",
+   "einheit": "USD",
+   "begriff": "us-gaap:Assets"
+  },
+  "uml": {
+   "wert": 132733000000,
+   "bilanzstichtag": "2020-12-31",
+   "eingereicht": "2021-02-03",
+   "einheit": "USD",
+   "begriff": "us-gaap:AssetsCurrent"
+  },
+  "kurz": {
+   "wert": 126385000000,
+   "bilanzstichtag": "2020-12-31",
+   "eingereicht": "2021-02-03",
+   "einheit": "USD",
+   "begriff": "us-gaap:LiabilitiesCurrent"
+  },
+  "kasse": {
+   "wert": 42122000000,
+   "bilanzstichtag": "2020-12-31",
+   "eingereicht": "2021-02-03",
+   "einheit": "USD",
+   "begriff": "us-gaap:CashAndCashEquivalentsAtCarryingValue"
+  },
+  "schulden_lang": {
+   "wert": 31816000000,
+   "bilanzstichtag": "2020-12-31",
+   "eingereicht": "2021-02-03",
+   "einheit": "USD",
+   "begriff": "us-gaap:LongTermDebtNoncurrent"
+  },
+  "schulden_kurz": {
+   "wert": 1155000000,
+   "bilanzstichtag": "2020-12-31",
+   "eingereicht": "2021-02-03",
+   "einheit": "USD",
+   "begriff": "us-gaap:LongTermDebtCurrent"
+  },
+  "stueck": {
+   "wert": 507147620,
+   "bilanzstichtag": "2021-10-20",
+   "eingereicht": "2021-10-29",
+   "einheit": "shares",
+   "begriff": "dei:EntityCommonStockSharesOutstanding"
+  },
+  "cfo": {
+   "wert": 66064000000,
+   "bilanzstichtag": "2020-12-31",
+   "eingereicht": "2021-02-03",
+   "einheit": "USD",
+   "begriff": "us-gaap:NetCashProvidedByUsedInOperatingActivities"
+  },
+  "dividende_je_aktie": {
+   "wert": null,
+   "bilanzstichtag": null,
+   "eingereicht": null,
+   "einheit": null,
+   "begriff": null
+  },
+  "umsatz_vj": {
+   "wert": 280522000000,
+   "bilanzstichtag": "2019-12-31",
+   "eingereicht": "2021-02-03"
+  },
+  "gewinn_vj": {
+   "wert": 11588000000,
+   "bilanzstichtag": "2019-12-31",
+   "eingereicht": "2021-02-03"
+  },
+  "dividende_je_aktie_vj": {
+   "wert": null,
+   "bilanzstichtag": null,
+   "eingereicht": null
+  }
+ },
+ "luecken": {
+  "dividende_je_aktie": "im Abschluss zum 2020-12-31 nicht unter einem der bekannten Begriffe gemeldet",
+  "dividende_je_aktie_vj": "kein Vorjahreswert fuer die Wachstumsrechnung gefunden"
+ },
+ "bilanzjahr": "2020-12-31",
+ "zuletzt_eingereicht": "2021-02-03",
+ "waehrung": "USD"
+}

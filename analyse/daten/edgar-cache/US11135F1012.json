@@ -1,0 +1,172 @@
+{
+ "isin": "US11135F1012",
+ "name": "Broadcom",
+ "cik": 1730168,
+ "quelle": "SEC EDGAR",
+ "firma_laut_sec": "Broadcom Inc.",
+ "kaufdatum": "2025-01-16",
+ "roh": {
+  "umsatz": {
+   "wert": 51574000000,
+   "bilanzstichtag": "2024-11-03",
+   "eingereicht": "2024-12-20",
+   "einheit": "USD",
+   "begriff": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax"
+  },
+  "eps": {
+   "wert": 1.23,
+   "bilanzstichtag": "2024-11-03",
+   "eingereicht": "2024-12-20",
+   "einheit": "USD/shares",
+   "begriff": "us-gaap:EarningsPerShareDiluted"
+  },
+  "gewinn": {
+   "wert": 5895000000,
+   "bilanzstichtag": "2024-11-03",
+   "eingereicht": "2024-12-20",
+   "einheit": "USD",
+   "begriff": "us-gaap:NetIncomeLoss"
+  },
+  "ebit": {
+   "wert": 13463000000,
+   "bilanzstichtag": "2024-11-03",
+   "eingereicht": "2024-12-20",
+   "einheit": "USD",
+   "begriff": "us-gaap:OperatingIncomeLoss"
+  },
+  "abschreibung": {
+   "wert": null,
+   "bilanzstichtag": null,
+   "eingereicht": null,
+   "einheit": null,
+   "begriff": null
+  },
+  "abschr_sach": {
+   "wert": 593000000,
+   "bilanzstichtag": "2024-11-03",
+   "eingereicht": "2024-12-20",
+   "einheit": "USD",
+   "begriff": "us-gaap:Depreciation"
+  },
+  "abschr_immat": {
+   "wert": null,
+   "bilanzstichtag": null,
+   "eingereicht": null,
+   "einheit": null,
+   "begriff": null
+  },
+  "zins": {
+   "wert": 3953000000,
+   "bilanzstichtag": "2024-11-03",
+   "eingereicht": "2024-12-20",
+   "einheit": "USD",
+   "begriff": "us-gaap:InterestExpense"
+  },
+  "steuern": {
+   "wert": 3748000000,
+   "bilanzstichtag": "2024-11-03",
+   "eingereicht": "2024-12-20",
+   "einheit": "USD",
+   "begriff": "us-gaap:IncomeTaxExpenseBenefit"
+  },
+  "vorsteuer": {
+   "wert": 9916000000,
+   "bilanzstichtag": "2024-11-03",
+   "eingereicht": "2024-12-20",
+   "einheit": "USD",
+   "begriff": "us-gaap:IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest"
+  },
+  "ek": {
+   "wert": 67678000000,
+   "bilanzstichtag": "2024-11-03",
+   "eingereicht": "2024-12-20",
+   "einheit": "USD",
+   "begriff": "us-gaap:StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest"
+  },
+  "aktiva": {
+   "wert": 165645000000,
+   "bilanzstichtag": "2024-11-03",
+   "eingereicht": "2024-12-20",
+   "einheit": "USD",
+   "begriff": "us-gaap:Assets"
+  },
+  "uml": {
+   "wert": 19595000000,
+   "bilanzstichtag": "2024-11-03",
+   "eingereicht": "2024-12-20",
+   "einheit": "USD",
+   "begriff": "us-gaap:AssetsCurrent"
+  },
+  "kurz": {
+   "wert": 16697000000,
+   "bilanzstichtag": "2024-11-03",
+   "eingereicht": "2024-12-20",
+   "einheit": "USD",
+   "begriff": "us-gaap:LiabilitiesCurrent"
+  },
+  "kasse": {
+   "wert": 9348000000,
+   "bilanzstichtag": "2024-11-03",
+   "eingereicht": "2024-12-20",
+   "einheit": "USD",
+   "begriff": "us-gaap:CashAndCashEquivalentsAtCarryingValue"
+  },
+  "schulden_lang": {
+   "wert": 66295000000,
+   "bilanzstichtag": "2024-11-03",
+   "eingereicht": "2024-12-20",
+   "einheit": "USD",
+   "begriff": "us-gaap:LongTermDebtAndCapitalLeaseObligations"
+  },
+  "schulden_kurz": {
+   "wert": 1245000000,
+   "bilanzstichtag": "2024-11-03",
+   "eingereicht": "2024-12-20",
+   "einheit": "USD",
+   "begriff": "us-gaap:LongTermDebtCurrent"
+  },
+  "stueck": {
+   "wert": 4687356156,
+   "bilanzstichtag": "2024-11-29",
+   "eingereicht": "2024-12-20",
+   "einheit": "shares",
+   "begriff": "dei:EntityCommonStockSharesOutstanding"
+  },
+  "cfo": {
+   "wert": 19962000000,
+   "bilanzstichtag": "2024-11-03",
+   "eingereicht": "2024-12-20",
+   "einheit": "USD",
+   "begriff": "us-gaap:NetCashProvidedByUsedInOperatingActivities"
+  },
+  "dividende_je_aktie": {
+   "wert": 2.105,
+   "bilanzstichtag": "2024-11-03",
+   "eingereicht": "2024-12-20",
+   "einheit": "USD/shares",
+   "begriff": "us-gaap:CommonStockDividendsPerShareCashPaid"
+  },
+  "umsatz_vj": {
+   "wert": 35819000000,
+   "bilanzstichtag": "2023-10-29",
+   "eingereicht": "2024-12-20"
+  },
+  "gewinn_vj": {
+   "wert": 14082000000,
+   "bilanzstichtag": "2023-10-29",
+   "eingereicht": "2024-12-20"
+  },
+  "dividende_je_aktie_vj": {
+   "wert": 1.84,
+   "bilanzstichtag": "2023-10-29",
+   "eingereicht": "2024-12-20"
+  }
+ },
+ "luecken": {
+  "abschreibung": "im Abschluss zum 2024-11-03 nicht unter einem der bekannten Begriffe gemeldet",
+  "abschr_immat": "im Abschluss zum 2024-11-03 nicht unter einem der bekannten Begriffe gemeldet"
+ },
+ "bilanzjahr": "2024-11-03",
+ "zuletzt_eingereicht": "2024-12-20",
+ "waehrung": "USD"
+}

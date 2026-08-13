@@ -1,0 +1,175 @@
+{
+ "isin": "US46222L1089",
+ "name": "IonQ",
+ "cik": 1824920,
+ "quelle": "SEC EDGAR",
+ "firma_laut_sec": "IONQ, INC.",
+ "kaufdatum": "2025-11-03",
+ "roh": {
+  "umsatz": {
+   "wert": 43073000,
+   "bilanzstichtag": "2024-12-31",
+   "eingereicht": "2025-02-26",
+   "einheit": "USD",
+   "begriff": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax"
+  },
+  "eps": {
+   "wert": -1.56,
+   "bilanzstichtag": "2024-12-31",
+   "eingereicht": "2025-02-26",
+   "einheit": "USD/shares",
+   "begriff": "us-gaap:EarningsPerShareDiluted"
+  },
+  "gewinn": {
+   "wert": -331647000,
+   "bilanzstichtag": "2024-12-31",
+   "eingereicht": "2025-02-26",
+   "einheit": "USD",
+   "begriff": "us-gaap:NetIncomeLoss"
+  },
+  "ebit": {
+   "wert": -232455000,
+   "bilanzstichtag": "2024-12-31",
+   "eingereicht": "2025-02-26",
+   "einheit": "USD",
+   "begriff": "us-gaap:OperatingIncomeLoss"
+  },
+  "abschreibung": {
+   "wert": 18654000,
+   "bilanzstichtag": "2024-12-31",
+   "eingereicht": "2025-02-26",
+   "einheit": "USD",
+   "begriff": "us-gaap:DepreciationAndAmortization"
+  },
+  "abschr_sach": {
+   "wert": 13000000,
+   "bilanzstichtag": "2024-12-31",
+   "eingereicht": "2025-02-26",
+   "einheit": "USD",
+   "begriff": "us-gaap:Depreciation"
+  },
+  "abschr_immat": {
+   "wert": 5600000,
+   "bilanzstichtag": "2024-12-31",
+   "eingereicht": "2025-02-26",
+   "einheit": "USD",
+   "begriff": "us-gaap:AmortizationOfIntangibleAssets"
+  },
+  "zins": {
+   "wert": null,
+   "bilanzstichtag": null,
+   "eingereicht": null,
+   "einheit": null,
+   "begriff": null
+  },
+  "steuern": {
+   "wert": 59000,
+   "bilanzstichtag": "2024-12-31",
+   "eingereicht": "2025-02-26",
+   "einheit": "USD",
+   "begriff": "us-gaap:IncomeTaxExpenseBenefit"
+  },
+  "vorsteuer": {
+   "wert": -331588000,
+   "bilanzstichtag": "2024-12-31",
+   "eingereicht": "2025-02-26",
+   "einheit": "USD",
+   "begriff": "us-gaap:IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest"
+  },
+  "ek": {
+   "wert": 383862000,
+   "bilanzstichtag": "2024-12-31",
+   "eingereicht": "2025-02-26",
+   "einheit": "USD",
+   "begriff": "us-gaap:StockholdersEquity"
+  },
+  "aktiva": {
+   "wert": 508388000,
+   "bilanzstichtag": "2024-12-31",
+   "eingereicht": "2025-02-26",
+   "einheit": "USD",
+   "begriff": "us-gaap:Assets"
+  },
+  "uml": {
+   "wert": 378802000,
+   "bilanzstichtag": "2024-12-31",
+   "eingereicht": "2025-02-26",
+   "einheit": "USD",
+   "begriff": "us-gaap:AssetsCurrent"
+  },
+  "kurz": {
+   "wert": 36085000,
+   "bilanzstichtag": "2024-12-31",
+   "eingereicht": "2025-02-26",
+   "einheit": "USD",
+   "begriff": "us-gaap:LiabilitiesCurrent"
+  },
+  "kasse": {
+   "wert": 54393000,
+   "bilanzstichtag": "2024-12-31",
+   "eingereicht": "2025-02-26",
+   "einheit": "USD",
+   "begriff": "us-gaap:CashAndCashEquivalentsAtCarryingValue"
+  },
+  "schulden_lang": {
+   "wert": null,
+   "bilanzstichtag": null,
+   "eingereicht": null,
+   "einheit": null,
+   "begriff": null
+  },
+  "schulden_kurz": {
+   "wert": null,
+   "bilanzstichtag": null,
+   "eingereicht": null,
+   "einheit": null,
+   "begriff": null
+  },
+  "stueck": {
+   "wert": 296837796,
+   "bilanzstichtag": "2025-07-30",
+   "eingereicht": "2025-08-06",
+   "einheit": "shares",
+   "begriff": "dei:EntityCommonStockSharesOutstanding"
+  },
+  "cfo": {
+   "wert": -105683000,
+   "bilanzstichtag": "2024-12-31",
+   "eingereicht": "2025-02-26",
+   "einheit": "USD",
+   "begriff": "us-gaap:NetCashProvidedByUsedInOperatingActivities"
+  },
+  "dividende_je_aktie": {
+   "wert": null,
+   "bilanzstichtag": null,
+   "eingereicht": null,
+   "einheit": null,
+   "begriff": null
+  },
+  "umsatz_vj": {
+   "wert": 22042000,
+   "bilanzstichtag": "2023-12-31",
+   "eingereicht": "2025-02-26"
+  },
+  "gewinn_vj": {
+   "wert": -157771000,
+   "bilanzstichtag": "2023-12-31",
+   "eingereicht": "2025-02-26"
+  },
+  "dividende_je_aktie_vj": {
+   "wert": null,
+   "bilanzstichtag": null,
+   "eingereicht": null
+  }
+ },
+ "luecken": {
+  "zins": "im Abschluss zum 2024-12-31 nicht unter einem der bekannten Begriffe gemeldet",
+  "schulden_lang": "im Abschluss zum 2024-12-31 nicht unter einem der bekannten Begriffe gemeldet",
+  "schulden_kurz": "im Abschluss zum 2024-12-31 nicht unter einem der bekannten Begriffe gemeldet",
+  "dividende_je_aktie": "im Abschluss zum 2024-12-31 nicht unter einem der bekannten Begriffe gemeldet",
+  "dividende_je_aktie_vj": "kein Vorjahreswert fuer die Wachstumsrechnung gefunden"
+ },
+ "bilanzjahr": "2024-12-31",
+ "zuletzt_eingereicht": "2025-02-26",
+ "waehrung": "USD"
+}

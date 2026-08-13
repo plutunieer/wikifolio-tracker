@@ -1,0 +1,172 @@
+{
+ "isin": "US65339F1012",
+ "name": "NextEra Energy",
+ "cik": 753308,
+ "quelle": "SEC EDGAR",
+ "firma_laut_sec": "NEXTERA ENERGY INC",
+ "kaufdatum": "2022-06-23",
+ "roh": {
+  "umsatz": {
+   "wert": 18800000000,
+   "bilanzstichtag": "2021-12-31",
+   "eingereicht": "2022-02-18",
+   "einheit": "USD",
+   "begriff": "us-gaap:RevenueFromContractWithCustomerIncludingAssessedTax"
+  },
+  "eps": {
+   "wert": 1.81,
+   "bilanzstichtag": "2021-12-31",
+   "eingereicht": "2022-02-18",
+   "einheit": "USD/shares",
+   "begriff": "us-gaap:EarningsPerShareDiluted"
+  },
+  "gewinn": {
+   "wert": 3573000000,
+   "bilanzstichtag": "2021-12-31",
+   "eingereicht": "2022-02-18",
+   "einheit": "USD",
+   "begriff": "us-gaap:NetIncomeLoss"
+  },
+  "ebit": {
+   "wert": 2913000000,
+   "bilanzstichtag": "2021-12-31",
+   "eingereicht": "2022-02-18",
+   "einheit": "USD",
+   "begriff": "us-gaap:OperatingIncomeLoss"
+  },
+  "abschreibung": {
+   "wert": 3924000000,
+   "bilanzstichtag": "2021-12-31",
+   "eingereicht": "2022-02-18",
+   "einheit": "USD",
+   "begriff": "us-gaap:DepreciationAndAmortization"
+  },
+  "abschr_sach": {
+   "wert": null,
+   "bilanzstichtag": null,
+   "eingereicht": null,
+   "einheit": null,
+   "begriff": null
+  },
+  "abschr_immat": {
+   "wert": 25000000,
+   "bilanzstichtag": "2021-12-31",
+   "eingereicht": "2022-02-18",
+   "einheit": "USD",
+   "begriff": "us-gaap:AmortizationOfIntangibleAssets"
+  },
+  "zins": {
+   "wert": null,
+   "bilanzstichtag": null,
+   "eingereicht": null,
+   "einheit": null,
+   "begriff": null
+  },
+  "steuern": {
+   "wert": 348000000,
+   "bilanzstichtag": "2021-12-31",
+   "eingereicht": "2022-02-18",
+   "einheit": "USD",
+   "begriff": "us-gaap:IncomeTaxExpenseBenefit"
+  },
+  "vorsteuer": {
+   "wert": 3175000000,
+   "bilanzstichtag": "2021-12-31",
+   "eingereicht": "2022-02-18",
+   "einheit": "USD",
+   "begriff": "us-gaap:IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest"
+  },
+  "ek": {
+   "wert": 37202000000,
+   "bilanzstichtag": "2021-12-31",
+   "eingereicht": "2022-02-18",
+   "einheit": "USD",
+   "begriff": "us-gaap:StockholdersEquity"
+  },
+  "aktiva": {
+   "wert": 140912000000,
+   "bilanzstichtag": "2021-12-31",
+   "eingereicht": "2022-02-18",
+   "einheit": "USD",
+   "begriff": "us-gaap:Assets"
+  },
+  "uml": {
+   "wert": 9288000000,
+   "bilanzstichtag": "2021-12-31",
+   "eingereicht": "2022-02-18",
+   "einheit": "USD",
+   "begriff": "us-gaap:AssetsCurrent"
+  },
+  "kurz": {
+   "wert": 17437000000,
+   "bilanzstichtag": "2021-12-31",
+   "eingereicht": "2022-02-18",
+   "einheit": "USD",
+   "begriff": "us-gaap:LiabilitiesCurrent"
+  },
+  "kasse": {
+   "wert": 639000000,
+   "bilanzstichtag": "2021-12-31",
+   "eingereicht": "2022-02-18",
+   "einheit": "USD",
+   "begriff": "us-gaap:CashAndCashEquivalentsAtCarryingValue"
+  },
+  "schulden_lang": {
+   "wert": 50960000000,
+   "bilanzstichtag": "2021-12-31",
+   "eingereicht": "2022-02-18",
+   "einheit": "USD",
+   "begriff": "us-gaap:LongTermDebtNoncurrent"
+  },
+  "schulden_kurz": {
+   "wert": 1785000000,
+   "bilanzstichtag": "2021-12-31",
+   "eingereicht": "2022-02-18",
+   "einheit": "USD",
+   "begriff": "us-gaap:LongTermDebtCurrent"
+  },
+  "stueck": {
+   "wert": 1964499706,
+   "bilanzstichtag": "2022-03-31",
+   "eingereicht": "2022-04-22",
+   "einheit": "shares",
+   "begriff": "dei:EntityCommonStockSharesOutstanding"
+  },
+  "cfo": {
+   "wert": 7553000000,
+   "bilanzstichtag": "2021-12-31",
+   "eingereicht": "2022-02-18",
+   "einheit": "USD",
+   "begriff": "us-gaap:NetCashProvidedByUsedInOperatingActivities"
+  },
+  "dividende_je_aktie": {
+   "wert": 1.54,
+   "bilanzstichtag": "2021-12-31",
+   "eingereicht": "2022-02-18",
+   "einheit": "USD/shares",
+   "begriff": "us-gaap:CommonStockDividendsPerShareCashPaid"
+  },
+  "umsatz_vj": {
+   "wert": 17000000000,
+   "bilanzstichtag": "2020-12-31",
+   "eingereicht": "2022-02-18"
+  },
+  "gewinn_vj": {
+   "wert": 2919000000,
+   "bilanzstichtag": "2020-12-31",
+   "eingereicht": "2022-02-18"
+  },
+  "dividende_je_aktie_vj": {
+   "wert": 1.4,
+   "bilanzstichtag": "2020-12-31",
+   "eingereicht": "2022-02-18"
+  }
+ },
+ "luecken": {
+  "abschr_sach": "im Abschluss zum 2021-12-31 nicht unter einem der bekannten Begriffe gemeldet",
+  "zins": "im Abschluss zum 2021-12-31 nicht unter einem der bekannten Begriffe gemeldet"
+ },
+ "bilanzjahr": "2021-12-31",
+ "zuletzt_eingereicht": "2022-02-18",
+ "waehrung": "USD"
+}

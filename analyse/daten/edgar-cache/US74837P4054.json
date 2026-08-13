@@ -1,0 +1,175 @@
+{
+ "isin": "US74837P4054",
+ "name": "QuickLogic",
+ "cik": 882508,
+ "quelle": "SEC EDGAR",
+ "firma_laut_sec": "QUICKLOGIC Corp",
+ "kaufdatum": "2026-05-20",
+ "roh": {
+  "umsatz": {
+   "wert": 13774000,
+   "bilanzstichtag": "2025-12-28",
+   "eingereicht": "2026-03-27",
+   "einheit": "USD",
+   "begriff": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax"
+  },
+  "eps": {
+   "wert": -0.91,
+   "bilanzstichtag": "2025-12-28",
+   "eingereicht": "2026-03-27",
+   "einheit": "USD/shares",
+   "begriff": "us-gaap:EarningsPerShareDiluted"
+  },
+  "gewinn": {
+   "wert": -14816000,
+   "bilanzstichtag": "2025-12-28",
+   "eingereicht": "2026-03-27",
+   "einheit": "USD",
+   "begriff": "us-gaap:NetIncomeLoss"
+  },
+  "ebit": {
+   "wert": -11919000,
+   "bilanzstichtag": "2025-12-28",
+   "eingereicht": "2026-03-27",
+   "einheit": "USD",
+   "begriff": "us-gaap:OperatingIncomeLoss"
+  },
+  "abschreibung": {
+   "wert": 5372000,
+   "bilanzstichtag": "2025-12-28",
+   "eingereicht": "2026-03-27",
+   "einheit": "USD",
+   "begriff": "us-gaap:DepreciationAmortizationAndAccretionNet"
+  },
+  "abschr_sach": {
+   "wert": null,
+   "bilanzstichtag": null,
+   "eingereicht": null,
+   "einheit": null,
+   "begriff": null
+  },
+  "abschr_immat": {
+   "wert": null,
+   "bilanzstichtag": null,
+   "eingereicht": null,
+   "einheit": null,
+   "begriff": null
+  },
+  "zins": {
+   "wert": 370000,
+   "bilanzstichtag": "2025-12-28",
+   "eingereicht": "2026-03-27",
+   "einheit": "USD",
+   "begriff": "us-gaap:InterestExpense"
+  },
+  "steuern": {
+   "wert": 18000,
+   "bilanzstichtag": "2025-12-28",
+   "eingereicht": "2026-03-27",
+   "einheit": "USD",
+   "begriff": "us-gaap:IncomeTaxExpenseBenefit"
+  },
+  "vorsteuer": {
+   "wert": -12317000,
+   "bilanzstichtag": "2025-12-28",
+   "eingereicht": "2026-03-27",
+   "einheit": "USD",
+   "begriff": "us-gaap:IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest"
+  },
+  "ek": {
+   "wert": 22467000,
+   "bilanzstichtag": "2025-12-31",
+   "eingereicht": "2026-03-27",
+   "einheit": "USD",
+   "begriff": "us-gaap:StockholdersEquity"
+  },
+  "aktiva": {
+   "wert": 44804000,
+   "bilanzstichtag": "2025-12-31",
+   "eingereicht": "2026-03-27",
+   "einheit": "USD",
+   "begriff": "us-gaap:Assets"
+  },
+  "uml": {
+   "wert": 24223000,
+   "bilanzstichtag": "2025-12-31",
+   "eingereicht": "2026-03-27",
+   "einheit": "USD",
+   "begriff": "us-gaap:AssetsCurrent"
+  },
+  "kurz": {
+   "wert": 21285000,
+   "bilanzstichtag": "2025-12-31",
+   "eingereicht": "2026-03-27",
+   "einheit": "USD",
+   "begriff": "us-gaap:LiabilitiesCurrent"
+  },
+  "kasse": {
+   "wert": 18840000,
+   "bilanzstichtag": "2025-12-31",
+   "eingereicht": "2026-03-27",
+   "einheit": "USD",
+   "begriff": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+  },
+  "schulden_lang": {
+   "wert": 2975000,
+   "bilanzstichtag": "2025-12-28",
+   "eingereicht": "2026-03-27",
+   "einheit": "USD",
+   "begriff": "us-gaap:LongTermDebt"
+  },
+  "schulden_kurz": {
+   "wert": null,
+   "bilanzstichtag": null,
+   "eingereicht": null,
+   "einheit": null,
+   "begriff": null
+  },
+  "stueck": {
+   "wert": 18224806,
+   "bilanzstichtag": "2026-05-08",
+   "eingereicht": "2026-05-13",
+   "einheit": "shares",
+   "begriff": "dei:EntityCommonStockSharesOutstanding"
+  },
+  "cfo": {
+   "wert": -3262000,
+   "bilanzstichtag": "2025-12-28",
+   "eingereicht": "2026-03-27",
+   "einheit": "USD",
+   "begriff": "us-gaap:NetCashProvidedByUsedInOperatingActivities"
+  },
+  "dividende_je_aktie": {
+   "wert": null,
+   "bilanzstichtag": null,
+   "eingereicht": null,
+   "einheit": null,
+   "begriff": null
+  },
+  "umsatz_vj": {
+   "wert": 19651000,
+   "bilanzstichtag": "2024-12-29",
+   "eingereicht": "2026-03-27"
+  },
+  "gewinn_vj": {
+   "wert": -3841000,
+   "bilanzstichtag": "2024-12-29",
+   "eingereicht": "2026-03-27"
+  },
+  "dividende_je_aktie_vj": {
+   "wert": null,
+   "bilanzstichtag": null,
+   "eingereicht": null
+  }
+ },
+ "luecken": {
+  "abschr_sach": "im Abschluss zum 2025-12-31 nicht unter einem der bekannten Begriffe gemeldet",
+  "abschr_immat": "im Abschluss zum 2025-12-31 nicht unter einem der bekannten Begriffe gemeldet",
+  "schulden_kurz": "im Abschluss zum 2025-12-31 nicht unter einem der bekannten Begriffe gemeldet",
+  "dividende_je_aktie": "im Abschluss zum 2025-12-31 nicht unter einem der bekannten Begriffe gemeldet",
+  "dividende_je_aktie_vj": "kein Vorjahreswert fuer die Wachstumsrechnung gefunden"
+ },
+ "bilanzjahr": "2025-12-31",
+ "zuletzt_eingereicht": "2026-03-27",
+ "waehrung": "USD"
+}

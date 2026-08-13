@@ -1,0 +1,178 @@
+{
+ "isin": "CA06849F1080",
+ "name": "Barrick Mining",
+ "cik": 756894,
+ "quelle": "SEC EDGAR",
+ "firma_laut_sec": "BARRICK MINING CORP",
+ "kaufdatum": "2025-08-13",
+ "roh": {
+  "umsatz": {
+   "wert": 12922000000,
+   "bilanzstichtag": "2024-12-31",
+   "eingereicht": "2025-03-14",
+   "einheit": "USD",
+   "begriff": "ifrs-full:Revenue"
+  },
+  "eps": {
+   "wert": 1.22,
+   "bilanzstichtag": "2024-12-31",
+   "eingereicht": "2025-03-14",
+   "einheit": "USD/shares",
+   "begriff": "ifrs-full:DilutedEarningsLossPerShare"
+  },
+  "gewinn": {
+   "wert": 3088000000,
+   "bilanzstichtag": "2024-12-31",
+   "eingereicht": "2025-03-14",
+   "einheit": "USD",
+   "begriff": "ifrs-full:ProfitLoss"
+  },
+  "ebit": {
+   "wert": null,
+   "bilanzstichtag": null,
+   "eingereicht": null,
+   "einheit": null,
+   "begriff": null
+  },
+  "abschreibung": {
+   "wert": null,
+   "bilanzstichtag": null,
+   "eingereicht": null,
+   "einheit": null,
+   "begriff": null
+  },
+  "abschr_sach": {
+   "wert": null,
+   "bilanzstichtag": null,
+   "eingereicht": null,
+   "einheit": null,
+   "begriff": null
+  },
+  "abschr_immat": {
+   "wert": null,
+   "bilanzstichtag": null,
+   "eingereicht": null,
+   "einheit": null,
+   "begriff": null
+  },
+  "zins": {
+   "wert": null,
+   "bilanzstichtag": null,
+   "eingereicht": null,
+   "einheit": null,
+   "begriff": null
+  },
+  "steuern": {
+   "wert": 1520000000,
+   "bilanzstichtag": "2024-12-31",
+   "eingereicht": "2025-03-14",
+   "einheit": "USD",
+   "begriff": "ifrs-full:IncomeTaxExpenseContinuingOperations"
+  },
+  "vorsteuer": {
+   "wert": 4608000000,
+   "bilanzstichtag": "2024-12-31",
+   "eingereicht": "2025-03-14",
+   "einheit": "USD",
+   "begriff": "ifrs-full:ProfitLossBeforeTax"
+  },
+  "ek": {
+   "wert": 24290000000,
+   "bilanzstichtag": "2024-12-31",
+   "eingereicht": "2025-03-14",
+   "einheit": "USD",
+   "begriff": "ifrs-full:EquityAttributableToOwnersOfParent"
+  },
+  "aktiva": {
+   "wert": 47626000000,
+   "bilanzstichtag": "2024-12-31",
+   "eingereicht": "2025-03-14",
+   "einheit": "USD",
+   "begriff": "ifrs-full:Assets"
+  },
+  "uml": {
+   "wert": 7632000000,
+   "bilanzstichtag": "2024-12-31",
+   "eingereicht": "2025-03-14",
+   "einheit": "USD",
+   "begriff": "ifrs-full:CurrentAssets"
+  },
+  "kurz": {
+   "wert": 2642000000,
+   "bilanzstichtag": "2024-12-31",
+   "eingereicht": "2025-03-14",
+   "einheit": "USD",
+   "begriff": "ifrs-full:CurrentLiabilities"
+  },
+  "kasse": {
+   "wert": 4074000000,
+   "bilanzstichtag": "2024-12-31",
+   "eingereicht": "2025-03-14",
+   "einheit": "USD",
+   "begriff": "ifrs-full:CashAndCashEquivalents"
+  },
+  "schulden_lang": {
+   "wert": 4705000000,
+   "bilanzstichtag": "2024-12-31",
+   "eingereicht": "2025-03-14",
+   "einheit": "USD",
+   "begriff": "ifrs-full:LongtermBorrowings"
+  },
+  "schulden_kurz": {
+   "wert": null,
+   "bilanzstichtag": null,
+   "eingereicht": null,
+   "einheit": null,
+   "begriff": null
+  },
+  "stueck": {
+   "wert": 1727100407,
+   "bilanzstichtag": "2024-12-31",
+   "eingereicht": "2025-03-14",
+   "einheit": "shares",
+   "begriff": "dei:EntityCommonStockSharesOutstanding"
+  },
+  "cfo": {
+   "wert": 4491000000,
+   "bilanzstichtag": "2024-12-31",
+   "eingereicht": "2025-03-14",
+   "einheit": "USD",
+   "begriff": "ifrs-full:CashFlowsFromUsedInOperatingActivities"
+  },
+  "dividende_je_aktie": {
+   "wert": null,
+   "bilanzstichtag": null,
+   "eingereicht": null,
+   "einheit": null,
+   "begriff": null
+  },
+  "umsatz_vj": {
+   "wert": 11397000000,
+   "bilanzstichtag": "2023-12-31",
+   "eingereicht": "2025-03-14"
+  },
+  "gewinn_vj": {
+   "wert": 1953000000,
+   "bilanzstichtag": "2023-12-31",
+   "eingereicht": "2025-03-14"
+  },
+  "dividende_je_aktie_vj": {
+   "wert": null,
+   "bilanzstichtag": null,
+   "eingereicht": null
+  }
+ },
+ "luecken": {
+  "ebit": "im Abschluss zum 2024-12-31 nicht unter einem der bekannten Begriffe gemeldet",
+  "abschreibung": "im Abschluss zum 2024-12-31 nicht unter einem der bekannten Begriffe gemeldet",
+  "abschr_sach": "im Abschluss zum 2024-12-31 nicht unter einem der bekannten Begriffe gemeldet",
+  "abschr_immat": "im Abschluss zum 2024-12-31 nicht unter einem der bekannten Begriffe gemeldet",
+  "zins": "im Abschluss zum 2024-12-31 nicht unter einem der bekannten Begriffe gemeldet",
+  "schulden_kurz": "im Abschluss zum 2024-12-31 nicht unter einem der bekannten Begriffe gemeldet",
+  "dividende_je_aktie": "im Abschluss zum 2024-12-31 nicht unter einem der bekannten Begriffe gemeldet",
+  "dividende_je_aktie_vj": "kein Vorjahreswert fuer die Wachstumsrechnung gefunden"
+ },
+ "bilanzjahr": "2024-12-31",
+ "zuletzt_eingereicht": "2025-03-14",
+ "waehrung": "USD"
+}

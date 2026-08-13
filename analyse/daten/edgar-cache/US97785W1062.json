@@ -1,0 +1,173 @@
+{
+ "isin": "US97785W1062",
+ "name": "WOLFSPEED INC. O.N.",
+ "cik": 895419,
+ "quelle": "SEC EDGAR",
+ "firma_laut_sec": "WOLFSPEED, INC.",
+ "kaufdatum": "2026-05-04",
+ "roh": {
+  "umsatz": {
+   "wert": 757600000,
+   "bilanzstichtag": "2025-06-29",
+   "eingereicht": "2025-08-26",
+   "einheit": "USD",
+   "begriff": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax"
+  },
+  "eps": {
+   "wert": -11.39,
+   "bilanzstichtag": "2025-06-29",
+   "eingereicht": "2025-08-26",
+   "einheit": "USD/shares",
+   "begriff": "us-gaap:EarningsPerShareDiluted"
+  },
+  "gewinn": {
+   "wert": -1609200000,
+   "bilanzstichtag": "2025-06-29",
+   "eingereicht": "2025-08-26",
+   "einheit": "USD",
+   "begriff": "us-gaap:NetIncomeLoss"
+  },
+  "ebit": {
+   "wert": -1329200000,
+   "bilanzstichtag": "2025-06-29",
+   "eingereicht": "2025-08-26",
+   "einheit": "USD",
+   "begriff": "us-gaap:OperatingIncomeLoss"
+  },
+  "abschreibung": {
+   "wert": 252100000,
+   "bilanzstichtag": "2025-06-29",
+   "eingereicht": "2025-08-26",
+   "einheit": "USD",
+   "begriff": "us-gaap:DepreciationDepletionAndAmortization"
+  },
+  "abschr_sach": {
+   "wert": 243800000,
+   "bilanzstichtag": "2025-06-29",
+   "eingereicht": "2025-08-26",
+   "einheit": "USD",
+   "begriff": "us-gaap:Depreciation"
+  },
+  "abschr_immat": {
+   "wert": null,
+   "bilanzstichtag": null,
+   "eingereicht": null,
+   "einheit": null,
+   "begriff": null
+  },
+  "zins": {
+   "wert": 315200000,
+   "bilanzstichtag": "2025-06-29",
+   "eingereicht": "2025-08-26",
+   "einheit": "USD",
+   "begriff": "us-gaap:InterestExpenseNonoperating"
+  },
+  "steuern": {
+   "wert": -9700000,
+   "bilanzstichtag": "2025-06-29",
+   "eingereicht": "2025-08-26",
+   "einheit": "USD",
+   "begriff": "us-gaap:IncomeTaxExpenseBenefit"
+  },
+  "vorsteuer": {
+   "wert": -1618900000,
+   "bilanzstichtag": "2025-06-29",
+   "eingereicht": "2025-08-26",
+   "einheit": "USD",
+   "begriff": "us-gaap:IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest"
+  },
+  "ek": {
+   "wert": -447100000,
+   "bilanzstichtag": "2025-06-29",
+   "eingereicht": "2025-08-26",
+   "einheit": "USD",
+   "begriff": "us-gaap:StockholdersEquity"
+  },
+  "aktiva": {
+   "wert": 6854400000,
+   "bilanzstichtag": "2025-06-29",
+   "eingereicht": "2025-08-26",
+   "einheit": "USD",
+   "begriff": "us-gaap:Assets"
+  },
+  "uml": {
+   "wert": 2542200000,
+   "bilanzstichtag": "2025-06-29",
+   "eingereicht": "2025-08-26",
+   "einheit": "USD",
+   "begriff": "us-gaap:AssetsCurrent"
+  },
+  "kurz": {
+   "wert": 7090000000,
+   "bilanzstichtag": "2025-06-29",
+   "eingereicht": "2025-08-26",
+   "einheit": "USD",
+   "begriff": "us-gaap:LiabilitiesCurrent"
+  },
+  "kasse": {
+   "wert": 467200000,
+   "bilanzstichtag": "2025-06-29",
+   "eingereicht": "2025-08-26",
+   "einheit": "USD",
+   "begriff": "us-gaap:CashAndCashEquivalentsAtCarryingValue"
+  },
+  "schulden_lang": {
+   "wert": 6538000000,
+   "bilanzstichtag": "2025-06-29",
+   "eingereicht": "2025-08-26",
+   "einheit": "USD",
+   "begriff": "us-gaap:LongTermDebt"
+  },
+  "schulden_kurz": {
+   "wert": 6538000000,
+   "bilanzstichtag": "2025-06-29",
+   "eingereicht": "2025-08-26",
+   "einheit": "USD",
+   "begriff": "us-gaap:LongTermDebtCurrent"
+  },
+  "stueck": {
+   "wert": 45088678,
+   "bilanzstichtag": "2026-01-31",
+   "eingereicht": "2026-02-06",
+   "einheit": "shares",
+   "begriff": "dei:EntityCommonStockSharesOutstanding"
+  },
+  "cfo": {
+   "wert": -711700000,
+   "bilanzstichtag": "2025-06-29",
+   "eingereicht": "2025-08-26",
+   "einheit": "USD",
+   "begriff": "us-gaap:NetCashProvidedByUsedInOperatingActivities"
+  },
+  "dividende_je_aktie": {
+   "wert": null,
+   "bilanzstichtag": null,
+   "eingereicht": null,
+   "einheit": null,
+   "begriff": null
+  },
+  "umsatz_vj": {
+   "wert": 807200000,
+   "bilanzstichtag": "2024-06-30",
+   "eingereicht": "2025-08-26"
+  },
+  "gewinn_vj": {
+   "wert": -864200000,
+   "bilanzstichtag": "2024-06-30",
+   "eingereicht": "2025-08-26"
+  },
+  "dividende_je_aktie_vj": {
+   "wert": null,
+   "bilanzstichtag": null,
+   "eingereicht": null
+  }
+ },
+ "luecken": {
+  "abschr_immat": "im Abschluss zum 2025-06-29 nicht unter einem der bekannten Begriffe gemeldet",
+  "dividende_je_aktie": "im Abschluss zum 2025-06-29 nicht unter einem der bekannten Begriffe gemeldet",
+  "dividende_je_aktie_vj": "kein Vorjahreswert fuer die Wachstumsrechnung gefunden"
+ },
+ "bilanzjahr": "2025-06-29",
+ "zuletzt_eingereicht": "2025-08-26",
+ "waehrung": "USD"
+}

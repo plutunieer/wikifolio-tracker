@@ -1,0 +1,175 @@
+{
+ "isin": "US26740W1099",
+ "name": "D-WAVE QUANTUM",
+ "cik": 1907982,
+ "quelle": "SEC EDGAR",
+ "firma_laut_sec": "D-WAVE QUANTUM INC.",
+ "kaufdatum": "2025-11-03",
+ "roh": {
+  "umsatz": {
+   "wert": 8827000,
+   "bilanzstichtag": "2024-12-31",
+   "eingereicht": "2025-03-14",
+   "einheit": "USD",
+   "begriff": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax"
+  },
+  "eps": {
+   "wert": -0.75,
+   "bilanzstichtag": "2024-12-31",
+   "eingereicht": "2025-03-14",
+   "einheit": "USD/shares",
+   "begriff": "us-gaap:EarningsPerShareDiluted"
+  },
+  "gewinn": {
+   "wert": -143879000,
+   "bilanzstichtag": "2024-12-31",
+   "eingereicht": "2025-03-14",
+   "einheit": "USD",
+   "begriff": "us-gaap:NetIncomeLoss"
+  },
+  "ebit": {
+   "wert": -77223000,
+   "bilanzstichtag": "2024-12-31",
+   "eingereicht": "2025-03-14",
+   "einheit": "USD",
+   "begriff": "us-gaap:OperatingIncomeLoss"
+  },
+  "abschreibung": {
+   "wert": 1109000,
+   "bilanzstichtag": "2024-12-31",
+   "eingereicht": "2025-03-14",
+   "einheit": "USD",
+   "begriff": "us-gaap:DepreciationDepletionAndAmortization"
+  },
+  "abschr_sach": {
+   "wert": 1000000,
+   "bilanzstichtag": "2024-12-31",
+   "eingereicht": "2025-03-14",
+   "einheit": "USD",
+   "begriff": "us-gaap:Depreciation"
+  },
+  "abschr_immat": {
+   "wert": 100000,
+   "bilanzstichtag": "2024-12-31",
+   "eingereicht": "2025-03-14",
+   "einheit": "USD",
+   "begriff": "us-gaap:AmortizationOfIntangibleAssets"
+  },
+  "zins": {
+   "wert": null,
+   "bilanzstichtag": null,
+   "eingereicht": null,
+   "einheit": null,
+   "begriff": null
+  },
+  "steuern": {
+   "wert": null,
+   "bilanzstichtag": null,
+   "eingereicht": null,
+   "einheit": null,
+   "begriff": null
+  },
+  "vorsteuer": {
+   "wert": -143879000,
+   "bilanzstichtag": "2024-12-31",
+   "eingereicht": "2025-03-14",
+   "einheit": "USD",
+   "begriff": "us-gaap:IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest"
+  },
+  "ek": {
+   "wert": 62646000,
+   "bilanzstichtag": "2024-12-31",
+   "eingereicht": "2025-03-14",
+   "einheit": "USD",
+   "begriff": "us-gaap:StockholdersEquity"
+  },
+  "aktiva": {
+   "wert": 199853000,
+   "bilanzstichtag": "2024-12-31",
+   "eingereicht": "2025-03-14",
+   "einheit": "USD",
+   "begriff": "us-gaap:Assets"
+  },
+  "uml": {
+   "wert": 185040000,
+   "bilanzstichtag": "2024-12-31",
+   "eingereicht": "2025-03-14",
+   "einheit": "USD",
+   "begriff": "us-gaap:AssetsCurrent"
+  },
+  "kurz": {
+   "wert": 30145000,
+   "bilanzstichtag": "2024-12-31",
+   "eingereicht": "2025-03-14",
+   "einheit": "USD",
+   "begriff": "us-gaap:LiabilitiesCurrent"
+  },
+  "kasse": {
+   "wert": 177980000,
+   "bilanzstichtag": "2024-12-31",
+   "eingereicht": "2025-03-14",
+   "einheit": "USD",
+   "begriff": "us-gaap:CashAndCashEquivalentsAtCarryingValue"
+  },
+  "schulden_lang": {
+   "wert": 30128000,
+   "bilanzstichtag": "2024-12-31",
+   "eingereicht": "2025-03-14",
+   "einheit": "USD",
+   "begriff": "us-gaap:LongTermDebtNoncurrent"
+  },
+  "schulden_kurz": {
+   "wert": null,
+   "bilanzstichtag": null,
+   "eingereicht": null,
+   "einheit": null,
+   "begriff": null
+  },
+  "stueck": {
+   "wert": 338605149,
+   "bilanzstichtag": "2025-08-05",
+   "eingereicht": "2025-08-07",
+   "einheit": "shares",
+   "begriff": "dei:EntityCommonStockSharesOutstanding"
+  },
+  "cfo": {
+   "wert": -42643000,
+   "bilanzstichtag": "2024-12-31",
+   "eingereicht": "2025-03-14",
+   "einheit": "USD",
+   "begriff": "us-gaap:NetCashProvidedByUsedInOperatingActivities"
+  },
+  "dividende_je_aktie": {
+   "wert": null,
+   "bilanzstichtag": null,
+   "eingereicht": null,
+   "einheit": null,
+   "begriff": null
+  },
+  "umsatz_vj": {
+   "wert": 8758000,
+   "bilanzstichtag": "2023-12-31",
+   "eingereicht": "2025-03-14"
+  },
+  "gewinn_vj": {
+   "wert": -82715000,
+   "bilanzstichtag": "2023-12-31",
+   "eingereicht": "2025-03-14"
+  },
+  "dividende_je_aktie_vj": {
+   "wert": null,
+   "bilanzstichtag": null,
+   "eingereicht": null
+  }
+ },
+ "luecken": {
+  "zins": "im Abschluss zum 2024-12-31 nicht unter einem der bekannten Begriffe gemeldet",
+  "steuern": "im Abschluss zum 2024-12-31 nicht unter einem der bekannten Begriffe gemeldet",
+  "schulden_kurz": "im Abschluss zum 2024-12-31 nicht unter einem der bekannten Begriffe gemeldet",
+  "dividende_je_aktie": "im Abschluss zum 2024-12-31 nicht unter einem der bekannten Begriffe gemeldet",
+  "dividende_je_aktie_vj": "kein Vorjahreswert fuer die Wachstumsrechnung gefunden"
+ },
+ "bilanzjahr": "2024-12-31",
+ "zuletzt_eingereicht": "2025-03-14",
+ "waehrung": "USD"
+}

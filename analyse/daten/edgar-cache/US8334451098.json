@@ -1,0 +1,174 @@
+{
+ "isin": "US8334451098",
+ "name": "Snowflake",
+ "cik": 1640147,
+ "quelle": "SEC EDGAR",
+ "firma_laut_sec": "SNOWFLAKE INC.",
+ "kaufdatum": "2025-11-03",
+ "roh": {
+  "umsatz": {
+   "wert": 3626396000,
+   "bilanzstichtag": "2025-01-31",
+   "eingereicht": "2025-03-21",
+   "einheit": "USD",
+   "begriff": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax"
+  },
+  "eps": {
+   "wert": -3.86,
+   "bilanzstichtag": "2025-01-31",
+   "eingereicht": "2025-03-21",
+   "einheit": "USD/shares",
+   "begriff": "us-gaap:EarningsPerShareDiluted"
+  },
+  "gewinn": {
+   "wert": -1285640000,
+   "bilanzstichtag": "2025-01-31",
+   "eingereicht": "2025-03-21",
+   "einheit": "USD",
+   "begriff": "us-gaap:NetIncomeLoss"
+  },
+  "ebit": {
+   "wert": -1456010000,
+   "bilanzstichtag": "2025-01-31",
+   "eingereicht": "2025-03-21",
+   "einheit": "USD",
+   "begriff": "us-gaap:OperatingIncomeLoss"
+  },
+  "abschreibung": {
+   "wert": 182508000,
+   "bilanzstichtag": "2025-01-31",
+   "eingereicht": "2025-03-21",
+   "einheit": "USD",
+   "begriff": "us-gaap:DepreciationDepletionAndAmortization"
+  },
+  "abschr_sach": {
+   "wert": 85600000,
+   "bilanzstichtag": "2025-01-31",
+   "eingereicht": "2025-03-21",
+   "einheit": "USD",
+   "begriff": "us-gaap:Depreciation"
+  },
+  "abschr_immat": {
+   "wert": 96900000,
+   "bilanzstichtag": "2025-01-31",
+   "eingereicht": "2025-03-21",
+   "einheit": "USD",
+   "begriff": "us-gaap:AmortizationOfIntangibleAssets"
+  },
+  "zins": {
+   "wert": 2759000,
+   "bilanzstichtag": "2025-01-31",
+   "eingereicht": "2025-03-21",
+   "einheit": "USD",
+   "begriff": "us-gaap:InterestExpenseNonoperating"
+  },
+  "steuern": {
+   "wert": 4113000,
+   "bilanzstichtag": "2025-01-31",
+   "eingereicht": "2025-03-21",
+   "einheit": "USD",
+   "begriff": "us-gaap:IncomeTaxExpenseBenefit"
+  },
+  "vorsteuer": {
+   "wert": -1285099000,
+   "bilanzstichtag": "2025-01-31",
+   "eingereicht": "2025-03-21",
+   "einheit": "USD",
+   "begriff": "us-gaap:IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest"
+  },
+  "ek": {
+   "wert": 2999929000,
+   "bilanzstichtag": "2025-01-31",
+   "eingereicht": "2025-03-21",
+   "einheit": "USD",
+   "begriff": "us-gaap:StockholdersEquity"
+  },
+  "aktiva": {
+   "wert": 9033938000,
+   "bilanzstichtag": "2025-01-31",
+   "eingereicht": "2025-03-21",
+   "einheit": "USD",
+   "begriff": "us-gaap:Assets"
+  },
+  "uml": {
+   "wert": 5869372000,
+   "bilanzstichtag": "2025-01-31",
+   "eingereicht": "2025-03-21",
+   "einheit": "USD",
+   "begriff": "us-gaap:AssetsCurrent"
+  },
+  "kurz": {
+   "wert": 3301183000,
+   "bilanzstichtag": "2025-01-31",
+   "eingereicht": "2025-03-21",
+   "einheit": "USD",
+   "begriff": "us-gaap:LiabilitiesCurrent"
+  },
+  "kasse": {
+   "wert": 2628798000,
+   "bilanzstichtag": "2025-01-31",
+   "eingereicht": "2025-03-21",
+   "einheit": "USD",
+   "begriff": "us-gaap:CashAndCashEquivalentsAtCarryingValue"
+  },
+  "schulden_lang": {
+   "wert": null,
+   "bilanzstichtag": null,
+   "eingereicht": null,
+   "einheit": null,
+   "begriff": null
+  },
+  "schulden_kurz": {
+   "wert": null,
+   "bilanzstichtag": null,
+   "eingereicht": null,
+   "einheit": null,
+   "begriff": null
+  },
+  "stueck": {
+   "wert": 338800000,
+   "bilanzstichtag": "2025-08-22",
+   "eingereicht": "2025-09-05",
+   "einheit": "shares",
+   "begriff": "dei:EntityCommonStockSharesOutstanding"
+  },
+  "cfo": {
+   "wert": 959764000,
+   "bilanzstichtag": "2025-01-31",
+   "eingereicht": "2025-03-21",
+   "einheit": "USD",
+   "begriff": "us-gaap:NetCashProvidedByUsedInOperatingActivities"
+  },
+  "dividende_je_aktie": {
+   "wert": null,
+   "bilanzstichtag": null,
+   "eingereicht": null,
+   "einheit": null,
+   "begriff": null
+  },
+  "umsatz_vj": {
+   "wert": 2806489000,
+   "bilanzstichtag": "2024-01-31",
+   "eingereicht": "2025-03-21"
+  },
+  "gewinn_vj": {
+   "wert": -836097000,
+   "bilanzstichtag": "2024-01-31",
+   "eingereicht": "2025-03-21"
+  },
+  "dividende_je_aktie_vj": {
+   "wert": null,
+   "bilanzstichtag": null,
+   "eingereicht": null
+  }
+ },
+ "luecken": {
+  "schulden_lang": "im Abschluss zum 2025-01-31 nicht unter einem der bekannten Begriffe gemeldet",
+  "schulden_kurz": "im Abschluss zum 2025-01-31 nicht unter einem der bekannten Begriffe gemeldet",
+  "dividende_je_aktie": "im Abschluss zum 2025-01-31 nicht unter einem der bekannten Begriffe gemeldet",
+  "dividende_je_aktie_vj": "kein Vorjahreswert fuer die Wachstumsrechnung gefunden"
+ },
+ "bilanzjahr": "2025-01-31",
+ "zuletzt_eingereicht": "2025-03-21",
+ "waehrung": "USD"
+}

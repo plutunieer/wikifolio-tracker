@@ -1,0 +1,172 @@
+{
+ "isin": "US5951121038",
+ "name": "Micron Technology",
+ "cik": 723125,
+ "quelle": "SEC EDGAR",
+ "firma_laut_sec": "Micron Technology, Inc.",
+ "kaufdatum": "2022-03-16",
+ "roh": {
+  "umsatz": {
+   "wert": 27705000000,
+   "bilanzstichtag": "2021-09-02",
+   "eingereicht": "2021-10-08",
+   "einheit": "USD",
+   "begriff": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax"
+  },
+  "eps": {
+   "wert": 5.14,
+   "bilanzstichtag": "2021-09-02",
+   "eingereicht": "2021-10-08",
+   "einheit": "USD/shares",
+   "begriff": "us-gaap:EarningsPerShareDiluted"
+  },
+  "gewinn": {
+   "wert": 5861000000,
+   "bilanzstichtag": "2021-09-02",
+   "eingereicht": "2021-10-08",
+   "einheit": "USD",
+   "begriff": "us-gaap:NetIncomeLoss"
+  },
+  "ebit": {
+   "wert": 6283000000,
+   "bilanzstichtag": "2021-09-02",
+   "eingereicht": "2021-10-08",
+   "einheit": "USD",
+   "begriff": "us-gaap:OperatingIncomeLoss"
+  },
+  "abschreibung": {
+   "wert": 6214000000,
+   "bilanzstichtag": "2021-09-02",
+   "eingereicht": "2021-10-08",
+   "einheit": "USD",
+   "begriff": "us-gaap:DepreciationDepletionAndAmortization"
+  },
+  "abschr_sach": {
+   "wert": 6130000000,
+   "bilanzstichtag": "2021-09-02",
+   "eingereicht": "2021-10-08",
+   "einheit": "USD",
+   "begriff": "us-gaap:Depreciation"
+  },
+  "abschr_immat": {
+   "wert": 82000000,
+   "bilanzstichtag": "2021-09-02",
+   "eingereicht": "2021-10-08",
+   "einheit": "USD",
+   "begriff": "us-gaap:AmortizationOfIntangibleAssets"
+  },
+  "zins": {
+   "wert": 183000000,
+   "bilanzstichtag": "2021-09-02",
+   "eingereicht": "2021-10-08",
+   "einheit": "USD",
+   "begriff": "us-gaap:InterestExpense"
+  },
+  "steuern": {
+   "wert": 394000000,
+   "bilanzstichtag": "2021-09-02",
+   "eingereicht": "2021-10-08",
+   "einheit": "USD",
+   "begriff": "us-gaap:IncomeTaxExpenseBenefit"
+  },
+  "vorsteuer": {
+   "wert": 6218000000,
+   "bilanzstichtag": "2021-09-02",
+   "eingereicht": "2021-10-08",
+   "einheit": "USD",
+   "begriff": "us-gaap:IncomeLossFromContinuingOperationsBeforeIncomeTaxesMinorityInterestAndIncomeLossFromEquityMethodInvestments"
+  },
+  "ek": {
+   "wert": 43933000000,
+   "bilanzstichtag": "2021-09-02",
+   "eingereicht": "2021-10-08",
+   "einheit": "USD",
+   "begriff": "us-gaap:StockholdersEquity"
+  },
+  "aktiva": {
+   "wert": 58849000000,
+   "bilanzstichtag": "2021-09-02",
+   "eingereicht": "2021-10-08",
+   "einheit": "USD",
+   "begriff": "us-gaap:Assets"
+  },
+  "uml": {
+   "wert": 19907000000,
+   "bilanzstichtag": "2021-09-02",
+   "eingereicht": "2021-10-08",
+   "einheit": "USD",
+   "begriff": "us-gaap:AssetsCurrent"
+  },
+  "kurz": {
+   "wert": 6424000000,
+   "bilanzstichtag": "2021-09-02",
+   "eingereicht": "2021-10-08",
+   "einheit": "USD",
+   "begriff": "us-gaap:LiabilitiesCurrent"
+  },
+  "kasse": {
+   "wert": 7763000000,
+   "bilanzstichtag": "2021-09-02",
+   "eingereicht": "2021-10-08",
+   "einheit": "USD",
+   "begriff": "us-gaap:CashAndCashEquivalentsAtCarryingValue"
+  },
+  "schulden_lang": {
+   "wert": 6621000000,
+   "bilanzstichtag": "2021-09-02",
+   "eingereicht": "2021-10-08",
+   "einheit": "USD",
+   "begriff": "us-gaap:LongTermDebtAndCapitalLeaseObligations"
+  },
+  "schulden_kurz": {
+   "wert": 155000000,
+   "bilanzstichtag": "2021-09-02",
+   "eingereicht": "2021-10-08",
+   "einheit": "USD",
+   "begriff": "us-gaap:DebtCurrent"
+  },
+  "stueck": {
+   "wert": 1119777110,
+   "bilanzstichtag": "2022-01-03",
+   "eingereicht": "2022-01-06",
+   "einheit": "shares",
+   "begriff": "dei:EntityCommonStockSharesOutstanding"
+  },
+  "cfo": {
+   "wert": 12468000000,
+   "bilanzstichtag": "2021-09-02",
+   "eingereicht": "2021-10-08",
+   "einheit": "USD",
+   "begriff": "us-gaap:NetCashProvidedByUsedInOperatingActivities"
+  },
+  "dividende_je_aktie": {
+   "wert": null,
+   "bilanzstichtag": null,
+   "eingereicht": null,
+   "einheit": null,
+   "begriff": null
+  },
+  "umsatz_vj": {
+   "wert": 21435000000,
+   "bilanzstichtag": "2020-09-03",
+   "eingereicht": "2021-10-08"
+  },
+  "gewinn_vj": {
+   "wert": 2687000000,
+   "bilanzstichtag": "2020-09-03",
+   "eingereicht": "2021-10-08"
+  },
+  "dividende_je_aktie_vj": {
+   "wert": null,
+   "bilanzstichtag": null,
+   "eingereicht": null
+  }
+ },
+ "luecken": {
+  "dividende_je_aktie": "im Abschluss zum 2021-09-02 nicht unter einem der bekannten Begriffe gemeldet",
+  "dividende_je_aktie_vj": "kein Vorjahreswert fuer die Wachstumsrechnung gefunden"
+ },
+ "bilanzjahr": "2021-09-02",
+ "zuletzt_eingereicht": "2021-10-08",
+ "waehrung": "USD"
+}

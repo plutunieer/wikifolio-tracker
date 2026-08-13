@@ -1,0 +1,173 @@
+{
+ "isin": "US05988J1034",
+ "name": "Bandwidth",
+ "cik": 1514416,
+ "quelle": "SEC EDGAR",
+ "firma_laut_sec": "BANDWIDTH INC.",
+ "kaufdatum": "2026-05-11",
+ "roh": {
+  "umsatz": {
+   "wert": 753817000,
+   "bilanzstichtag": "2025-12-31",
+   "eingereicht": "2026-02-19",
+   "einheit": "USD",
+   "begriff": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax"
+  },
+  "eps": {
+   "wert": -0.43,
+   "bilanzstichtag": "2025-12-31",
+   "eingereicht": "2026-02-19",
+   "einheit": "USD/shares",
+   "begriff": "us-gaap:EarningsPerShareDiluted"
+  },
+  "gewinn": {
+   "wert": -12912000,
+   "bilanzstichtag": "2025-12-31",
+   "eingereicht": "2026-02-19",
+   "einheit": "USD",
+   "begriff": "us-gaap:NetIncomeLoss"
+  },
+  "ebit": {
+   "wert": -14369000,
+   "bilanzstichtag": "2025-12-31",
+   "eingereicht": "2026-02-19",
+   "einheit": "USD",
+   "begriff": "us-gaap:OperatingIncomeLoss"
+  },
+  "abschreibung": {
+   "wert": null,
+   "bilanzstichtag": null,
+   "eingereicht": null,
+   "einheit": null,
+   "begriff": null
+  },
+  "abschr_sach": {
+   "wert": 35670000,
+   "bilanzstichtag": "2025-12-31",
+   "eingereicht": "2026-02-19",
+   "einheit": "USD",
+   "begriff": "us-gaap:Depreciation"
+  },
+  "abschr_immat": {
+   "wert": 18094000,
+   "bilanzstichtag": "2025-12-31",
+   "eingereicht": "2026-02-19",
+   "einheit": "USD",
+   "begriff": "us-gaap:AmortizationOfIntangibleAssets"
+  },
+  "zins": {
+   "wert": 2421000,
+   "bilanzstichtag": "2025-12-31",
+   "eingereicht": "2026-02-19",
+   "einheit": "USD",
+   "begriff": "us-gaap:InterestExpenseDebt"
+  },
+  "steuern": {
+   "wert": -3679000,
+   "bilanzstichtag": "2025-12-31",
+   "eingereicht": "2026-02-19",
+   "einheit": "USD",
+   "begriff": "us-gaap:IncomeTaxExpenseBenefit"
+  },
+  "vorsteuer": {
+   "wert": null,
+   "bilanzstichtag": null,
+   "eingereicht": null,
+   "einheit": null,
+   "begriff": null
+  },
+  "ek": {
+   "wert": 399973000,
+   "bilanzstichtag": "2025-12-31",
+   "eingereicht": "2026-02-19",
+   "einheit": "USD",
+   "begriff": "us-gaap:StockholdersEquity"
+  },
+  "aktiva": {
+   "wert": 1052627000,
+   "bilanzstichtag": "2025-12-31",
+   "eingereicht": "2026-02-19",
+   "einheit": "USD",
+   "begriff": "us-gaap:Assets"
+  },
+  "uml": {
+   "wert": 219060000,
+   "bilanzstichtag": "2025-12-31",
+   "eingereicht": "2026-02-19",
+   "einheit": "USD",
+   "begriff": "us-gaap:AssetsCurrent"
+  },
+  "kurz": {
+   "wert": 154067000,
+   "bilanzstichtag": "2025-12-31",
+   "eingereicht": "2026-02-19",
+   "einheit": "USD",
+   "begriff": "us-gaap:LiabilitiesCurrent"
+  },
+  "kasse": {
+   "wert": 102788000,
+   "bilanzstichtag": "2025-12-31",
+   "eingereicht": "2026-02-19",
+   "einheit": "USD",
+   "begriff": "us-gaap:CashAndCashEquivalentsAtCarryingValue"
+  },
+  "schulden_lang": {
+   "wert": 247562000,
+   "bilanzstichtag": "2025-12-31",
+   "eingereicht": "2026-02-19",
+   "einheit": "USD",
+   "begriff": "us-gaap:LongTermDebtNoncurrent"
+  },
+  "schulden_kurz": {
+   "wert": null,
+   "bilanzstichtag": null,
+   "eingereicht": null,
+   "einheit": null,
+   "begriff": null
+  },
+  "stueck": {
+   "wert": 29996861,
+   "bilanzstichtag": "2025-12-31",
+   "eingereicht": "2026-02-19",
+   "einheit": "shares",
+   "begriff": "us-gaap:WeightedAverageNumberOfDilutedSharesOutstanding"
+  },
+  "cfo": {
+   "wert": 89491000,
+   "bilanzstichtag": "2025-12-31",
+   "eingereicht": "2026-02-19",
+   "einheit": "USD",
+   "begriff": "us-gaap:NetCashProvidedByUsedInOperatingActivities"
+  },
+  "dividende_je_aktie": {
+   "wert": 0,
+   "bilanzstichtag": "2025-12-31",
+   "eingereicht": "2026-02-19",
+   "einheit": "USD/shares",
+   "begriff": "us-gaap:CommonStockDividendsPerShareDeclared"
+  },
+  "umsatz_vj": {
+   "wert": 748487000,
+   "bilanzstichtag": "2024-12-31",
+   "eingereicht": "2026-02-19"
+  },
+  "gewinn_vj": {
+   "wert": -6524000,
+   "bilanzstichtag": "2024-12-31",
+   "eingereicht": "2026-02-19"
+  },
+  "dividende_je_aktie_vj": {
+   "wert": 0,
+   "bilanzstichtag": "2024-12-31",
+   "eingereicht": "2026-02-19"
+  }
+ },
+ "luecken": {
+  "abschreibung": "im Abschluss zum 2025-12-31 nicht unter einem der bekannten Begriffe gemeldet",
+  "vorsteuer": "im Abschluss zum 2025-12-31 nicht unter einem der bekannten Begriffe gemeldet",
+  "schulden_kurz": "im Abschluss zum 2025-12-31 nicht unter einem der bekannten Begriffe gemeldet"
+ },
+ "bilanzjahr": "2025-12-31",
+ "zuletzt_eingereicht": "2026-02-19",
+ "waehrung": "USD"
+}

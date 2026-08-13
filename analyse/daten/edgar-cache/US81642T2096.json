@@ -1,0 +1,179 @@
+{
+ "isin": "US81642T2096",
+ "name": "SELLAS Life Sciences",
+ "cik": 1390478,
+ "quelle": "SEC EDGAR",
+ "firma_laut_sec": "SELLAS Life Sciences Group, Inc.",
+ "kaufdatum": "2025-09-19",
+ "roh": {
+  "umsatz": {
+   "wert": null,
+   "bilanzstichtag": null,
+   "eingereicht": null,
+   "einheit": null,
+   "begriff": null
+  },
+  "eps": {
+   "wert": -0.5,
+   "bilanzstichtag": "2024-12-31",
+   "eingereicht": "2025-03-20",
+   "einheit": "USD/shares",
+   "begriff": "us-gaap:EarningsPerShareDiluted"
+  },
+  "gewinn": {
+   "wert": -30881000,
+   "bilanzstichtag": "2024-12-31",
+   "eingereicht": "2025-03-20",
+   "einheit": "USD",
+   "begriff": "us-gaap:NetIncomeLoss"
+  },
+  "ebit": {
+   "wert": -31513000,
+   "bilanzstichtag": "2024-12-31",
+   "eingereicht": "2025-03-20",
+   "einheit": "USD",
+   "begriff": "us-gaap:OperatingIncomeLoss"
+  },
+  "abschreibung": {
+   "wert": null,
+   "bilanzstichtag": null,
+   "eingereicht": null,
+   "einheit": null,
+   "begriff": null
+  },
+  "abschr_sach": {
+   "wert": null,
+   "bilanzstichtag": null,
+   "eingereicht": null,
+   "einheit": null,
+   "begriff": null
+  },
+  "abschr_immat": {
+   "wert": null,
+   "bilanzstichtag": null,
+   "eingereicht": null,
+   "einheit": null,
+   "begriff": null
+  },
+  "zins": {
+   "wert": null,
+   "bilanzstichtag": null,
+   "eingereicht": null,
+   "einheit": null,
+   "begriff": null
+  },
+  "steuern": {
+   "wert": 0,
+   "bilanzstichtag": "2024-12-31",
+   "eingereicht": "2025-03-20",
+   "einheit": "USD",
+   "begriff": "us-gaap:IncomeTaxExpenseBenefit"
+  },
+  "vorsteuer": {
+   "wert": -30881000,
+   "bilanzstichtag": "2024-12-31",
+   "eingereicht": "2025-03-20",
+   "einheit": "USD",
+   "begriff": "us-gaap:IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest"
+  },
+  "ek": {
+   "wert": 9465000,
+   "bilanzstichtag": "2024-12-31",
+   "eingereicht": "2025-03-20",
+   "einheit": "USD",
+   "begriff": "us-gaap:StockholdersEquity"
+  },
+  "aktiva": {
+   "wert": 19432000,
+   "bilanzstichtag": "2024-12-31",
+   "eingereicht": "2025-03-20",
+   "einheit": "USD",
+   "begriff": "us-gaap:Assets"
+  },
+  "uml": {
+   "wert": 16327000,
+   "bilanzstichtag": "2024-12-31",
+   "eingereicht": "2025-03-20",
+   "einheit": "USD",
+   "begriff": "us-gaap:AssetsCurrent"
+  },
+  "kurz": {
+   "wert": 9510000,
+   "bilanzstichtag": "2024-12-31",
+   "eingereicht": "2025-03-20",
+   "einheit": "USD",
+   "begriff": "us-gaap:LiabilitiesCurrent"
+  },
+  "kasse": {
+   "wert": 13886000,
+   "bilanzstichtag": "2024-12-31",
+   "eingereicht": "2025-03-20",
+   "einheit": "USD",
+   "begriff": "us-gaap:CashAndCashEquivalentsAtCarryingValue"
+  },
+  "schulden_lang": {
+   "wert": null,
+   "bilanzstichtag": null,
+   "eingereicht": null,
+   "einheit": null,
+   "begriff": null
+  },
+  "schulden_kurz": {
+   "wert": null,
+   "bilanzstichtag": null,
+   "eingereicht": null,
+   "einheit": null,
+   "begriff": null
+  },
+  "stueck": {
+   "wert": 105297469,
+   "bilanzstichtag": "2025-08-11",
+   "eingereicht": "2025-08-12",
+   "einheit": "shares",
+   "begriff": "dei:EntityCommonStockSharesOutstanding"
+  },
+  "cfo": {
+   "wert": -35402000,
+   "bilanzstichtag": "2024-12-31",
+   "eingereicht": "2025-03-20",
+   "einheit": "USD",
+   "begriff": "us-gaap:NetCashProvidedByUsedInOperatingActivities"
+  },
+  "dividende_je_aktie": {
+   "wert": null,
+   "bilanzstichtag": null,
+   "eingereicht": null,
+   "einheit": null,
+   "begriff": null
+  },
+  "umsatz_vj": {
+   "wert": 0,
+   "bilanzstichtag": "2023-12-31",
+   "eingereicht": "2024-03-28"
+  },
+  "gewinn_vj": {
+   "wert": -37340000,
+   "bilanzstichtag": "2023-12-31",
+   "eingereicht": "2025-03-20"
+  },
+  "dividende_je_aktie_vj": {
+   "wert": null,
+   "bilanzstichtag": null,
+   "eingereicht": null
+  }
+ },
+ "luecken": {
+  "umsatz": "im Abschluss zum 2024-12-31 nicht unter einem der bekannten Begriffe gemeldet",
+  "abschreibung": "im Abschluss zum 2024-12-31 nicht unter einem der bekannten Begriffe gemeldet",
+  "abschr_sach": "im Abschluss zum 2024-12-31 nicht unter einem der bekannten Begriffe gemeldet",
+  "abschr_immat": "im Abschluss zum 2024-12-31 nicht unter einem der bekannten Begriffe gemeldet",
+  "zins": "im Abschluss zum 2024-12-31 nicht unter einem der bekannten Begriffe gemeldet",
+  "schulden_lang": "im Abschluss zum 2024-12-31 nicht unter einem der bekannten Begriffe gemeldet",
+  "schulden_kurz": "im Abschluss zum 2024-12-31 nicht unter einem der bekannten Begriffe gemeldet",
+  "dividende_je_aktie": "im Abschluss zum 2024-12-31 nicht unter einem der bekannten Begriffe gemeldet",
+  "dividende_je_aktie_vj": "kein Vorjahreswert fuer die Wachstumsrechnung gefunden"
+ },
+ "bilanzjahr": "2024-12-31",
+ "zuletzt_eingereicht": "2025-03-20",
+ "waehrung": "USD"
+}

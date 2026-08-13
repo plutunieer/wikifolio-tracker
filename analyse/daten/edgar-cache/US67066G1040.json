@@ -1,0 +1,169 @@
+{
+ "isin": "US67066G1040",
+ "name": "Nvidia",
+ "cik": 1045810,
+ "quelle": "SEC EDGAR",
+ "firma_laut_sec": "NVIDIA CORP",
+ "kaufdatum": "2022-01-07",
+ "roh": {
+  "umsatz": {
+   "wert": 16675000000,
+   "bilanzstichtag": "2021-01-31",
+   "eingereicht": "2021-02-26",
+   "einheit": "USD",
+   "begriff": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax"
+  },
+  "eps": {
+   "wert": 6.9,
+   "bilanzstichtag": "2021-01-31",
+   "eingereicht": "2021-02-26",
+   "einheit": "USD/shares",
+   "begriff": "us-gaap:EarningsPerShareDiluted"
+  },
+  "gewinn": {
+   "wert": 4332000000,
+   "bilanzstichtag": "2021-01-31",
+   "eingereicht": "2021-02-26",
+   "einheit": "USD",
+   "begriff": "us-gaap:NetIncomeLoss"
+  },
+  "ebit": {
+   "wert": 4532000000,
+   "bilanzstichtag": "2021-01-31",
+   "eingereicht": "2021-02-26",
+   "einheit": "USD",
+   "begriff": "us-gaap:OperatingIncomeLoss"
+  },
+  "abschreibung": {
+   "wert": 1098000000,
+   "bilanzstichtag": "2021-01-31",
+   "eingereicht": "2021-02-26",
+   "einheit": "USD",
+   "begriff": "us-gaap:DepreciationAndAmortization"
+  },
+  "abschr_sach": {
+   "wert": 486000000,
+   "bilanzstichtag": "2021-01-31",
+   "eingereicht": "2021-02-26",
+   "einheit": "USD",
+   "begriff": "us-gaap:Depreciation"
+  },
+  "abschr_immat": {
+   "wert": 612000000,
+   "bilanzstichtag": "2021-01-31",
+   "eingereicht": "2021-02-26",
+   "einheit": "USD",
+   "begriff": "us-gaap:AmortizationOfIntangibleAssets"
+  },
+  "zins": {
+   "wert": 184000000,
+   "bilanzstichtag": "2021-01-31",
+   "eingereicht": "2021-02-26",
+   "einheit": "USD",
+   "begriff": "us-gaap:InterestExpense"
+  },
+  "steuern": {
+   "wert": 77000000,
+   "bilanzstichtag": "2021-01-31",
+   "eingereicht": "2021-02-26",
+   "einheit": "USD",
+   "begriff": "us-gaap:IncomeTaxExpenseBenefit"
+  },
+  "vorsteuer": {
+   "wert": 4409000000,
+   "bilanzstichtag": "2021-01-31",
+   "eingereicht": "2021-02-26",
+   "einheit": "USD",
+   "begriff": "us-gaap:IncomeLossFromContinuingOperationsBeforeIncomeTaxesMinorityInterestAndIncomeLossFromEquityMethodInvestments"
+  },
+  "ek": {
+   "wert": 16893000000,
+   "bilanzstichtag": "2021-01-31",
+   "eingereicht": "2021-02-26",
+   "einheit": "USD",
+   "begriff": "us-gaap:StockholdersEquity"
+  },
+  "aktiva": {
+   "wert": 28791000000,
+   "bilanzstichtag": "2021-01-31",
+   "eingereicht": "2021-02-26",
+   "einheit": "USD",
+   "begriff": "us-gaap:Assets"
+  },
+  "uml": {
+   "wert": 16055000000,
+   "bilanzstichtag": "2021-01-31",
+   "eingereicht": "2021-02-26",
+   "einheit": "USD",
+   "begriff": "us-gaap:AssetsCurrent"
+  },
+  "kurz": {
+   "wert": 3925000000,
+   "bilanzstichtag": "2021-01-31",
+   "eingereicht": "2021-02-26",
+   "einheit": "USD",
+   "begriff": "us-gaap:LiabilitiesCurrent"
+  },
+  "kasse": {
+   "wert": 847000000,
+   "bilanzstichtag": "2021-01-31",
+   "eingereicht": "2021-02-26",
+   "einheit": "USD",
+   "begriff": "us-gaap:CashAndCashEquivalentsAtCarryingValue"
+  },
+  "schulden_lang": {
+   "wert": 5964000000,
+   "bilanzstichtag": "2021-01-31",
+   "eingereicht": "2021-02-26",
+   "einheit": "USD",
+   "begriff": "us-gaap:LongTermDebtNoncurrent"
+  },
+  "schulden_kurz": {
+   "wert": 999000000,
+   "bilanzstichtag": "2021-01-31",
+   "eingereicht": "2021-02-26",
+   "einheit": "USD",
+   "begriff": "us-gaap:LongTermDebtCurrent"
+  },
+  "stueck": {
+   "wert": 2500000000,
+   "bilanzstichtag": "2021-11-12",
+   "eingereicht": "2021-11-22",
+   "einheit": "shares",
+   "begriff": "dei:EntityCommonStockSharesOutstanding"
+  },
+  "cfo": {
+   "wert": 5822000000,
+   "bilanzstichtag": "2021-01-31",
+   "eingereicht": "2021-02-26",
+   "einheit": "USD",
+   "begriff": "us-gaap:NetCashProvidedByUsedInOperatingActivities"
+  },
+  "dividende_je_aktie": {
+   "wert": 0.64,
+   "bilanzstichtag": "2021-01-31",
+   "eingereicht": "2021-02-26",
+   "einheit": "USD/shares",
+   "begriff": "us-gaap:CommonStockDividendsPerShareCashPaid"
+  },
+  "umsatz_vj": {
+   "wert": 10918000000,
+   "bilanzstichtag": "2020-01-26",
+   "eingereicht": "2021-02-26"
+  },
+  "gewinn_vj": {
+   "wert": 2796000000,
+   "bilanzstichtag": "2020-01-26",
+   "eingereicht": "2021-02-26"
+  },
+  "dividende_je_aktie_vj": {
+   "wert": 0.64,
+   "bilanzstichtag": "2020-01-26",
+   "eingereicht": "2021-02-26"
+  }
+ },
+ "luecken": {},
+ "bilanzjahr": "2021-01-31",
+ "zuletzt_eingereicht": "2021-02-26",
+ "waehrung": "USD"
+}

@@ -1,0 +1,169 @@
+{
+ "isin": "US7475251036",
+ "name": "Qualcomm",
+ "cik": 804328,
+ "quelle": "SEC EDGAR",
+ "firma_laut_sec": "QUALCOMM INC/DE",
+ "kaufdatum": "2024-10-15",
+ "roh": {
+  "umsatz": {
+   "wert": 35820000000,
+   "bilanzstichtag": "2023-09-24",
+   "eingereicht": "2023-11-01",
+   "einheit": "USD",
+   "begriff": "us-gaap:Revenues"
+  },
+  "eps": {
+   "wert": 6.42,
+   "bilanzstichtag": "2023-09-24",
+   "eingereicht": "2023-11-01",
+   "einheit": "USD/shares",
+   "begriff": "us-gaap:EarningsPerShareDiluted"
+  },
+  "gewinn": {
+   "wert": 7232000000,
+   "bilanzstichtag": "2023-09-24",
+   "eingereicht": "2023-11-01",
+   "einheit": "USD",
+   "begriff": "us-gaap:NetIncomeLoss"
+  },
+  "ebit": {
+   "wert": 7788000000,
+   "bilanzstichtag": "2023-09-24",
+   "eingereicht": "2023-11-01",
+   "einheit": "USD",
+   "begriff": "us-gaap:OperatingIncomeLoss"
+  },
+  "abschreibung": {
+   "wert": 1809000000,
+   "bilanzstichtag": "2023-09-24",
+   "eingereicht": "2023-11-01",
+   "einheit": "USD",
+   "begriff": "us-gaap:DepreciationDepletionAndAmortization"
+  },
+  "abschr_sach": {
+   "wert": 1400000000,
+   "bilanzstichtag": "2023-09-24",
+   "eingereicht": "2023-11-01",
+   "einheit": "USD",
+   "begriff": "us-gaap:Depreciation"
+  },
+  "abschr_immat": {
+   "wert": 418000000,
+   "bilanzstichtag": "2023-09-24",
+   "eingereicht": "2023-11-01",
+   "einheit": "USD",
+   "begriff": "us-gaap:AmortizationOfIntangibleAssets"
+  },
+  "zins": {
+   "wert": 694000000,
+   "bilanzstichtag": "2023-09-24",
+   "eingereicht": "2023-11-01",
+   "einheit": "USD",
+   "begriff": "us-gaap:InterestExpense"
+  },
+  "steuern": {
+   "wert": 104000000,
+   "bilanzstichtag": "2023-09-24",
+   "eingereicht": "2023-11-01",
+   "einheit": "USD",
+   "begriff": "us-gaap:IncomeTaxExpenseBenefit"
+  },
+  "vorsteuer": {
+   "wert": 7443000000,
+   "bilanzstichtag": "2023-09-24",
+   "eingereicht": "2023-11-01",
+   "einheit": "USD",
+   "begriff": "us-gaap:IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest"
+  },
+  "ek": {
+   "wert": 21581000000,
+   "bilanzstichtag": "2023-09-24",
+   "eingereicht": "2023-11-01",
+   "einheit": "USD",
+   "begriff": "us-gaap:StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest"
+  },
+  "aktiva": {
+   "wert": 51040000000,
+   "bilanzstichtag": "2023-09-24",
+   "eingereicht": "2023-11-01",
+   "einheit": "USD",
+   "begriff": "us-gaap:Assets"
+  },
+  "uml": {
+   "wert": 22464000000,
+   "bilanzstichtag": "2023-09-24",
+   "eingereicht": "2023-11-01",
+   "einheit": "USD",
+   "begriff": "us-gaap:AssetsCurrent"
+  },
+  "kurz": {
+   "wert": 9628000000,
+   "bilanzstichtag": "2023-09-24",
+   "eingereicht": "2023-11-01",
+   "einheit": "USD",
+   "begriff": "us-gaap:LiabilitiesCurrent"
+  },
+  "kasse": {
+   "wert": 8450000000,
+   "bilanzstichtag": "2023-09-24",
+   "eingereicht": "2023-11-01",
+   "einheit": "USD",
+   "begriff": "us-gaap:CashAndCashEquivalentsAtCarryingValue"
+  },
+  "schulden_lang": {
+   "wert": 14484000000,
+   "bilanzstichtag": "2023-09-24",
+   "eingereicht": "2023-11-01",
+   "einheit": "USD",
+   "begriff": "us-gaap:LongTermDebtNoncurrent"
+  },
+  "schulden_kurz": {
+   "wert": 914000000,
+   "bilanzstichtag": "2023-09-24",
+   "eingereicht": "2023-11-01",
+   "einheit": "USD",
+   "begriff": "us-gaap:LongTermDebtCurrent"
+  },
+  "stueck": {
+   "wert": 1114000000,
+   "bilanzstichtag": "2024-07-29",
+   "eingereicht": "2024-07-31",
+   "einheit": "shares",
+   "begriff": "dei:EntityCommonStockSharesOutstanding"
+  },
+  "cfo": {
+   "wert": 11299000000,
+   "bilanzstichtag": "2023-09-24",
+   "eingereicht": "2023-11-01",
+   "einheit": "USD",
+   "begriff": "us-gaap:NetCashProvidedByUsedInOperatingActivities"
+  },
+  "dividende_je_aktie": {
+   "wert": 3.1,
+   "bilanzstichtag": "2023-09-24",
+   "eingereicht": "2023-11-01",
+   "einheit": "USD/shares",
+   "begriff": "us-gaap:CommonStockDividendsPerShareDeclared"
+  },
+  "umsatz_vj": {
+   "wert": 44200000000,
+   "bilanzstichtag": "2022-09-25",
+   "eingereicht": "2023-11-01"
+  },
+  "gewinn_vj": {
+   "wert": 12936000000,
+   "bilanzstichtag": "2022-09-25",
+   "eingereicht": "2023-11-01"
+  },
+  "dividende_je_aktie_vj": {
+   "wert": 2.86,
+   "bilanzstichtag": "2022-09-25",
+   "eingereicht": "2023-11-01"
+  }
+ },
+ "luecken": {},
+ "bilanzjahr": "2023-09-24",
+ "zuletzt_eingereicht": "2023-11-01",
+ "waehrung": "USD"
+}

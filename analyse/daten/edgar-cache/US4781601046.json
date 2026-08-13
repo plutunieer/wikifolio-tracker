@@ -1,0 +1,172 @@
+{
+ "isin": "US4781601046",
+ "name": "Johnson & Johnson",
+ "cik": 200406,
+ "quelle": "SEC EDGAR",
+ "firma_laut_sec": "Johnson & Johnson",
+ "kaufdatum": "2025-10-13",
+ "roh": {
+  "umsatz": {
+   "wert": 88821000000,
+   "bilanzstichtag": "2024-12-29",
+   "eingereicht": "2025-02-13",
+   "einheit": "USD",
+   "begriff": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax"
+  },
+  "eps": {
+   "wert": 5.79,
+   "bilanzstichtag": "2024-12-29",
+   "eingereicht": "2025-02-13",
+   "einheit": "USD/shares",
+   "begriff": "us-gaap:EarningsPerShareDiluted"
+  },
+  "gewinn": {
+   "wert": 14066000000,
+   "bilanzstichtag": "2024-12-29",
+   "eingereicht": "2025-02-13",
+   "einheit": "USD",
+   "begriff": "us-gaap:NetIncomeLoss"
+  },
+  "ebit": {
+   "wert": null,
+   "bilanzstichtag": null,
+   "eingereicht": null,
+   "einheit": null,
+   "begriff": null
+  },
+  "abschreibung": {
+   "wert": 7339000000,
+   "bilanzstichtag": "2024-12-29",
+   "eingereicht": "2025-02-13",
+   "einheit": "USD",
+   "begriff": "us-gaap:DepreciationDepletionAndAmortization"
+  },
+  "abschr_sach": {
+   "wert": null,
+   "bilanzstichtag": null,
+   "eingereicht": null,
+   "einheit": null,
+   "begriff": null
+  },
+  "abschr_immat": {
+   "wert": 4500000000,
+   "bilanzstichtag": "2024-12-29",
+   "eingereicht": "2025-02-13",
+   "einheit": "USD",
+   "begriff": "us-gaap:AmortizationOfIntangibleAssets"
+  },
+  "zins": {
+   "wert": 755000000,
+   "bilanzstichtag": "2024-12-29",
+   "eingereicht": "2025-02-13",
+   "einheit": "USD",
+   "begriff": "us-gaap:InterestExpenseNonoperating"
+  },
+  "steuern": {
+   "wert": 2621000000,
+   "bilanzstichtag": "2024-12-29",
+   "eingereicht": "2025-02-13",
+   "einheit": "USD",
+   "begriff": "us-gaap:IncomeTaxExpenseBenefit"
+  },
+  "vorsteuer": {
+   "wert": 16687000000,
+   "bilanzstichtag": "2024-12-29",
+   "eingereicht": "2025-02-13",
+   "einheit": "USD",
+   "begriff": "us-gaap:IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest"
+  },
+  "ek": {
+   "wert": 71490000000,
+   "bilanzstichtag": "2024-12-29",
+   "eingereicht": "2025-02-13",
+   "einheit": "USD",
+   "begriff": "us-gaap:StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest"
+  },
+  "aktiva": {
+   "wert": 180104000000,
+   "bilanzstichtag": "2024-12-29",
+   "eingereicht": "2025-02-13",
+   "einheit": "USD",
+   "begriff": "us-gaap:Assets"
+  },
+  "uml": {
+   "wert": 55893000000,
+   "bilanzstichtag": "2024-12-29",
+   "eingereicht": "2025-02-13",
+   "einheit": "USD",
+   "begriff": "us-gaap:AssetsCurrent"
+  },
+  "kurz": {
+   "wert": 50321000000,
+   "bilanzstichtag": "2024-12-29",
+   "eingereicht": "2025-02-13",
+   "einheit": "USD",
+   "begriff": "us-gaap:LiabilitiesCurrent"
+  },
+  "kasse": {
+   "wert": 24105000000,
+   "bilanzstichtag": "2024-12-29",
+   "eingereicht": "2025-02-13",
+   "einheit": "USD",
+   "begriff": "us-gaap:CashAndCashEquivalentsAtCarryingValue"
+  },
+  "schulden_lang": {
+   "wert": 30651000000,
+   "bilanzstichtag": "2024-12-29",
+   "eingereicht": "2025-02-13",
+   "einheit": "USD",
+   "begriff": "us-gaap:LongTermDebtNoncurrent"
+  },
+  "schulden_kurz": {
+   "wert": 1749000000,
+   "bilanzstichtag": "2024-12-29",
+   "eingereicht": "2025-02-13",
+   "einheit": "USD",
+   "begriff": "us-gaap:LongTermDebtCurrent"
+  },
+  "stueck": {
+   "wert": 2408338872,
+   "bilanzstichtag": "2025-07-18",
+   "eingereicht": "2025-07-24",
+   "einheit": "shares",
+   "begriff": "dei:EntityCommonStockSharesOutstanding"
+  },
+  "cfo": {
+   "wert": 24266000000,
+   "bilanzstichtag": "2024-12-29",
+   "eingereicht": "2025-02-13",
+   "einheit": "USD",
+   "begriff": "us-gaap:NetCashProvidedByUsedInOperatingActivities"
+  },
+  "dividende_je_aktie": {
+   "wert": 4.91,
+   "bilanzstichtag": "2024-12-29",
+   "eingereicht": "2025-02-13",
+   "einheit": "USD/shares",
+   "begriff": "us-gaap:CommonStockDividendsPerShareCashPaid"
+  },
+  "umsatz_vj": {
+   "wert": 85159000000,
+   "bilanzstichtag": "2023-12-31",
+   "eingereicht": "2025-02-13"
+  },
+  "gewinn_vj": {
+   "wert": 35153000000,
+   "bilanzstichtag": "2023-12-31",
+   "eingereicht": "2025-02-13"
+  },
+  "dividende_je_aktie_vj": {
+   "wert": 4.7,
+   "bilanzstichtag": "2023-12-31",
+   "eingereicht": "2025-02-13"
+  }
+ },
+ "luecken": {
+  "ebit": "im Abschluss zum 2024-12-29 nicht unter einem der bekannten Begriffe gemeldet",
+  "abschr_sach": "im Abschluss zum 2024-12-29 nicht unter einem der bekannten Begriffe gemeldet"
+ },
+ "bilanzjahr": "2024-12-29",
+ "zuletzt_eingereicht": "2025-02-13",
+ "waehrung": "USD"
+}

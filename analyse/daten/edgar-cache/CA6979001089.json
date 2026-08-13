@@ -1,0 +1,173 @@
+{
+ "isin": "CA6979001089",
+ "name": "Pan American Silver Corp.",
+ "cik": 771992,
+ "quelle": "SEC EDGAR",
+ "firma_laut_sec": "Pan American Silver Corp.",
+ "kaufdatum": "2025-11-11",
+ "roh": {
+  "umsatz": {
+   "wert": 2818900000,
+   "bilanzstichtag": "2024-12-31",
+   "eingereicht": "2025-02-19",
+   "einheit": "USD",
+   "begriff": "ifrs-full:Revenue"
+  },
+  "eps": {
+   "wert": 0.31,
+   "bilanzstichtag": "2024-12-31",
+   "eingereicht": "2025-02-19",
+   "einheit": "USD/shares",
+   "begriff": "ifrs-full:DilutedEarningsLossPerShare"
+  },
+  "gewinn": {
+   "wert": 112700000,
+   "bilanzstichtag": "2024-12-31",
+   "eingereicht": "2025-02-19",
+   "einheit": "USD",
+   "begriff": "ifrs-full:ProfitLoss"
+  },
+  "ebit": {
+   "wert": 530700000,
+   "bilanzstichtag": "2024-12-31",
+   "eingereicht": "2025-02-19",
+   "einheit": "USD",
+   "begriff": "ifrs-full:ProfitLossFromOperatingActivities"
+  },
+  "abschreibung": {
+   "wert": 571700000,
+   "bilanzstichtag": "2024-12-31",
+   "eingereicht": "2025-02-19",
+   "einheit": "USD",
+   "begriff": "ifrs-full:DepreciationAndAmortisationExpense"
+  },
+  "abschr_sach": {
+   "wert": 522400000,
+   "bilanzstichtag": "2024-12-31",
+   "eingereicht": "2025-02-19",
+   "einheit": "USD",
+   "begriff": "ifrs-full:DepreciationPropertyPlantAndEquipment"
+  },
+  "abschr_immat": {
+   "wert": null,
+   "bilanzstichtag": null,
+   "eingereicht": null,
+   "einheit": null,
+   "begriff": null
+  },
+  "zins": {
+   "wert": 5800000,
+   "bilanzstichtag": "2024-12-31",
+   "eingereicht": "2025-02-19",
+   "einheit": "USD",
+   "begriff": "ifrs-full:FinanceCosts"
+  },
+  "steuern": {
+   "wert": 319000000,
+   "bilanzstichtag": "2024-12-31",
+   "eingereicht": "2025-02-19",
+   "einheit": "USD",
+   "begriff": "ifrs-full:IncomeTaxExpenseContinuingOperations"
+  },
+  "vorsteuer": {
+   "wert": 431700000,
+   "bilanzstichtag": "2024-12-31",
+   "eingereicht": "2025-02-19",
+   "einheit": "USD",
+   "begriff": "ifrs-full:ProfitLossBeforeTax"
+  },
+  "ek": {
+   "wert": 4703500000,
+   "bilanzstichtag": "2024-12-31",
+   "eingereicht": "2025-02-19",
+   "einheit": "USD",
+   "begriff": "ifrs-full:EquityAttributableToOwnersOfParent"
+  },
+  "aktiva": {
+   "wert": 7202700000,
+   "bilanzstichtag": "2024-12-31",
+   "eingereicht": "2025-02-19",
+   "einheit": "USD",
+   "begriff": "ifrs-full:Assets"
+  },
+  "uml": {
+   "wert": 1720400000,
+   "bilanzstichtag": "2024-12-31",
+   "eingereicht": "2025-02-19",
+   "einheit": "USD",
+   "begriff": "ifrs-full:CurrentAssets"
+  },
+  "kurz": {
+   "wert": 687000000,
+   "bilanzstichtag": "2024-12-31",
+   "eingereicht": "2025-02-19",
+   "einheit": "USD",
+   "begriff": "ifrs-full:CurrentLiabilities"
+  },
+  "kasse": {
+   "wert": 862800000,
+   "bilanzstichtag": "2024-12-31",
+   "eingereicht": "2025-02-19",
+   "einheit": "USD",
+   "begriff": "ifrs-full:CashAndCashEquivalents"
+  },
+  "schulden_lang": {
+   "wert": 702000000,
+   "bilanzstichtag": "2024-12-31",
+   "eingereicht": "2025-02-19",
+   "einheit": "USD",
+   "begriff": "ifrs-full:LongtermBorrowings"
+  },
+  "schulden_kurz": {
+   "wert": 6800000,
+   "bilanzstichtag": "2024-12-31",
+   "eingereicht": "2025-02-19",
+   "einheit": "USD",
+   "begriff": "ifrs-full:CurrentPortionOfLongtermBorrowings"
+  },
+  "stueck": {
+   "wert": 363040341,
+   "bilanzstichtag": "2024-12-31",
+   "eingereicht": "2025-02-19",
+   "einheit": "shares",
+   "begriff": "dei:EntityCommonStockSharesOutstanding"
+  },
+  "cfo": {
+   "wert": 724100000,
+   "bilanzstichtag": "2024-12-31",
+   "eingereicht": "2025-02-19",
+   "einheit": "USD",
+   "begriff": "ifrs-full:CashFlowsFromUsedInOperatingActivities"
+  },
+  "dividende_je_aktie": {
+   "wert": null,
+   "bilanzstichtag": null,
+   "eingereicht": null,
+   "einheit": null,
+   "begriff": null
+  },
+  "umsatz_vj": {
+   "wert": 2316100000,
+   "bilanzstichtag": "2023-12-31",
+   "eingereicht": "2025-02-19"
+  },
+  "gewinn_vj": {
+   "wert": -104900000,
+   "bilanzstichtag": "2023-12-31",
+   "eingereicht": "2025-02-19"
+  },
+  "dividende_je_aktie_vj": {
+   "wert": null,
+   "bilanzstichtag": null,
+   "eingereicht": null
+  }
+ },
+ "luecken": {
+  "abschr_immat": "im Abschluss zum 2024-12-31 nicht unter einem der bekannten Begriffe gemeldet",
+  "dividende_je_aktie": "im Abschluss zum 2024-12-31 nicht unter einem der bekannten Begriffe gemeldet",
+  "dividende_je_aktie_vj": "kein Vorjahreswert fuer die Wachstumsrechnung gefunden"
+ },
+ "bilanzjahr": "2024-12-31",
+ "zuletzt_eingereicht": "2025-02-19",
+ "waehrung": "USD"
+}

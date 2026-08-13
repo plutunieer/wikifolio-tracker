@@ -1,0 +1,173 @@
+{
+ "isin": "US4581401001",
+ "name": "Intel",
+ "cik": 50863,
+ "quelle": "SEC EDGAR",
+ "firma_laut_sec": "INTEL CORP",
+ "kaufdatum": "2024-05-27",
+ "roh": {
+  "umsatz": {
+   "wert": 54228000000,
+   "bilanzstichtag": "2023-12-30",
+   "eingereicht": "2024-01-26",
+   "einheit": "USD",
+   "begriff": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax"
+  },
+  "eps": {
+   "wert": 0.4,
+   "bilanzstichtag": "2023-12-30",
+   "eingereicht": "2024-01-26",
+   "einheit": "USD/shares",
+   "begriff": "us-gaap:EarningsPerShareDiluted"
+  },
+  "gewinn": {
+   "wert": 1689000000,
+   "bilanzstichtag": "2023-12-30",
+   "eingereicht": "2024-01-26",
+   "einheit": "USD",
+   "begriff": "us-gaap:NetIncomeLoss"
+  },
+  "ebit": {
+   "wert": 93000000,
+   "bilanzstichtag": "2023-12-30",
+   "eingereicht": "2024-01-26",
+   "einheit": "USD",
+   "begriff": "us-gaap:OperatingIncomeLoss"
+  },
+  "abschreibung": {
+   "wert": null,
+   "bilanzstichtag": null,
+   "eingereicht": null,
+   "einheit": null,
+   "begriff": null
+  },
+  "abschr_sach": {
+   "wert": 7847000000,
+   "bilanzstichtag": "2023-12-30",
+   "eingereicht": "2024-01-26",
+   "einheit": "USD",
+   "begriff": "us-gaap:Depreciation"
+  },
+  "abschr_immat": {
+   "wert": 1755000000,
+   "bilanzstichtag": "2023-12-30",
+   "eingereicht": "2024-01-26",
+   "einheit": "USD",
+   "begriff": "us-gaap:AmortizationOfIntangibleAssets"
+  },
+  "zins": {
+   "wert": 878000000,
+   "bilanzstichtag": "2023-12-30",
+   "eingereicht": "2024-01-26",
+   "einheit": "USD",
+   "begriff": "us-gaap:InterestExpense"
+  },
+  "steuern": {
+   "wert": -913000000,
+   "bilanzstichtag": "2023-12-30",
+   "eingereicht": "2024-01-26",
+   "einheit": "USD",
+   "begriff": "us-gaap:IncomeTaxExpenseBenefit"
+  },
+  "vorsteuer": {
+   "wert": 762000000,
+   "bilanzstichtag": "2023-12-30",
+   "eingereicht": "2024-01-26",
+   "einheit": "USD",
+   "begriff": "us-gaap:IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest"
+  },
+  "ek": {
+   "wert": 105590000000,
+   "bilanzstichtag": "2023-12-30",
+   "eingereicht": "2024-01-26",
+   "einheit": "USD",
+   "begriff": "us-gaap:StockholdersEquity"
+  },
+  "aktiva": {
+   "wert": 191572000000,
+   "bilanzstichtag": "2023-12-30",
+   "eingereicht": "2024-01-26",
+   "einheit": "USD",
+   "begriff": "us-gaap:Assets"
+  },
+  "uml": {
+   "wert": 43269000000,
+   "bilanzstichtag": "2023-12-30",
+   "eingereicht": "2024-01-26",
+   "einheit": "USD",
+   "begriff": "us-gaap:AssetsCurrent"
+  },
+  "kurz": {
+   "wert": 28053000000,
+   "bilanzstichtag": "2023-12-30",
+   "eingereicht": "2024-01-26",
+   "einheit": "USD",
+   "begriff": "us-gaap:LiabilitiesCurrent"
+  },
+  "kasse": {
+   "wert": 7079000000,
+   "bilanzstichtag": "2023-12-30",
+   "eingereicht": "2024-01-26",
+   "einheit": "USD",
+   "begriff": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+  },
+  "schulden_lang": {
+   "wert": 46978000000,
+   "bilanzstichtag": "2023-12-30",
+   "eingereicht": "2024-01-26",
+   "einheit": "USD",
+   "begriff": "us-gaap:LongTermDebtNoncurrent"
+  },
+  "schulden_kurz": {
+   "wert": 2288000000,
+   "bilanzstichtag": "2023-12-30",
+   "eingereicht": "2024-01-26",
+   "einheit": "USD",
+   "begriff": "us-gaap:LongTermDebtCurrent"
+  },
+  "stueck": {
+   "wert": 4257000000,
+   "bilanzstichtag": "2024-04-19",
+   "eingereicht": "2024-04-26",
+   "einheit": "shares",
+   "begriff": "dei:EntityCommonStockSharesOutstanding"
+  },
+  "cfo": {
+   "wert": 11471000000,
+   "bilanzstichtag": "2023-12-30",
+   "eingereicht": "2024-01-26",
+   "einheit": "USD",
+   "begriff": "us-gaap:NetCashProvidedByUsedInOperatingActivities"
+  },
+  "dividende_je_aktie": {
+   "wert": null,
+   "bilanzstichtag": null,
+   "eingereicht": null,
+   "einheit": null,
+   "begriff": null
+  },
+  "umsatz_vj": {
+   "wert": 63054000000,
+   "bilanzstichtag": "2022-12-31",
+   "eingereicht": "2024-01-26"
+  },
+  "gewinn_vj": {
+   "wert": 8014000000,
+   "bilanzstichtag": "2022-12-31",
+   "eingereicht": "2024-01-26"
+  },
+  "dividende_je_aktie_vj": {
+   "wert": null,
+   "bilanzstichtag": null,
+   "eingereicht": null
+  }
+ },
+ "luecken": {
+  "abschreibung": "im Abschluss zum 2023-12-30 nicht unter einem der bekannten Begriffe gemeldet",
+  "dividende_je_aktie": "im Abschluss zum 2023-12-30 nicht unter einem der bekannten Begriffe gemeldet",
+  "dividende_je_aktie_vj": "kein Vorjahreswert fuer die Wachstumsrechnung gefunden"
+ },
+ "bilanzjahr": "2023-12-30",
+ "zuletzt_eingereicht": "2024-01-26",
+ "waehrung": "USD"
+}

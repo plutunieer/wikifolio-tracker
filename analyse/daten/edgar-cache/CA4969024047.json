@@ -1,0 +1,175 @@
+{
+ "isin": "CA4969024047",
+ "name": "Kinross Gold",
+ "cik": 701818,
+ "quelle": "SEC EDGAR",
+ "firma_laut_sec": "KINROSS GOLD CORP",
+ "kaufdatum": "2026-04-24",
+ "roh": {
+  "umsatz": {
+   "wert": 7051100000,
+   "bilanzstichtag": "2025-12-31",
+   "eingereicht": "2026-03-26",
+   "einheit": "USD",
+   "begriff": "ifrs-full:RevenueFromContractsWithCustomers"
+  },
+  "eps": {
+   "wert": 1.95,
+   "bilanzstichtag": "2025-12-31",
+   "eingereicht": "2026-03-26",
+   "einheit": "USD/shares",
+   "begriff": "ifrs-full:DilutedEarningsLossPerShare"
+  },
+  "gewinn": {
+   "wert": 2470000000,
+   "bilanzstichtag": "2025-12-31",
+   "eingereicht": "2026-03-26",
+   "einheit": "USD",
+   "begriff": "ifrs-full:ProfitLoss"
+  },
+  "ebit": {
+   "wert": 3277600000,
+   "bilanzstichtag": "2025-12-31",
+   "eingereicht": "2026-03-26",
+   "einheit": "USD",
+   "begriff": "ifrs-full:ProfitLossFromOperatingActivities"
+  },
+  "abschreibung": {
+   "wert": 1105000000,
+   "bilanzstichtag": "2025-12-31",
+   "eingereicht": "2026-03-26",
+   "einheit": "USD",
+   "begriff": "ifrs-full:DepreciationAndAmortisationExpense"
+  },
+  "abschr_sach": {
+   "wert": null,
+   "bilanzstichtag": null,
+   "eingereicht": null,
+   "einheit": null,
+   "begriff": null
+  },
+  "abschr_immat": {
+   "wert": null,
+   "bilanzstichtag": null,
+   "eingereicht": null,
+   "einheit": null,
+   "begriff": null
+  },
+  "zins": {
+   "wert": 131300000,
+   "bilanzstichtag": "2025-12-31",
+   "eingereicht": "2026-03-26",
+   "einheit": "USD",
+   "begriff": "ifrs-full:FinanceCosts"
+  },
+  "steuern": {
+   "wert": 724700000,
+   "bilanzstichtag": "2025-12-31",
+   "eingereicht": "2026-03-26",
+   "einheit": "USD",
+   "begriff": "ifrs-full:IncomeTaxExpenseContinuingOperations"
+  },
+  "vorsteuer": {
+   "wert": 3194700000,
+   "bilanzstichtag": "2025-12-31",
+   "eingereicht": "2026-03-26",
+   "einheit": "USD",
+   "begriff": "ifrs-full:ProfitLossBeforeTax"
+  },
+  "ek": {
+   "wert": 8576000000,
+   "bilanzstichtag": "2025-12-31",
+   "eingereicht": "2026-03-26",
+   "einheit": "USD",
+   "begriff": "ifrs-full:EquityAttributableToOwnersOfParent"
+  },
+  "aktiva": {
+   "wert": 12411100000,
+   "bilanzstichtag": "2025-12-31",
+   "eingereicht": "2026-03-26",
+   "einheit": "USD",
+   "begriff": "ifrs-full:Assets"
+  },
+  "uml": {
+   "wert": 3288500000,
+   "bilanzstichtag": "2025-12-31",
+   "eingereicht": "2026-03-26",
+   "einheit": "USD",
+   "begriff": "ifrs-full:CurrentAssets"
+  },
+  "kurz": {
+   "wert": 1399600000,
+   "bilanzstichtag": "2025-12-31",
+   "eingereicht": "2026-03-26",
+   "einheit": "USD",
+   "begriff": "ifrs-full:CurrentLiabilities"
+  },
+  "kasse": {
+   "wert": 1742300000,
+   "bilanzstichtag": "2025-12-31",
+   "eingereicht": "2026-03-26",
+   "einheit": "USD",
+   "begriff": "ifrs-full:CashAndCashEquivalents"
+  },
+  "schulden_lang": {
+   "wert": 738200000,
+   "bilanzstichtag": "2025-12-31",
+   "eingereicht": "2026-03-26",
+   "einheit": "USD",
+   "begriff": "ifrs-full:LongtermBorrowings"
+  },
+  "schulden_kurz": {
+   "wert": null,
+   "bilanzstichtag": null,
+   "eingereicht": null,
+   "einheit": null,
+   "begriff": null
+  },
+  "stueck": {
+   "wert": 1199843037,
+   "bilanzstichtag": "2025-12-31",
+   "eingereicht": "2026-03-26",
+   "einheit": "shares",
+   "begriff": "dei:EntityCommonStockSharesOutstanding"
+  },
+  "cfo": {
+   "wert": 3760500000,
+   "bilanzstichtag": "2025-12-31",
+   "eingereicht": "2026-03-26",
+   "einheit": "USD",
+   "begriff": "ifrs-full:CashFlowsFromUsedInOperatingActivities"
+  },
+  "dividende_je_aktie": {
+   "wert": null,
+   "bilanzstichtag": null,
+   "eingereicht": null,
+   "einheit": null,
+   "begriff": null
+  },
+  "umsatz_vj": {
+   "wert": 5148800000,
+   "bilanzstichtag": "2024-12-31",
+   "eingereicht": "2026-03-26"
+  },
+  "gewinn_vj": {
+   "wert": 994000000,
+   "bilanzstichtag": "2024-12-31",
+   "eingereicht": "2026-03-26"
+  },
+  "dividende_je_aktie_vj": {
+   "wert": null,
+   "bilanzstichtag": null,
+   "eingereicht": null
+  }
+ },
+ "luecken": {
+  "abschr_sach": "im Abschluss zum 2025-12-31 nicht unter einem der bekannten Begriffe gemeldet",
+  "abschr_immat": "im Abschluss zum 2025-12-31 nicht unter einem der bekannten Begriffe gemeldet",
+  "schulden_kurz": "im Abschluss zum 2025-12-31 nicht unter einem der bekannten Begriffe gemeldet",
+  "dividende_je_aktie": "im Abschluss zum 2025-12-31 nicht unter einem der bekannten Begriffe gemeldet",
+  "dividende_je_aktie_vj": "kein Vorjahreswert fuer die Wachstumsrechnung gefunden"
+ },
+ "bilanzjahr": "2025-12-31",
+ "zuletzt_eingereicht": "2026-03-26",
+ "waehrung": "USD"
+}

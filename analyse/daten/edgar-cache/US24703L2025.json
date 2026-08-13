@@ -1,0 +1,169 @@
+{
+ "isin": "US24703L2025",
+ "name": "Dell Technologies",
+ "cik": 1571996,
+ "quelle": "SEC EDGAR",
+ "firma_laut_sec": "Dell Technologies Inc.",
+ "kaufdatum": "2026-07-14",
+ "roh": {
+  "umsatz": {
+   "wert": 113538000000,
+   "bilanzstichtag": "2026-01-30",
+   "eingereicht": "2026-03-16",
+   "einheit": "USD",
+   "begriff": "us-gaap:Revenues"
+  },
+  "eps": {
+   "wert": 8.68,
+   "bilanzstichtag": "2026-01-30",
+   "eingereicht": "2026-03-16",
+   "einheit": "USD/shares",
+   "begriff": "us-gaap:EarningsPerShareDiluted"
+  },
+  "gewinn": {
+   "wert": 5936000000,
+   "bilanzstichtag": "2026-01-30",
+   "eingereicht": "2026-03-16",
+   "einheit": "USD",
+   "begriff": "us-gaap:NetIncomeLoss"
+  },
+  "ebit": {
+   "wert": 8149000000,
+   "bilanzstichtag": "2026-01-30",
+   "eingereicht": "2026-03-16",
+   "einheit": "USD",
+   "begriff": "us-gaap:OperatingIncomeLoss"
+  },
+  "abschreibung": {
+   "wert": 3029000000,
+   "bilanzstichtag": "2026-01-30",
+   "eingereicht": "2026-03-16",
+   "einheit": "USD",
+   "begriff": "us-gaap:DepreciationDepletionAndAmortization"
+  },
+  "abschr_sach": {
+   "wert": 2200000000,
+   "bilanzstichtag": "2026-01-30",
+   "eingereicht": "2026-03-16",
+   "einheit": "USD",
+   "begriff": "us-gaap:Depreciation"
+  },
+  "abschr_immat": {
+   "wert": 500000000,
+   "bilanzstichtag": "2026-01-30",
+   "eingereicht": "2026-03-16",
+   "einheit": "USD",
+   "begriff": "us-gaap:AmortizationOfIntangibleAssets"
+  },
+  "zins": {
+   "wert": 1560000000,
+   "bilanzstichtag": "2026-01-30",
+   "eingereicht": "2026-03-16",
+   "einheit": "USD",
+   "begriff": "us-gaap:InterestExpenseNonoperating"
+  },
+  "steuern": {
+   "wert": 1327000000,
+   "bilanzstichtag": "2026-01-30",
+   "eingereicht": "2026-03-16",
+   "einheit": "USD",
+   "begriff": "us-gaap:IncomeTaxExpenseBenefit"
+  },
+  "vorsteuer": {
+   "wert": 7263000000,
+   "bilanzstichtag": "2026-01-30",
+   "eingereicht": "2026-03-16",
+   "einheit": "USD",
+   "begriff": "us-gaap:IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest"
+  },
+  "ek": {
+   "wert": -2470000000,
+   "bilanzstichtag": "2026-01-30",
+   "eingereicht": "2026-03-16",
+   "einheit": "USD",
+   "begriff": "us-gaap:StockholdersEquity"
+  },
+  "aktiva": {
+   "wert": 101286000000,
+   "bilanzstichtag": "2026-01-30",
+   "eingereicht": "2026-03-16",
+   "einheit": "USD",
+   "begriff": "us-gaap:Assets"
+  },
+  "uml": {
+   "wert": 57602000000,
+   "bilanzstichtag": "2026-01-30",
+   "eingereicht": "2026-03-16",
+   "einheit": "USD",
+   "begriff": "us-gaap:AssetsCurrent"
+  },
+  "kurz": {
+   "wert": 63269000000,
+   "bilanzstichtag": "2026-01-30",
+   "eingereicht": "2026-03-16",
+   "einheit": "USD",
+   "begriff": "us-gaap:LiabilitiesCurrent"
+  },
+  "kasse": {
+   "wert": 11528000000,
+   "bilanzstichtag": "2026-01-30",
+   "eingereicht": "2026-03-16",
+   "einheit": "USD",
+   "begriff": "us-gaap:CashAndCashEquivalentsAtCarryingValue"
+  },
+  "schulden_lang": {
+   "wert": 23513000000,
+   "bilanzstichtag": "2026-01-30",
+   "eingereicht": "2026-03-16",
+   "einheit": "USD",
+   "begriff": "us-gaap:LongTermDebtNoncurrent"
+  },
+  "schulden_kurz": {
+   "wert": 7990000000,
+   "bilanzstichtag": "2026-01-30",
+   "eingereicht": "2026-03-16",
+   "einheit": "USD",
+   "begriff": "us-gaap:DebtCurrent"
+  },
+  "stueck": {
+   "wert": 652000000,
+   "bilanzstichtag": "2026-01-30",
+   "eingereicht": "2026-03-16",
+   "einheit": "shares",
+   "begriff": "us-gaap:CommonStockSharesOutstanding"
+  },
+  "cfo": {
+   "wert": 11185000000,
+   "bilanzstichtag": "2026-01-30",
+   "eingereicht": "2026-03-16",
+   "einheit": "USD",
+   "begriff": "us-gaap:NetCashProvidedByUsedInOperatingActivities"
+  },
+  "dividende_je_aktie": {
+   "wert": 2.1,
+   "bilanzstichtag": "2026-01-30",
+   "eingereicht": "2026-03-16",
+   "einheit": "USD/shares",
+   "begriff": "us-gaap:CommonStockDividendsPerShareDeclared"
+  },
+  "umsatz_vj": {
+   "wert": 95567000000,
+   "bilanzstichtag": "2025-01-31",
+   "eingereicht": "2026-03-16"
+  },
+  "gewinn_vj": {
+   "wert": 4592000000,
+   "bilanzstichtag": "2025-01-31",
+   "eingereicht": "2026-03-16"
+  },
+  "dividende_je_aktie_vj": {
+   "wert": 1.78,
+   "bilanzstichtag": "2025-01-31",
+   "eingereicht": "2026-03-16"
+  }
+ },
+ "luecken": {},
+ "bilanzjahr": "2026-01-30",
+ "zuletzt_eingereicht": "2026-03-16",
+ "waehrung": "USD"
+}

@@ -1,0 +1,32 @@
+Kategorie;Kennzahl;Formel;Interpretation;Richtwert / Faustregel;Levermann Score;Bemerkung;;Eingabe (Rohwert);Punkteregel;Punkte;
+BEWERTUNG;;;;;;;;;;;
+;KGV (P/E Ratio);Aktienkurs / Gewinn je Aktie (EPS);Wie viele Jahresgewinne der Anleger aktuell für die Aktie bezahlt. Zentrale Kennzahl zur relativen Bewertung.;"10–20 branchenüblich --> 0Pkt;
+ <10 +1Pkt. evtl. günstig/Risiko,
+ >25 -1Pkt teuer/Wachstumsstory";0–12 = +1 | 12–16 = 0 | >16 oder <0 = -1;Immer im Branchen- und Zeitvergleich betrachten, nicht absolut;;;;;
+;KBV (Kurs-Buchwert-Verhältnis, P/B);Aktienkurs / Buchwert je Aktie;Bewertung im Verhältnis zum bilanziellen Eigenkapital je Aktie.;"<1 evtl. unterbewertet (v.a. Banken/Value); Wachstumswerte oft >3";;Wenig aussagekräftig bei Firmen mit hohen immateriellen Werten;;;;;
+;KUV (Kurs-Umsatz-Verhältnis, P/S);Marktkapitalisierung / Umsatz;Bewertung unabhängig vom Gewinn – nützlich bei (noch) unprofitablen Firmen.;<1 günstig, 1–4 normal, >10 nur bei sehr hohem Wachstum vertretbar;;Sinnvoll v.a. bei Wachstums-/Tech-Aktien ohne stabilen Gewinn;;;;;
+;KCV (Kurs-Cashflow-Verhältnis, P/CF);Aktienkurs / operativer Cashflow je Aktie;Bewertung auf Basis des Cashflows – weniger anfällig für Bilanzierungsspielräume als der Gewinn.;Ähnlich wie KGV: 8–15 üblich;;Guter Ergänzungswert zum KGV, da Cashflow schwerer zu manipulieren ist;;;;;
+;EV/EBITDA;Enterprise Value / EBITDA;Bewertung des gesamten Unternehmens (inkl. Schulden) unabhängig von Kapitalstruktur und Abschreibungen.;"6–12x branchenüblich; Vergleich innerhalb der Branche wichtig";;Guter Vergleichswert bei M&A-Bewertungen und capital-intensiven Branchen;;;;;
+;Dividendenrendite;Dividende je Aktie / Aktienkurs;Laufende Ausschüttungsrendite auf den aktuellen Kurs.;"2–5% solide; >7% oft Warnsignal (Dividendenkürzung möglich)";;Immer zusammen mit Ausschüttungsquote betrachten;;;;;
+RENTABILITÄT;;;;;;;;;;;
+;ROIC (Return on Invested Capital);NOPAT / investiertes Kapital (Eigen- + Fremdkapital, netto);Rendite auf das gesamte operativ investierte Kapital – zentrale Qualitätskennzahl für den 'Burggraben'.;"ROIC > WACC = Wertschöpfung; deutlich >10% sehr gut";;Eine der wichtigsten Qualitätskennzahlen (u.a. Value-Investing-Fokus);;;;;
+;EBIT-Marge;EBIT / Umsatz;Operative Profitabilität vor Zinsen und Steuern.;"<10% = -1
+>=10% solide = 0, 
+>20% sehr gut (branchenabhängig) = +1";>12% = +1 | 6–12% = 0 | <6% = -1;Zeigt operative Effizienz unabhängig von Finanzierung/Steuern;;;;;
+WACHSTUM;;;;;;;;;;;
+;Umsatzwachstum (CAGR);(Umsatz Jahr n / Umsatz Jahr 0)^(1/n) - 1;Durchschnittliches jährliches Umsatzwachstum über einen Zeitraum.;>5% solide, >15% starkes Wachstum;;Organisches vs. akquisitionsgetriebenes Wachstum unterscheiden;;;;;
+;Gewinnwachstum (EPS-Wachstum);(EPS Jahr n / EPS Jahr 0)^(1/n) - 1;Wachstum des Gewinns je Aktie – berücksichtigt auch Aktienrückkäufe/-verwässerung.;Analog Umsatzwachstum, oft volatiler;;Kann durch Rückkäufe positiv verzerrt werden, ohne dass operativ mehr Gewinn entsteht;;;;;
+FINANZIELLE STABILITÄT;;;;;;;;;;;
+;Verschuldungsgrad (Debt/Equity);Fremdkapital / Eigenkapital;Verhältnis von Fremd- zu Eigenkapital – zentrales Risikomass.;<1 konservativ, 1–2 normal, >2 hoch (branchenabhängig, z.B. Versorger höher);;Immer mit Zinsdeckungsgrad kombinieren;;;;;
+;Eigenkapitalquote;Eigenkapital / Bilanzsumme;Anteil des Eigenkapitals an der Bilanzsumme – Puffer gegen Verluste.;>30% solide, >50% sehr stabil;>25% = +1 | 15–25% = 0 | <15% = -1;Banken/Versicherer haben strukturell niedrigere Werte;;;;;
+;Zinsdeckungsgrad (Interest Coverage);EBIT / Zinsaufwand;Wie oft der operative Gewinn die Zinslast deckt – Insolvenzrisiko-Indikator.;>3 solide, <1.5 kritisch;;Besonders wichtig bei zyklischen und stark verschuldeten Firmen;;;;;
+;Current Ratio;Umlaufvermögen / kurzfristige Verbindlichkeiten;Kurzfristige Liquidität / Fähigkeit, kurzfristige Schulden zu bedienen.;"1.5–3 gesund; <1 Warnsignal";;Zu hoher Wert kann auf ineffiziente Kapitalbindung hindeuten;;;;;
+DIVIDENDEN;;;;;;;;;;;
+;Ausschüttungsquote (Payout Ratio);Dividende je Aktie / Gewinn je Aktie;Welcher Anteil des Gewinns ausgeschüttet wird – Nachhaltigkeit der Dividende.;"30–60% nachhaltig; >80% riskant, Kürzungsgefahr";;Bei REITs/Infrastruktur strukturell höher üblich;;;;;
+;Dividendenwachstum (CAGR);(Div. Jahr n / Div. Jahr 0)^(1/n) - 1;Wie stetig und stark eine Dividende über Zeit gesteigert wird.;Stetiges Wachstum >5 Jahre = positives Qualitätssignal;;'Dividend Aristocrats' zeichnen sich durch lange Historie aus;;;;;
+Analystenmeinungen;;;;;;;;;;;
+;Analystenmeinungen (Ø aus Rechner-Sheet);"Definition von Analystenquellen und abschließend der Empfehlungen dieser Analysten 
+
+- Handelsblatt (1x)
+- Wikiportfolio (Top 5)
+- https://stockanalysis.com/analysts/";;;Large Cap: >=2.5=+1, 1.5-2.5=0, <=1.5=-1 (bei Small/Mid Cap umgekehrt);;;;;;

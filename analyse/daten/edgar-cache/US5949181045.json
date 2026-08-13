@@ -1,0 +1,171 @@
+{
+ "isin": "US5949181045",
+ "name": "Microsoft",
+ "cik": 789019,
+ "quelle": "SEC EDGAR",
+ "firma_laut_sec": "MICROSOFT CORPORATION",
+ "kaufdatum": "2023-01-23",
+ "roh": {
+  "umsatz": {
+   "wert": 198270000000,
+   "bilanzstichtag": "2022-06-30",
+   "eingereicht": "2022-07-28",
+   "einheit": "USD",
+   "begriff": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax"
+  },
+  "eps": {
+   "wert": 9.65,
+   "bilanzstichtag": "2022-06-30",
+   "eingereicht": "2022-07-28",
+   "einheit": "USD/shares",
+   "begriff": "us-gaap:EarningsPerShareDiluted"
+  },
+  "gewinn": {
+   "wert": 72738000000,
+   "bilanzstichtag": "2022-06-30",
+   "eingereicht": "2022-07-28",
+   "einheit": "USD",
+   "begriff": "us-gaap:NetIncomeLoss"
+  },
+  "ebit": {
+   "wert": 83383000000,
+   "bilanzstichtag": "2022-06-30",
+   "eingereicht": "2022-07-28",
+   "einheit": "USD",
+   "begriff": "us-gaap:OperatingIncomeLoss"
+  },
+  "abschreibung": {
+   "wert": null,
+   "bilanzstichtag": null,
+   "eingereicht": null,
+   "einheit": null,
+   "begriff": null
+  },
+  "abschr_sach": {
+   "wert": 12600000000,
+   "bilanzstichtag": "2022-06-30",
+   "eingereicht": "2022-07-28",
+   "einheit": "USD",
+   "begriff": "us-gaap:Depreciation"
+  },
+  "abschr_immat": {
+   "wert": 2000000000,
+   "bilanzstichtag": "2022-06-30",
+   "eingereicht": "2022-07-28",
+   "einheit": "USD",
+   "begriff": "us-gaap:AmortizationOfIntangibleAssets"
+  },
+  "zins": {
+   "wert": 2063000000,
+   "bilanzstichtag": "2022-06-30",
+   "eingereicht": "2022-07-28",
+   "einheit": "USD",
+   "begriff": "us-gaap:InterestExpense"
+  },
+  "steuern": {
+   "wert": 10978000000,
+   "bilanzstichtag": "2022-06-30",
+   "eingereicht": "2022-07-28",
+   "einheit": "USD",
+   "begriff": "us-gaap:IncomeTaxExpenseBenefit"
+  },
+  "vorsteuer": {
+   "wert": 83716000000,
+   "bilanzstichtag": "2022-06-30",
+   "eingereicht": "2022-07-28",
+   "einheit": "USD",
+   "begriff": "us-gaap:IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest"
+  },
+  "ek": {
+   "wert": 166542000000,
+   "bilanzstichtag": "2022-06-30",
+   "eingereicht": "2022-07-28",
+   "einheit": "USD",
+   "begriff": "us-gaap:StockholdersEquity"
+  },
+  "aktiva": {
+   "wert": 364840000000,
+   "bilanzstichtag": "2022-06-30",
+   "eingereicht": "2022-07-28",
+   "einheit": "USD",
+   "begriff": "us-gaap:Assets"
+  },
+  "uml": {
+   "wert": 169684000000,
+   "bilanzstichtag": "2022-06-30",
+   "eingereicht": "2022-07-28",
+   "einheit": "USD",
+   "begriff": "us-gaap:AssetsCurrent"
+  },
+  "kurz": {
+   "wert": 95082000000,
+   "bilanzstichtag": "2022-06-30",
+   "eingereicht": "2022-07-28",
+   "einheit": "USD",
+   "begriff": "us-gaap:LiabilitiesCurrent"
+  },
+  "kasse": {
+   "wert": 13931000000,
+   "bilanzstichtag": "2022-06-30",
+   "eingereicht": "2022-07-28",
+   "einheit": "USD",
+   "begriff": "us-gaap:CashAndCashEquivalentsAtCarryingValue"
+  },
+  "schulden_lang": {
+   "wert": 47032000000,
+   "bilanzstichtag": "2022-06-30",
+   "eingereicht": "2022-07-28",
+   "einheit": "USD",
+   "begriff": "us-gaap:LongTermDebtNoncurrent"
+  },
+  "schulden_kurz": {
+   "wert": 2749000000,
+   "bilanzstichtag": "2022-06-30",
+   "eingereicht": "2022-07-28",
+   "einheit": "USD",
+   "begriff": "us-gaap:LongTermDebtCurrent"
+  },
+  "stueck": {
+   "wert": 7454473144,
+   "bilanzstichtag": "2022-10-20",
+   "eingereicht": "2022-10-25",
+   "einheit": "shares",
+   "begriff": "dei:EntityCommonStockSharesOutstanding"
+  },
+  "cfo": {
+   "wert": 89035000000,
+   "bilanzstichtag": "2022-06-30",
+   "eingereicht": "2022-07-28",
+   "einheit": "USD",
+   "begriff": "us-gaap:NetCashProvidedByUsedInOperatingActivities"
+  },
+  "dividende_je_aktie": {
+   "wert": 2.48,
+   "bilanzstichtag": "2022-06-30",
+   "eingereicht": "2022-07-28",
+   "einheit": "USD/shares",
+   "begriff": "us-gaap:CommonStockDividendsPerShareDeclared"
+  },
+  "umsatz_vj": {
+   "wert": 168088000000,
+   "bilanzstichtag": "2021-06-30",
+   "eingereicht": "2022-07-28"
+  },
+  "gewinn_vj": {
+   "wert": 61271000000,
+   "bilanzstichtag": "2021-06-30",
+   "eingereicht": "2022-07-28"
+  },
+  "dividende_je_aktie_vj": {
+   "wert": 2.24,
+   "bilanzstichtag": "2021-06-30",
+   "eingereicht": "2022-07-28"
+  }
+ },
+ "luecken": {
+  "abschreibung": "im Abschluss zum 2022-06-30 nicht unter einem der bekannten Begriffe gemeldet"
+ },
+ "bilanzjahr": "2022-06-30",
+ "zuletzt_eingereicht": "2022-07-28",
+ "waehrung": "USD"
+}

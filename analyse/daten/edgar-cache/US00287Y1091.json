@@ -1,0 +1,171 @@
+{
+ "isin": "US00287Y1091",
+ "name": "Abbvie",
+ "cik": 1551152,
+ "quelle": "SEC EDGAR",
+ "firma_laut_sec": "AbbVie Inc.",
+ "kaufdatum": "2023-05-18",
+ "roh": {
+  "umsatz": {
+   "wert": 58054000000,
+   "bilanzstichtag": "2022-12-31",
+   "eingereicht": "2023-02-17",
+   "einheit": "USD",
+   "begriff": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax"
+  },
+  "eps": {
+   "wert": 6.63,
+   "bilanzstichtag": "2022-12-31",
+   "eingereicht": "2023-02-17",
+   "einheit": "USD/shares",
+   "begriff": "us-gaap:EarningsPerShareDiluted"
+  },
+  "gewinn": {
+   "wert": 11836000000,
+   "bilanzstichtag": "2022-12-31",
+   "eingereicht": "2023-02-17",
+   "einheit": "USD",
+   "begriff": "us-gaap:NetIncomeLoss"
+  },
+  "ebit": {
+   "wert": 18117000000,
+   "bilanzstichtag": "2022-12-31",
+   "eingereicht": "2023-02-17",
+   "einheit": "USD",
+   "begriff": "us-gaap:OperatingIncomeLoss"
+  },
+  "abschreibung": {
+   "wert": null,
+   "bilanzstichtag": null,
+   "eingereicht": null,
+   "einheit": null,
+   "begriff": null
+  },
+  "abschr_sach": {
+   "wert": 778000000,
+   "bilanzstichtag": "2022-12-31",
+   "eingereicht": "2023-02-17",
+   "einheit": "USD",
+   "begriff": "us-gaap:Depreciation"
+  },
+  "abschr_immat": {
+   "wert": 7689000000,
+   "bilanzstichtag": "2022-12-31",
+   "eingereicht": "2023-02-17",
+   "einheit": "USD",
+   "begriff": "us-gaap:AmortizationOfIntangibleAssets"
+  },
+  "zins": {
+   "wert": 2230000000,
+   "bilanzstichtag": "2022-12-31",
+   "eingereicht": "2023-02-17",
+   "einheit": "USD",
+   "begriff": "us-gaap:InterestExpense"
+  },
+  "steuern": {
+   "wert": 1632000000,
+   "bilanzstichtag": "2022-12-31",
+   "eingereicht": "2023-02-17",
+   "einheit": "USD",
+   "begriff": "us-gaap:IncomeTaxExpenseBenefit"
+  },
+  "vorsteuer": {
+   "wert": 13477000000,
+   "bilanzstichtag": "2022-12-31",
+   "eingereicht": "2023-02-17",
+   "einheit": "USD",
+   "begriff": "us-gaap:IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest"
+  },
+  "ek": {
+   "wert": 17254000000,
+   "bilanzstichtag": "2022-12-31",
+   "eingereicht": "2023-02-17",
+   "einheit": "USD",
+   "begriff": "us-gaap:StockholdersEquity"
+  },
+  "aktiva": {
+   "wert": 138805000000,
+   "bilanzstichtag": "2022-12-31",
+   "eingereicht": "2023-02-17",
+   "einheit": "USD",
+   "begriff": "us-gaap:Assets"
+  },
+  "uml": {
+   "wert": 28463000000,
+   "bilanzstichtag": "2022-12-31",
+   "eingereicht": "2023-02-17",
+   "einheit": "USD",
+   "begriff": "us-gaap:AssetsCurrent"
+  },
+  "kurz": {
+   "wert": 29538000000,
+   "bilanzstichtag": "2022-12-31",
+   "eingereicht": "2023-02-17",
+   "einheit": "USD",
+   "begriff": "us-gaap:LiabilitiesCurrent"
+  },
+  "kasse": {
+   "wert": 9201000000,
+   "bilanzstichtag": "2022-12-31",
+   "eingereicht": "2023-02-17",
+   "einheit": "USD",
+   "begriff": "us-gaap:CashAndCashEquivalentsAtCarryingValue"
+  },
+  "schulden_lang": {
+   "wert": 59135000000,
+   "bilanzstichtag": "2022-12-31",
+   "eingereicht": "2023-02-17",
+   "einheit": "USD",
+   "begriff": "us-gaap:LongTermDebtAndCapitalLeaseObligations"
+  },
+  "schulden_kurz": {
+   "wert": 1000000,
+   "bilanzstichtag": "2022-12-31",
+   "eingereicht": "2023-02-17",
+   "einheit": "USD",
+   "begriff": "us-gaap:ShortTermBorrowings"
+  },
+  "stueck": {
+   "wert": 1764289680,
+   "bilanzstichtag": "2023-04-25",
+   "eingereicht": "2023-05-05",
+   "einheit": "shares",
+   "begriff": "dei:EntityCommonStockSharesOutstanding"
+  },
+  "cfo": {
+   "wert": 24943000000,
+   "bilanzstichtag": "2022-12-31",
+   "eingereicht": "2023-02-17",
+   "einheit": "USD",
+   "begriff": "us-gaap:NetCashProvidedByUsedInOperatingActivities"
+  },
+  "dividende_je_aktie": {
+   "wert": 5.71,
+   "bilanzstichtag": "2022-12-31",
+   "eingereicht": "2023-02-17",
+   "einheit": "USD/shares",
+   "begriff": "us-gaap:CommonStockDividendsPerShareDeclared"
+  },
+  "umsatz_vj": {
+   "wert": 56197000000,
+   "bilanzstichtag": "2021-12-31",
+   "eingereicht": "2023-02-17"
+  },
+  "gewinn_vj": {
+   "wert": 11542000000,
+   "bilanzstichtag": "2021-12-31",
+   "eingereicht": "2023-02-17"
+  },
+  "dividende_je_aktie_vj": {
+   "wert": 5.31,
+   "bilanzstichtag": "2021-12-31",
+   "eingereicht": "2023-02-17"
+  }
+ },
+ "luecken": {
+  "abschreibung": "im Abschluss zum 2022-12-31 nicht unter einem der bekannten Begriffe gemeldet"
+ },
+ "bilanzjahr": "2022-12-31",
+ "zuletzt_eingereicht": "2023-02-17",
+ "waehrung": "USD"
+}

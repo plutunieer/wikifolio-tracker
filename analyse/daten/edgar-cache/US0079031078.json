@@ -1,0 +1,174 @@
+{
+ "isin": "US0079031078",
+ "name": "Advanced Micro Devices",
+ "cik": 2488,
+ "quelle": "SEC EDGAR",
+ "firma_laut_sec": "ADVANCED MICRO DEVICES INC",
+ "kaufdatum": "2022-02-24",
+ "roh": {
+  "umsatz": {
+   "wert": 16434000000,
+   "bilanzstichtag": "2021-12-25",
+   "eingereicht": "2022-02-03",
+   "einheit": "USD",
+   "begriff": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax"
+  },
+  "eps": {
+   "wert": 2.57,
+   "bilanzstichtag": "2021-12-25",
+   "eingereicht": "2022-02-03",
+   "einheit": "USD/shares",
+   "begriff": "us-gaap:EarningsPerShareDiluted"
+  },
+  "gewinn": {
+   "wert": 3162000000,
+   "bilanzstichtag": "2021-12-25",
+   "eingereicht": "2022-02-03",
+   "einheit": "USD",
+   "begriff": "us-gaap:NetIncomeLoss"
+  },
+  "ebit": {
+   "wert": 3648000000,
+   "bilanzstichtag": "2021-12-25",
+   "eingereicht": "2022-02-03",
+   "einheit": "USD",
+   "begriff": "us-gaap:OperatingIncomeLoss"
+  },
+  "abschreibung": {
+   "wert": null,
+   "bilanzstichtag": null,
+   "eingereicht": null,
+   "einheit": null,
+   "begriff": null
+  },
+  "abschr_sach": {
+   "wert": 296000000,
+   "bilanzstichtag": "2021-12-25",
+   "eingereicht": "2022-02-03",
+   "einheit": "USD",
+   "begriff": "us-gaap:Depreciation"
+  },
+  "abschr_immat": {
+   "wert": null,
+   "bilanzstichtag": null,
+   "eingereicht": null,
+   "einheit": null,
+   "begriff": null
+  },
+  "zins": {
+   "wert": 34000000,
+   "bilanzstichtag": "2021-12-25",
+   "eingereicht": "2022-02-03",
+   "einheit": "USD",
+   "begriff": "us-gaap:InterestExpense"
+  },
+  "steuern": {
+   "wert": 513000000,
+   "bilanzstichtag": "2021-12-25",
+   "eingereicht": "2022-02-03",
+   "einheit": "USD",
+   "begriff": "us-gaap:IncomeTaxExpenseBenefit"
+  },
+  "vorsteuer": {
+   "wert": 3675000000,
+   "bilanzstichtag": "2021-12-25",
+   "eingereicht": "2022-02-03",
+   "einheit": "USD",
+   "begriff": "us-gaap:IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest"
+  },
+  "ek": {
+   "wert": 7497000000,
+   "bilanzstichtag": "2021-12-25",
+   "eingereicht": "2022-02-03",
+   "einheit": "USD",
+   "begriff": "us-gaap:StockholdersEquity"
+  },
+  "aktiva": {
+   "wert": 12419000000,
+   "bilanzstichtag": "2021-12-25",
+   "eingereicht": "2022-02-03",
+   "einheit": "USD",
+   "begriff": "us-gaap:Assets"
+  },
+  "uml": {
+   "wert": 8583000000,
+   "bilanzstichtag": "2021-12-25",
+   "eingereicht": "2022-02-03",
+   "einheit": "USD",
+   "begriff": "us-gaap:AssetsCurrent"
+  },
+  "kurz": {
+   "wert": 4240000000,
+   "bilanzstichtag": "2021-12-25",
+   "eingereicht": "2022-02-03",
+   "einheit": "USD",
+   "begriff": "us-gaap:LiabilitiesCurrent"
+  },
+  "kasse": {
+   "wert": 2535000000,
+   "bilanzstichtag": "2021-12-25",
+   "eingereicht": "2022-02-03",
+   "einheit": "USD",
+   "begriff": "us-gaap:CashAndCashEquivalentsAtCarryingValue"
+  },
+  "schulden_lang": {
+   "wert": 1000000,
+   "bilanzstichtag": "2021-12-25",
+   "eingereicht": "2022-02-03",
+   "einheit": "USD",
+   "begriff": "us-gaap:LongTermDebtNoncurrent"
+  },
+  "schulden_kurz": {
+   "wert": 312000000,
+   "bilanzstichtag": "2021-12-25",
+   "eingereicht": "2022-02-03",
+   "einheit": "USD",
+   "begriff": "us-gaap:ShortTermBorrowings"
+  },
+  "stueck": {
+   "wert": 1199303422,
+   "bilanzstichtag": "2022-01-28",
+   "eingereicht": "2022-02-03",
+   "einheit": "shares",
+   "begriff": "dei:EntityCommonStockSharesOutstanding"
+  },
+  "cfo": {
+   "wert": 3521000000,
+   "bilanzstichtag": "2021-12-25",
+   "eingereicht": "2022-02-03",
+   "einheit": "USD",
+   "begriff": "us-gaap:NetCashProvidedByUsedInOperatingActivities"
+  },
+  "dividende_je_aktie": {
+   "wert": null,
+   "bilanzstichtag": null,
+   "eingereicht": null,
+   "einheit": null,
+   "begriff": null
+  },
+  "umsatz_vj": {
+   "wert": 9763000000,
+   "bilanzstichtag": "2020-12-26",
+   "eingereicht": "2022-02-03"
+  },
+  "gewinn_vj": {
+   "wert": 2490000000,
+   "bilanzstichtag": "2020-12-26",
+   "eingereicht": "2022-02-03"
+  },
+  "dividende_je_aktie_vj": {
+   "wert": null,
+   "bilanzstichtag": null,
+   "eingereicht": null
+  }
+ },
+ "luecken": {
+  "abschreibung": "im Abschluss zum 2021-12-25 nicht unter einem der bekannten Begriffe gemeldet",
+  "abschr_immat": "im Abschluss zum 2021-12-25 nicht unter einem der bekannten Begriffe gemeldet",
+  "dividende_je_aktie": "im Abschluss zum 2021-12-25 nicht unter einem der bekannten Begriffe gemeldet",
+  "dividende_je_aktie_vj": "kein Vorjahreswert fuer die Wachstumsrechnung gefunden"
+ },
+ "bilanzjahr": "2021-12-25",
+ "zuletzt_eingereicht": "2022-02-03",
+ "waehrung": "USD"
+}

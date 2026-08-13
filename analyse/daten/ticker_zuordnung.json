@@ -1,0 +1,332 @@
+{
+ "US67066G1040": {
+  "ticker": "NVDA",
+  "name": "Nvidia",
+  "boerse": "NMS",
+  "yahoo_name": "NVIDIA Corporation"
+ },
+ "DE000BAY0017": {
+  "ticker": "BAYN.DE",
+  "name": "Bayer",
+  "boerse": "GER",
+  "yahoo_name": "Bayer AG                      N"
+ },
+ "US5324571083": {
+  "ticker": "LLY",
+  "name": "Eli Lilly",
+  "boerse": "NYQ",
+  "yahoo_name": "Eli Lilly and Company"
+ },
+ "US76155X1000": {
+  "ticker": "RVMD",
+  "name": "Revolution Medicines",
+  "boerse": "NMS",
+  "yahoo_name": "Revolution Medicines, Inc."
+ },
+ "US0378331005": {
+  "ticker": "AAPL",
+  "name": "Apple",
+  "boerse": "NMS",
+  "yahoo_name": "Apple Inc."
+ },
+ "CA06849F1080": {
+  "ticker": "ABX.TO",
+  "name": "Barrick Mining",
+  "boerse": "TOR",
+  "yahoo_name": "BARRICK MINING CORPORATION"
+ },
+ "US11135F1012": {
+  "ticker": "AVGO",
+  "name": "Broadcom",
+  "boerse": "NMS",
+  "yahoo_name": "Broadcom Inc."
+ },
+ "DE0006231004": {
+  "ticker": "IFX.DE",
+  "name": "Infineon",
+  "boerse": "GER",
+  "yahoo_name": "INFINEON TECHNOLOGIES AG      N"
+ },
+ "US69608A1088": {
+  "ticker": "PLTR",
+  "name": "Palantir Technologies",
+  "boerse": "NMS",
+  "yahoo_name": "Palantir Technologies Inc."
+ },
+ "DE0007030009": {
+  "ticker": "RHM.DE",
+  "name": "Rheinmetall",
+  "boerse": "GER",
+  "yahoo_name": "RHEINMETALL AG                I"
+ },
+ "FR0000121329": {
+  "ticker": "HO.PA",
+  "name": "Thales",
+  "boerse": "PAR",
+  "yahoo_name": "THALES"
+ },
+ "US00287Y1091": {
+  "ticker": "ABBV",
+  "name": "Abbvie",
+  "boerse": "NYQ",
+  "yahoo_name": "AbbVie Inc."
+ },
+ "US0079031078": {
+  "ticker": "AMD",
+  "name": "Advanced Micro Devices",
+  "boerse": "NMS",
+  "yahoo_name": "Advanced Micro Devices, Inc."
+ },
+ "CA0084741085": {
+  "ticker": "AEM",
+  "name": "Agnico Eagle Mines",
+  "boerse": "NYQ",
+  "yahoo_name": "Agnico Eagle Mines Limited"
+ },
+ "US02079K3059": {
+  "ticker": "GOOGL",
+  "name": "Alphabet A (Google)",
+  "boerse": "NMS",
+  "yahoo_name": "ALPHABET CLASSE A"
+ },
+ "US0231351067": {
+  "ticker": "AMZN",
+  "name": "Amazon",
+  "boerse": "NMS",
+  "yahoo_name": "Amazon.com, Inc."
+ },
+ "AT0000969985": {
+  "ticker": "ATS.VI",
+  "name": "AT&S",
+  "boerse": "VIE",
+  "yahoo_name": "AT&S Austria Tech.&Systemtech."
+ },
+ "US05988J1034": {
+  "ticker": "BAND",
+  "name": "Bandwidth",
+  "boerse": "NMS",
+  "yahoo_name": "Bandwidth Inc."
+ },
+ "DE0005493092": {
+  "ticker": "BVB.DE",
+  "name": "Borussia Dortmund",
+  "boerse": "GER",
+  "yahoo_name": "BORUSSIA DORTMUND GMBH&CO.KGAAI"
+ },
+ "DE000CBK1001": {
+  "ticker": "CBK.DE",
+  "name": "Commerzbank",
+  "boerse": "GER",
+  "yahoo_name": "Commerzbank AG                I"
+ },
+ "US21873S1087": {
+  "ticker": "CRWV",
+  "name": "CoreWeave Inc.",
+  "boerse": "NMS",
+  "yahoo_name": "CoreWeave, Inc."
+ },
+ "US2193501051": {
+  "ticker": "GLW",
+  "name": "Corning",
+  "boerse": "NYQ",
+  "yahoo_name": "Corning Incorporated"
+ },
+ "US26740W1099": {
+  "ticker": "QBTS",
+  "name": "D-WAVE QUANTUM",
+  "boerse": "NMS",
+  "yahoo_name": "D-Wave Quantum Inc."
+ },
+ "US24703L2025": {
+  "ticker": "DELL",
+  "name": "Dell Technologies",
+  "boerse": "NYQ",
+  "yahoo_name": "Dell Technologies Inc."
+ },
+ "DE0005659700": {
+  "ticker": "EUZ.DE",
+  "name": "Eckert & Ziegler",
+  "boerse": "GER",
+  "yahoo_name": "Eckert & Ziegler SE           I"
+ },
+ "DE0005664809": {
+  "ticker": "EVT.DE",
+  "name": "Evotec",
+  "boerse": "GER",
+  "yahoo_name": "Evotec SE                     I"
+ },
+ "DE000HAG0005": {
+  "ticker": "HAG.DE",
+  "name": "Hensoldt",
+  "boerse": "GER",
+  "yahoo_name": "HENSOLDT AG                   I"
+ },
+ "US4581401001": {
+  "ticker": "INTC",
+  "name": "Intel",
+  "boerse": "NMS",
+  "yahoo_name": "Intel Corporation"
+ },
+ "US46222L1089": {
+  "ticker": "IONQ",
+  "name": "IonQ",
+  "boerse": "NYQ",
+  "yahoo_name": "IonQ, Inc."
+ },
+ "US4781601046": {
+  "ticker": "JNJ",
+  "name": "Johnson & Johnson",
+  "boerse": "NYQ",
+  "yahoo_name": "Johnson & Johnson"
+ },
+ "CA4969024047": {
+  "ticker": "K.TO",
+  "name": "Kinross Gold",
+  "boerse": "TOR",
+  "yahoo_name": "KINROSS GOLD CORP."
+ },
+ "DE0008232125": {
+  "ticker": "LHA.DE",
+  "name": "Lufthansa",
+  "boerse": "GER",
+  "yahoo_name": "DEUTSCHE LUFTHANSA AG         V"
+ },
+ "US57776J1007": {
+  "ticker": "MXL",
+  "name": "MaxLinear",
+  "boerse": "NMS",
+  "yahoo_name": "MaxLinear, Inc"
+ },
+ "DE000A0ETBQ4": {
+  "ticker": "MBB.DE",
+  "name": "MBB",
+  "boerse": "GER",
+  "yahoo_name": "MBB SE                        I"
+ },
+ "US58733R1023": {
+  "ticker": "MELI",
+  "name": "MercadoLibre",
+  "boerse": "NMS",
+  "yahoo_name": "MercadoLibre, Inc."
+ },
+ "US5951121038": {
+  "ticker": "MU",
+  "name": "Micron Technology",
+  "boerse": "NMS",
+  "yahoo_name": "Micron Technology, Inc."
+ },
+ "US5949181045": {
+  "ticker": "MSFT",
+  "name": "Microsoft",
+  "boerse": "NMS",
+  "yahoo_name": "Microsoft Corporation"
+ },
+ "NL0009805522": {
+  "ticker": "NBIS",
+  "name": "NEBIUS GROUP",
+  "boerse": "NMS",
+  "yahoo_name": "Nebius Group N.V."
+ },
+ "US65339F1012": {
+  "ticker": "NEE",
+  "name": "NextEra Energy",
+  "boerse": "NYQ",
+  "yahoo_name": "NextEra Energy, Inc."
+ },
+ "CA6979001089": {
+  "ticker": "PAAS.TO",
+  "name": "Pan American Silver Corp.",
+  "boerse": "TOR",
+  "yahoo_name": "PAN AMERICAN SILVER CORP"
+ },
+ "DE000PAH0038": {
+  "ticker": "PAH3.DE",
+  "name": "Porsche",
+  "boerse": "GER",
+  "yahoo_name": "Porsche Automobil Holding SE  I"
+ },
+ "US7475251036": {
+  "ticker": "QCOM",
+  "name": "Qualcomm",
+  "boerse": "NMS",
+  "yahoo_name": "QUALCOMM Incorporated"
+ },
+ "US74837P4054": {
+  "ticker": "QUIK",
+  "name": "QuickLogic",
+  "boerse": "NCM",
+  "yahoo_name": "QuickLogic Corporation"
+ },
+ "US7501021056": {
+  "ticker": "RXT",
+  "name": "RACKSPACE TECH. DL-,01",
+  "boerse": "NMS",
+  "yahoo_name": "Rackspace Technology, Inc."
+ },
+ "US7960502018": {
+  "ticker": "005930.KS",
+  "name": "Samsung",
+  "boerse": "KSC",
+  "yahoo_name": "SAMSUNG ELECTRONICS CO LTD (ATT"
+ },
+ "US81642T2096": {
+  "ticker": "SLS",
+  "name": "SELLAS Life Sciences",
+  "boerse": "NCM",
+  "yahoo_name": "SELLAS Life Sciences Group, Inc"
+ },
+ "DE000ENER6Y0": {
+  "ticker": "ENR.DE",
+  "name": "Siemens Energy",
+  "boerse": "GER",
+  "yahoo_name": "Siemens Energy AG             N"
+ },
+ "SE0003917798": {
+  "ticker": "SIVE.ST",
+  "name": "SIVERS SEMICONDUCTORS AB",
+  "boerse": "STO",
+  "yahoo_name": "Sivers Semiconductors AB"
+ },
+ "US8334451098": {
+  "ticker": "SNOW",
+  "name": "Snowflake",
+  "boerse": "NYQ",
+  "yahoo_name": "Snowflake Inc."
+ },
+ "US84615Q1031": {
+  "ticker": "",
+  "name": "SpaceX",
+  "boerse": "",
+  "yahoo_name": "Space Exploration Technologies "
+ },
+ "NL0000226223": {
+  "ticker": "STMPA.PA",
+  "name": "STMicroelectronics",
+  "boerse": "PAR",
+  "yahoo_name": "STMICROELECTRONICS"
+ },
+ "US8825081040": {
+  "ticker": "TXN",
+  "name": "Texas Instruments",
+  "boerse": "NMS",
+  "yahoo_name": "Texas Instruments Incorporated"
+ },
+ "DE000TKMS001": {
+  "ticker": "TKMS.DE",
+  "name": "TKMS",
+  "boerse": "GER",
+  "yahoo_name": "TKMS AG & Co. KGaA            I"
+ },
+ "DE0007507501": {
+  "ticker": "WSU.DE",
+  "name": "WashTec",
+  "boerse": "GER",
+  "yahoo_name": "WashTec AG                    I"
+ },
+ "US97785W1062": {
+  "ticker": "WOLF",
+  "name": "WOLFSPEED INC. O.N.",
+  "boerse": "NYQ",
+  "yahoo_name": "Wolfspeed, Inc."
+ }
+}

@@ -1,0 +1,13 @@
+{
+ "isin": "US21873S1087",
+ "name": "CoreWeave Inc.",
+ "cik": 1769628,
+ "quelle": "SEC EDGAR",
+ "firma_laut_sec": "CoreWeave, Inc.",
+ "kaufdatum": "2025-06-18",
+ "roh": {},
+ "luecken": {
+  "alle": "bei der SEC kein Jahresbericht vor dem Kaufdatum"
+ },
+ "bilanzjahr": null
+}

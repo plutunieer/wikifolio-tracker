@@ -1,0 +1,171 @@
+{
+ "isin": "US0378331005",
+ "name": "Apple",
+ "cik": 320193,
+ "quelle": "SEC EDGAR",
+ "firma_laut_sec": "Apple Inc.",
+ "kaufdatum": "2022-05-17",
+ "roh": {
+  "umsatz": {
+   "wert": 365817000000,
+   "bilanzstichtag": "2021-09-25",
+   "eingereicht": "2021-10-29",
+   "einheit": "USD",
+   "begriff": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax"
+  },
+  "eps": {
+   "wert": 5.61,
+   "bilanzstichtag": "2021-09-25",
+   "eingereicht": "2021-10-29",
+   "einheit": "USD/shares",
+   "begriff": "us-gaap:EarningsPerShareDiluted"
+  },
+  "gewinn": {
+   "wert": 94680000000,
+   "bilanzstichtag": "2021-09-25",
+   "eingereicht": "2021-10-29",
+   "einheit": "USD",
+   "begriff": "us-gaap:NetIncomeLoss"
+  },
+  "ebit": {
+   "wert": 108949000000,
+   "bilanzstichtag": "2021-09-25",
+   "eingereicht": "2021-10-29",
+   "einheit": "USD",
+   "begriff": "us-gaap:OperatingIncomeLoss"
+  },
+  "abschreibung": {
+   "wert": 11284000000,
+   "bilanzstichtag": "2021-09-25",
+   "eingereicht": "2021-10-29",
+   "einheit": "USD",
+   "begriff": "us-gaap:DepreciationDepletionAndAmortization"
+  },
+  "abschr_sach": {
+   "wert": 9500000000,
+   "bilanzstichtag": "2021-09-25",
+   "eingereicht": "2021-10-29",
+   "einheit": "USD",
+   "begriff": "us-gaap:Depreciation"
+  },
+  "abschr_immat": {
+   "wert": null,
+   "bilanzstichtag": null,
+   "eingereicht": null,
+   "einheit": null,
+   "begriff": null
+  },
+  "zins": {
+   "wert": 2645000000,
+   "bilanzstichtag": "2021-09-25",
+   "eingereicht": "2021-10-29",
+   "einheit": "USD",
+   "begriff": "us-gaap:InterestExpense"
+  },
+  "steuern": {
+   "wert": 14527000000,
+   "bilanzstichtag": "2021-09-25",
+   "eingereicht": "2021-10-29",
+   "einheit": "USD",
+   "begriff": "us-gaap:IncomeTaxExpenseBenefit"
+  },
+  "vorsteuer": {
+   "wert": 109207000000,
+   "bilanzstichtag": "2021-09-25",
+   "eingereicht": "2021-10-29",
+   "einheit": "USD",
+   "begriff": "us-gaap:IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest"
+  },
+  "ek": {
+   "wert": 63090000000,
+   "bilanzstichtag": "2021-09-25",
+   "eingereicht": "2021-10-29",
+   "einheit": "USD",
+   "begriff": "us-gaap:StockholdersEquity"
+  },
+  "aktiva": {
+   "wert": 351002000000,
+   "bilanzstichtag": "2021-09-25",
+   "eingereicht": "2021-10-29",
+   "einheit": "USD",
+   "begriff": "us-gaap:Assets"
+  },
+  "uml": {
+   "wert": 134836000000,
+   "bilanzstichtag": "2021-09-25",
+   "eingereicht": "2021-10-29",
+   "einheit": "USD",
+   "begriff": "us-gaap:AssetsCurrent"
+  },
+  "kurz": {
+   "wert": 125481000000,
+   "bilanzstichtag": "2021-09-25",
+   "eingereicht": "2021-10-29",
+   "einheit": "USD",
+   "begriff": "us-gaap:LiabilitiesCurrent"
+  },
+  "kasse": {
+   "wert": 34940000000,
+   "bilanzstichtag": "2021-09-25",
+   "eingereicht": "2021-10-29",
+   "einheit": "USD",
+   "begriff": "us-gaap:CashAndCashEquivalentsAtCarryingValue"
+  },
+  "schulden_lang": {
+   "wert": 109106000000,
+   "bilanzstichtag": "2021-09-25",
+   "eingereicht": "2021-10-29",
+   "einheit": "USD",
+   "begriff": "us-gaap:LongTermDebtNoncurrent"
+  },
+  "schulden_kurz": {
+   "wert": 9613000000,
+   "bilanzstichtag": "2021-09-25",
+   "eingereicht": "2021-10-29",
+   "einheit": "USD",
+   "begriff": "us-gaap:LongTermDebtCurrent"
+  },
+  "stueck": {
+   "wert": 16185181000,
+   "bilanzstichtag": "2022-04-15",
+   "eingereicht": "2022-04-29",
+   "einheit": "shares",
+   "begriff": "dei:EntityCommonStockSharesOutstanding"
+  },
+  "cfo": {
+   "wert": 104038000000,
+   "bilanzstichtag": "2021-09-25",
+   "eingereicht": "2021-10-29",
+   "einheit": "USD",
+   "begriff": "us-gaap:NetCashProvidedByUsedInOperatingActivities"
+  },
+  "dividende_je_aktie": {
+   "wert": 0.85,
+   "bilanzstichtag": "2021-09-25",
+   "eingereicht": "2021-10-29",
+   "einheit": "USD/shares",
+   "begriff": "us-gaap:CommonStockDividendsPerShareDeclared"
+  },
+  "umsatz_vj": {
+   "wert": 274515000000,
+   "bilanzstichtag": "2020-09-26",
+   "eingereicht": "2021-10-29"
+  },
+  "gewinn_vj": {
+   "wert": 57411000000,
+   "bilanzstichtag": "2020-09-26",
+   "eingereicht": "2021-10-29"
+  },
+  "dividende_je_aktie_vj": {
+   "wert": 0.795,
+   "bilanzstichtag": "2020-09-26",
+   "eingereicht": "2021-10-29"
+  }
+ },
+ "luecken": {
+  "abschr_immat": "im Abschluss zum 2021-09-25 nicht unter einem der bekannten Begriffe gemeldet"
+ },
+ "bilanzjahr": "2021-09-25",
+ "zuletzt_eingereicht": "2021-10-29",
+ "waehrung": "USD"
+}

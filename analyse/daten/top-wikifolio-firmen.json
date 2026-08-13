@@ -1,0 +1,1116 @@
+{
+ "top_5j": [
+  {
+   "symbol": "wf0jmj2013",
+   "name": "AllstarTeam",
+   "trader": "MegaTrendfolger",
+   "perf_5j_pa": 2.9576,
+   "perf_ever": 188.4009,
+   "auflage": "2015-12-02"
+  },
+  {
+   "symbol": "wf0jmj1985",
+   "name": "Wikitrendfolger",
+   "trader": "MegaTrendfolger",
+   "perf_5j_pa": 2.4871,
+   "perf_ever": 150.4645,
+   "auflage": "2015-08-25"
+  },
+  {
+   "symbol": "wf00dz2014",
+   "name": "TTNDZ",
+   "trader": "Icecrusher",
+   "perf_5j_pa": 0.5361,
+   "perf_ever": 41.1159,
+   "auflage": "2014-10-30"
+  },
+  {
+   "symbol": "wf00wf0814",
+   "name": "Deutschland Dreier",
+   "trader": "Tennisprofis",
+   "perf_5j_pa": 0.5147,
+   "perf_ever": 2.7274,
+   "auflage": "2014-08-03"
+  },
+  {
+   "symbol": "wf000dolti",
+   "name": "Trend - Surfer Aktientrading ",
+   "trader": "Davidmoehler",
+   "perf_5j_pa": 0.4907,
+   "perf_ever": 8.822,
+   "auflage": "2021-01-06"
+  },
+  {
+   "symbol": "wfr33tr33t",
+   "name": "Rising Risks",
+   "trader": "MasterGanon",
+   "perf_5j_pa": 0.4736,
+   "perf_ever": 6.0894,
+   "auflage": "2017-02-01"
+  },
+  {
+   "symbol": "wf00moment",
+   "name": "Performance durch Momentum",
+   "trader": "AKonrad",
+   "perf_5j_pa": 0.4712,
+   "perf_ever": 9.6839,
+   "auflage": "2017-10-23"
+  },
+  {
+   "symbol": "wfusm00000",
+   "name": "US-Markets Strategie",
+   "trader": "WallStreet",
+   "perf_5j_pa": 0.4634,
+   "perf_ever": 35.8495,
+   "auflage": "2012-10-19"
+  },
+  {
+   "symbol": "wf000kelly",
+   "name": "TECH OPPORTUNITIES",
+   "trader": "Invictus",
+   "perf_5j_pa": 0.4571,
+   "perf_ever": 9.6843,
+   "auflage": "2014-10-26"
+  },
+  {
+   "symbol": "wfsieger01",
+   "name": "Champion of the year",
+   "trader": "Steven85",
+   "perf_5j_pa": 0.4317,
+   "perf_ever": 0.7868,
+   "auflage": "2017-06-22"
+  }
+ ],
+ "top_10j": [
+  {
+   "symbol": "wf0jmj2013",
+   "name": "AllstarTeam",
+   "trader": "MegaTrendfolger",
+   "perf_5j_pa": null,
+   "perf_ever": 188.4009,
+   "auflage": "2015-12-02"
+  },
+  {
+   "symbol": "wf0jmj1985",
+   "name": "Wikitrendfolger",
+   "trader": "MegaTrendfolger",
+   "perf_5j_pa": null,
+   "perf_ever": 150.4645,
+   "auflage": "2015-08-25"
+  },
+  {
+   "symbol": "wfnolimits",
+   "name": "NoLimits",
+   "trader": "Ritschy",
+   "perf_5j_pa": null,
+   "perf_ever": 72.9317,
+   "auflage": "2013-04-30"
+  },
+  {
+   "symbol": "wf000chips",
+   "name": "Halbleiter Technologien",
+   "trader": "CompleteMarket",
+   "perf_5j_pa": null,
+   "perf_ever": 54.3975,
+   "auflage": "2013-07-16"
+  },
+  {
+   "symbol": "wf121212kk",
+   "name": "Fibonacci",
+   "trader": "Summertime",
+   "perf_5j_pa": null,
+   "perf_ever": 51.9763,
+   "auflage": "2015-11-12"
+  },
+  {
+   "symbol": "wf00dz2014",
+   "name": "TTNDZ",
+   "trader": "Icecrusher",
+   "perf_5j_pa": null,
+   "perf_ever": 41.1159,
+   "auflage": "2014-10-30"
+  },
+  {
+   "symbol": "wf0bestes4",
+   "name": "Endurance",
+   "trader": "Ambition",
+   "perf_5j_pa": null,
+   "perf_ever": 39.1445,
+   "auflage": "2014-09-19"
+  },
+  {
+   "symbol": "wfusm00000",
+   "name": "US-Markets Strategie",
+   "trader": "WallStreet",
+   "perf_5j_pa": null,
+   "perf_ever": 35.8495,
+   "auflage": "2012-10-19"
+  },
+  {
+   "symbol": "wfumbrella",
+   "name": "UMBRELLA",
+   "trader": "Ritschy",
+   "perf_5j_pa": null,
+   "perf_ever": 32.6451,
+   "auflage": "2012-09-16"
+  },
+  {
+   "symbol": "wffutecsus",
+   "name": "FuTureUS",
+   "trader": "Ritschy",
+   "perf_5j_pa": null,
+   "perf_ever": 28.4702,
+   "auflage": "2012-06-24"
+  }
+ ],
+ "firmen": [
+  {
+   "name": "Nvidia",
+   "isin": "US67066G1040",
+   "haltende": [
+    [
+     "TTNDZ",
+     [
+      "10J",
+      "5J"
+     ],
+     98.2095859338785
+    ],
+    [
+     "Rising Risks",
+     [
+      "5J"
+     ],
+     53.227171748252154
+    ],
+    [
+     "Halbleiter Technologien",
+     [
+      "10J"
+     ],
+     73.0339309895797
+    ],
+    [
+     "Endurance",
+     [
+      "10J"
+     ],
+     97.13138291898935
+    ]
+   ]
+  },
+  {
+   "name": "Bayer",
+   "isin": "DE000BAY0017",
+   "haltende": [
+    [
+     "NoLimits",
+     [
+      "10J"
+     ],
+     31.000208471491515
+    ],
+    [
+     "UMBRELLA",
+     [
+      "10J"
+     ],
+     16.290488550665106
+    ],
+    [
+     "FuTureUS",
+     [
+      "10J"
+     ],
+     6.760975364806432
+    ]
+   ]
+  },
+  {
+   "name": "Eli Lilly",
+   "isin": "US5324571083",
+   "haltende": [
+    [
+     "NoLimits",
+     [
+      "10J"
+     ],
+     23.553385397374083
+    ],
+    [
+     "UMBRELLA",
+     [
+      "10J"
+     ],
+     14.766609720357845
+    ],
+    [
+     "FuTureUS",
+     [
+      "10J"
+     ],
+     6.463383729553103
+    ]
+   ]
+  },
+  {
+   "name": "Revolution Medicines",
+   "isin": "US76155X1000",
+   "haltende": [
+    [
+     "NoLimits",
+     [
+      "10J"
+     ],
+     45.31096671475445
+    ],
+    [
+     "UMBRELLA",
+     [
+      "10J"
+     ],
+     17.425129636492954
+    ],
+    [
+     "FuTureUS",
+     [
+      "10J"
+     ],
+     8.97188225859929
+    ]
+   ]
+  },
+  {
+   "name": "Apple",
+   "isin": "US0378331005",
+   "haltende": [
+    [
+     "UMBRELLA",
+     [
+      "10J"
+     ],
+     7.0535061892738184
+    ],
+    [
+     "FuTureUS",
+     [
+      "10J"
+     ],
+     5.520217473737433
+    ]
+   ]
+  },
+  {
+   "name": "Barrick Mining",
+   "isin": "CA06849F1080",
+   "haltende": [
+    [
+     "Deutschland Dreier",
+     [
+      "5J"
+     ],
+     5.086397021321523
+    ],
+    [
+     "FuTureUS",
+     [
+      "10J"
+     ],
+     5.150572187460579
+    ]
+   ]
+  },
+  {
+   "name": "Broadcom",
+   "isin": "US11135F1012",
+   "haltende": [
+    [
+     "TTNDZ",
+     [
+      "10J",
+      "5J"
+     ],
+     0.5289930048230456
+    ],
+    [
+     "Rising Risks",
+     [
+      "5J"
+     ],
+     5.237809525672214
+    ]
+   ]
+  },
+  {
+   "name": "High-Tech Stock Picking",
+   "isin": "DE000LS9J0L2",
+   "haltende": [
+    [
+     "AllstarTeam",
+     [
+      "10J",
+      "5J"
+     ],
+     99.74583131821831
+    ],
+    [
+     "Wikitrendfolger",
+     [
+      "10J",
+      "5J"
+     ],
+     99.99812786679367
+    ]
+   ]
+  },
+  {
+   "name": "Infineon",
+   "isin": "DE0006231004",
+   "haltende": [
+    [
+     "Deutschland Dreier",
+     [
+      "5J"
+     ],
+     1.6636141814327599
+    ],
+    [
+     "Halbleiter Technologien",
+     [
+      "10J"
+     ],
+     0.9759148468043863
+    ]
+   ]
+  },
+  {
+   "name": "Palantir Technologies",
+   "isin": "US69608A1088",
+   "haltende": [
+    [
+     "UMBRELLA",
+     [
+      "10J"
+     ],
+     3.3194196039920807
+    ],
+    [
+     "FuTureUS",
+     [
+      "10J"
+     ],
+     10.092629099720412
+    ]
+   ]
+  },
+  {
+   "name": "Rheinmetall",
+   "isin": "DE0007030009",
+   "haltende": [
+    [
+     "UMBRELLA",
+     [
+      "10J"
+     ],
+     7.806515231535352
+    ],
+    [
+     "FuTureUS",
+     [
+      "10J"
+     ],
+     10.226834800459326
+    ]
+   ]
+  },
+  {
+   "name": "Thales",
+   "isin": "FR0000121329",
+   "haltende": [
+    [
+     "UMBRELLA",
+     [
+      "10J"
+     ],
+     6.092821325406591
+    ],
+    [
+     "FuTureUS",
+     [
+      "10J"
+     ],
+     5.3836389764182275
+    ]
+   ]
+  },
+  {
+   "name": "Abbvie",
+   "isin": "US00287Y1091",
+   "haltende": [
+    [
+     "FuTureUS",
+     [
+      "10J"
+     ],
+     1.4439268995189616
+    ]
+   ]
+  },
+  {
+   "name": "Advanced Micro Devices",
+   "isin": "US0079031078",
+   "haltende": [
+    [
+     "Halbleiter Technologien",
+     [
+      "10J"
+     ],
+     18.06535431274508
+    ]
+   ]
+  },
+  {
+   "name": "Agnico Eagle Mines",
+   "isin": "CA0084741085",
+   "haltende": [
+    [
+     "Rising Risks",
+     [
+      "5J"
+     ],
+     6.57588961097552
+    ]
+   ]
+  },
+  {
+   "name": "Alphabet A (Google)",
+   "isin": "US02079K3059",
+   "haltende": [
+    [
+     "FuTureUS",
+     [
+      "10J"
+     ],
+     2.084690695399612
+    ]
+   ]
+  },
+  {
+   "name": "Amazon",
+   "isin": "US0231351067",
+   "haltende": [
+    [
+     "FuTureUS",
+     [
+      "10J"
+     ],
+     3.222844839726322
+    ]
+   ]
+  },
+  {
+   "name": "AT&S",
+   "isin": "AT0000969985",
+   "haltende": [
+    [
+     "Halbleiter Technologien",
+     [
+      "10J"
+     ],
+     2.6936448612351267
+    ]
+   ]
+  },
+  {
+   "name": "Bandwidth",
+   "isin": "US05988J1034",
+   "haltende": [
+    [
+     "Performance durch Momentum",
+     [
+      "5J"
+     ],
+     23.471777112897154
+    ]
+   ]
+  },
+  {
+   "name": "Borussia Dortmund",
+   "isin": "DE0005493092",
+   "haltende": [
+    [
+     "Deutschland Dreier",
+     [
+      "5J"
+     ],
+     1.225969308437259
+    ]
+   ]
+  },
+  {
+   "name": "Call Turbo-Optionsschein Open End auf Silver (Troy Ounce)",
+   "isin": "DE000VH4CJ33",
+   "haltende": [
+    [
+     "Trend - Surfer Aktientrading ",
+     [
+      "5J"
+     ],
+     19.551306388367763
+    ]
+   ]
+  },
+  {
+   "name": "Commerzbank",
+   "isin": "DE000CBK1001",
+   "haltende": [
+    [
+     "Deutschland Dreier",
+     [
+      "5J"
+     ],
+     2.09414615094198
+    ]
+   ]
+  },
+  {
+   "name": "CoreWeave Inc.",
+   "isin": "US21873S1087",
+   "haltende": [
+    [
+     "Rising Risks",
+     [
+      "5J"
+     ],
+     5.5488265555366905
+    ]
+   ]
+  },
+  {
+   "name": "Corning",
+   "isin": "US2193501051",
+   "haltende": [
+    [
+     "TTNDZ",
+     [
+      "10J",
+      "5J"
+     ],
+     1.2018349846418315
+    ]
+   ]
+  },
+  {
+   "name": "D-WAVE QUANTUM",
+   "isin": "US26740W1099",
+   "haltende": [
+    [
+     "Rising Risks",
+     [
+      "5J"
+     ],
+     5.06533644547464
+    ]
+   ]
+  },
+  {
+   "name": "DB DAX",
+   "isin": "LU0274211480",
+   "haltende": [
+    [
+     "Endurance",
+     [
+      "10J"
+     ],
+     0.004798596022447072
+    ]
+   ]
+  },
+  {
+   "name": "Dell Technologies",
+   "isin": "US24703L2025",
+   "haltende": [
+    [
+     "FuTureUS",
+     [
+      "10J"
+     ],
+     8.03061179386581
+    ]
+   ]
+  },
+  {
+   "name": "Eckert & Ziegler",
+   "isin": "DE0005659700",
+   "haltende": [
+    [
+     "Endurance",
+     [
+      "10J"
+     ],
+     2.068903463405105
+    ]
+   ]
+  },
+  {
+   "name": "ETF S&P 500 x2",
+   "isin": "LU0411078552",
+   "haltende": [
+    [
+     "US-Markets Strategie",
+     [
+      "10J",
+      "5J"
+     ],
+     1.1258286355499787
+    ]
+   ]
+  },
+  {
+   "name": "Evotec",
+   "isin": "DE0005664809",
+   "haltende": [
+    [
+     "Endurance",
+     [
+      "10J"
+     ],
+     0.12399291342715452
+    ]
+   ]
+  },
+  {
+   "name": "Hensoldt",
+   "isin": "DE000HAG0005",
+   "haltende": [
+    [
+     "FuTureUS",
+     [
+      "10J"
+     ],
+     6.1276860140527045
+    ]
+   ]
+  },
+  {
+   "name": "Intel",
+   "isin": "US4581401001",
+   "haltende": [
+    [
+     "Halbleiter Technologien",
+     [
+      "10J"
+     ],
+     0.7782809869346269
+    ]
+   ]
+  },
+  {
+   "name": "IonQ",
+   "isin": "US46222L1089",
+   "haltende": [
+    [
+     "Rising Risks",
+     [
+      "5J"
+     ],
+     2.6931247358719475
+    ]
+   ]
+  },
+  {
+   "name": "iShares MDAX® ",
+   "isin": "DE0005933923",
+   "haltende": [
+    [
+     "Endurance",
+     [
+      "10J"
+     ],
+     0.005133971282853775
+    ]
+   ]
+  },
+  {
+   "name": "iShares TecDAX® ",
+   "isin": "DE0005933972",
+   "haltende": [
+    [
+     "Endurance",
+     [
+      "10J"
+     ],
+     0.0006921989386301139
+    ]
+   ]
+  },
+  {
+   "name": "Johnson & Johnson",
+   "isin": "US4781601046",
+   "haltende": [
+    [
+     "UMBRELLA",
+     [
+      "10J"
+     ],
+     12.993915817321971
+    ]
+   ]
+  },
+  {
+   "name": "Kinross Gold",
+   "isin": "CA4969024047",
+   "haltende": [
+    [
+     "US-Markets Strategie",
+     [
+      "10J",
+      "5J"
+     ],
+     7.741368323788837
+    ]
+   ]
+  },
+  {
+   "name": "Lufthansa",
+   "isin": "DE0008232125",
+   "haltende": [
+    [
+     "Deutschland Dreier",
+     [
+      "5J"
+     ],
+     6.767189535702283
+    ]
+   ]
+  },
+  {
+   "name": "MaxLinear",
+   "isin": "US57776J1007",
+   "haltende": [
+    [
+     "Performance durch Momentum",
+     [
+      "5J"
+     ],
+     24.404045670292966
+    ]
+   ]
+  },
+  {
+   "name": "MBB",
+   "isin": "DE000A0ETBQ4",
+   "haltende": [
+    [
+     "Rising Risks",
+     [
+      "5J"
+     ],
+     1.3288909457845832
+    ]
+   ]
+  },
+  {
+   "name": "MercadoLibre",
+   "isin": "US58733R1023",
+   "haltende": [
+    [
+     "UMBRELLA",
+     [
+      "10J"
+     ],
+     5.849394244322874
+    ]
+   ]
+  },
+  {
+   "name": "Micron Technology",
+   "isin": "US5951121038",
+   "haltende": [
+    [
+     "FuTureUS",
+     [
+      "10J"
+     ],
+     5.189982898129802
+    ]
+   ]
+  },
+  {
+   "name": "Microsoft",
+   "isin": "US5949181045",
+   "haltende": [
+    [
+     "FuTureUS",
+     [
+      "10J"
+     ],
+     6.518137437582862
+    ]
+   ]
+  },
+  {
+   "name": "NEBIUS GROUP",
+   "isin": "NL0009805522",
+   "haltende": [
+    [
+     "Rising Risks",
+     [
+      "5J"
+     ],
+     11.6023489277171
+    ]
+   ]
+  },
+  {
+   "name": "NextEra Energy",
+   "isin": "US65339F1012",
+   "haltende": [
+    [
+     "UMBRELLA",
+     [
+      "10J"
+     ],
+     4.8075769427309565
+    ]
+   ]
+  },
+  {
+   "name": "Pan American Silver Corp.",
+   "isin": "CA6979001089",
+   "haltende": [
+    [
+     "Rising Risks",
+     [
+      "5J"
+     ],
+     0.6242960017643318
+    ]
+   ]
+  },
+  {
+   "name": "Porsche",
+   "isin": "DE000PAH0038",
+   "haltende": [
+    [
+     "Deutschland Dreier",
+     [
+      "5J"
+     ],
+     0.07783932117061962
+    ]
+   ]
+  },
+  {
+   "name": "Qualcomm",
+   "isin": "US7475251036",
+   "haltende": [
+    [
+     "Halbleiter Technologien",
+     [
+      "10J"
+     ],
+     0.3957042540702989
+    ]
+   ]
+  },
+  {
+   "name": "QuickLogic",
+   "isin": "US74837P4054",
+   "haltende": [
+    [
+     "TTNDZ",
+     [
+      "10J",
+      "5J"
+     ],
+     0.059586076656630946
+    ]
+   ]
+  },
+  {
+   "name": "RACKSPACE TECH. DL-,01",
+   "isin": "US7501021056",
+   "haltende": [
+    [
+     "Performance durch Momentum",
+     [
+      "5J"
+     ],
+     24.923416113880094
+    ]
+   ]
+  },
+  {
+   "name": "Samsung",
+   "isin": "US7960502018",
+   "haltende": [
+    [
+     "Halbleiter Technologien",
+     [
+      "10J"
+     ],
+     1.2753969440328379
+    ]
+   ]
+  },
+  {
+   "name": "SELLAS Life Sciences",
+   "isin": "US81642T2096",
+   "haltende": [
+    [
+     "TECH OPPORTUNITIES",
+     [
+      "5J"
+     ],
+     99.89180381289738
+    ]
+   ]
+  },
+  {
+   "name": "Siemens Energy",
+   "isin": "DE000ENER6Y0",
+   "haltende": [
+    [
+     "Champion of the year",
+     [
+      "5J"
+     ],
+     100.0
+    ]
+   ]
+  },
+  {
+   "name": "SIVERS SEMICONDUCTORS AB",
+   "isin": "SE0003917798",
+   "haltende": [
+    [
+     "Performance durch Momentum",
+     [
+      "5J"
+     ],
+     12.90312774371415
+    ]
+   ]
+  },
+  {
+   "name": "Snowflake",
+   "isin": "US8334451098",
+   "haltende": [
+    [
+     "Rising Risks",
+     [
+      "5J"
+     ],
+     6.480463931358011
+    ]
+   ]
+  },
+  {
+   "name": "SpaceX",
+   "isin": "US84615Q1031",
+   "haltende": [
+    [
+     "FuTureUS",
+     [
+      "10J"
+     ],
+     7.893014054029298
+    ]
+   ]
+  },
+  {
+   "name": "STMicroelectronics",
+   "isin": "NL0000226223",
+   "haltende": [
+    [
+     "Halbleiter Technologien",
+     [
+      "10J"
+     ],
+     0.8019743763955485
+    ]
+   ]
+  },
+  {
+   "name": "Texas Instruments",
+   "isin": "US8825081040",
+   "haltende": [
+    [
+     "Halbleiter Technologien",
+     [
+      "10J"
+     ],
+     1.1546848854623395
+    ]
+   ]
+  },
+  {
+   "name": "TKMS",
+   "isin": "DE000TKMS001",
+   "haltende": [
+    [
+     "UMBRELLA",
+     [
+      "10J"
+     ],
+     2.871710243001668
+    ]
+   ]
+  },
+  {
+   "name": "Topnews",
+   "isin": "DE000LS9QDK4",
+   "haltende": [
+    [
+     "AllstarTeam",
+     [
+      "10J",
+      "5J"
+     ],
+     0.00012373465718275038
+    ]
+   ]
+  },
+  {
+   "name": "Trendfolge Qualitystock Turbo+",
+   "isin": "DE000LS9HCE8",
+   "haltende": [
+    [
+     "Wikitrendfolger",
+     [
+      "10J",
+      "5J"
+     ],
+     0.0006801511024445088
+    ]
+   ]
+  },
+  {
+   "name": "WashTec",
+   "isin": "DE0007507501",
+   "haltende": [
+    [
+     "Endurance",
+     [
+      "10J"
+     ],
+     0.665095937934456
+    ]
+   ]
+  },
+  {
+   "name": "WOLFSPEED INC. O.N.",
+   "isin": "US97785W1062",
+   "haltende": [
+    [
+     "Performance durch Momentum",
+     [
+      "5J"
+     ],
+     14.297633359215634
+    ]
+   ]
+  }
+ ]
+}
