@@ -29,6 +29,7 @@ KENNZAHLEN = [
     ("kuv", "Bewertung", "KUV", 2),
     ("kcv", "Bewertung", "KCV", 1),
     ("ev_ebitda", "Bewertung", "EV/EBITDA", 1),
+    ("div_rendite", "Bewertung", "Dividendenrendite %", 1),
     ("roic", "Rentabilität", "ROIC %", 1),
     ("ebit_marge", "Rentabilität", "EBIT-Marge %", 1),
     ("umsatz_wachstum", "Wachstum", "Umsatzwachstum %", 1),
@@ -76,7 +77,39 @@ def punkt(k, w):
         return 1 if w > 3 else (-1 if w < 1.5 else 0)
     if k == "ausschuettung":
         return 1 if 30 <= w <= 60 else (-1 if w > 80 else 0)
+    if k == "div_rendite":
+        return 1 if 2 <= w <= 5 else (-1 if w > 7 else 0)
     return None
+
+
+def hergeleitete_regeln():
+    """
+    Die aus echten Daten hergeleiteten Werte (grenzwerte_herleiten.py, U4): je
+    Kennzahl der Median-Wert der 39 eigenen wikifolio-Kaeufe, kombiniert mit der
+    etablierten Richtung (hoeher/niedriger ist besser - feststehende Bilanzlehre,
+    NICHT aus den 39 Faellen geraten). Zwei Kennzahlen (Dividendenrendite,
+    Ausschuettungsquote) haben einen idealen Mittelbereich statt einer Richtung
+    und bekommen deshalb keine Regel.
+    Ergebnis: {kennzahl: (empfehlung, richtung)}
+    """
+    p = DATEN / "grenzwerte.json"
+    if not p.exists():
+        return {}
+    raus = {}
+    for k in json.load(open(p))["kennzahlen"]:
+        if k.get("empfehlung") is None or not k.get("richtung"):
+            continue
+        raus[k["name"]] = (k["empfehlung"], k["richtung"])
+    return raus
+
+
+def punkt_hergeleitet(regeln, k, w):
+    if w is None or k not in regeln:
+        return None
+    empfehlung, richtung = regeln[k]
+    if richtung == "hoch":
+        return 1 if w >= empfehlung else -1
+    return 1 if w <= empfehlung else -1
 
 
 def bau():
@@ -84,31 +117,58 @@ def bau():
     mit = [a for a in roh["aktien"] if a.get("bilanzjahr")]
     ohne = [a for a in roh["aktien"] if not a.get("bilanzjahr")]
 
+    regeln = hergeleitete_regeln()
+
+    def bloecke_rechnen(punkte, felder):
+        raus = {}
+        for b in BLOECKE:
+            pk = [punkte[k] for k, blk, _, _ in felder if blk == b and punkte.get(k) is not None]
+            raus[b] = (sum((p + 1) / 2 * 100 for p in pk) / len(pk)) if pk else None
+        return raus
+
     aktien = []
     for a in mit:
-        werte, punkte = {}, {}
+        werte, punkte, punkte_h = {}, {}, {}
         for k, _, _, _ in KENNZAHLEN:
             werte[k] = a.get(k)
             punkte[k] = punkt(k, a.get(k))
+            punkte_h[k] = punkt_hergeleitet(regeln, k, a.get(k))
         for k, _, _, _ in NUR_ANZEIGE:
             werte[k] = a.get(k)
-        bloecke = {}
-        for b in BLOECKE:
-            pk = [punkte[k] for k, blk, _, _ in KENNZAHLEN if blk == b and punkte[k] is not None]
-            bloecke[b] = (sum((p + 1) / 2 * 100 for p in pk) / len(pk)) if pk else None
+            # Fuer diese beiden gibt es im Katalog keine Regel - vielleicht aber
+            # eine hergeleitete.
+            punkte_h[k] = punkt_hergeleitet(regeln, k, a.get(k))
         luecken = sum(1 for k, _, _, _ in KENNZAHLEN if werte[k] is None)
         aktien.append({
             "name": a["name"], "isin": a["isin"], "ticker": a.get("ticker"),
             "halter": a.get("halter", []), "kaufdatum": a.get("kaufdatum"),
             "quelle": a.get("quelle"), "rendite_seit_kauf": a.get("rendite_seit_kauf"),
-            "werte": werte, "punkte": punkte, "bloecke": bloecke, "luecken": luecken,
+            "werte": werte, "punkte": punkte, "punkte_h": punkte_h,
+            "bloecke": bloecke_rechnen(punkte, KENNZAHLEN),
+            "bloecke_h": bloecke_rechnen(punkte_h, KENNZAHLEN + NUR_ANZEIGE),
+            "luecken": luecken,
         })
+
+    # Die empfohlenen Werte selbst (nicht nur ob es eine Regel gibt) - fuer die
+    # Kopfzeile der Tabelle, damit man sieht WAS empfohlen wird, nicht nur gruen/rot.
+    hergeleitet_werte = {}
+    gp = DATEN / "grenzwerte.json"
+    if gp.exists():
+        for k in json.load(open(gp))["kennzahlen"]:
+            if k["name"] in regeln:
+                hergeleitet_werte[k["name"]] = {
+                    "empfehlung": k["empfehlung"], "einheit": k["einheit"],
+                    "richtung_text": k["richtung_text"],
+                }
 
     daten = {
         "aktien": aktien, "bloecke": BLOECKE, "standard": STANDARD,
         "kennzahlen": [{"k": k, "kurz": kurz, "s": s} for k, _, kurz, s in KENNZAHLEN],
         "anzeige": [{"k": k, "kurz": kurz, "s": s} for k, _, kurz, s in NUR_ANZEIGE],
         "stand": roh["stand"], "ohne_anzahl": len(ohne),
+        # Fuer den Umschalter: welche Kennzahlen haben ueberhaupt eine hergeleitete Regel?
+        "hergeleitet_fuer": sorted(regeln),
+        "hergeleitet_werte": hergeleitet_werte,
     }
 
     # "<" maskieren, damit ein Firmenname wie "</script>" die Seite nicht zerreisst -
@@ -160,6 +220,7 @@ tbody tr:last-child td{border-bottom:0}
 button.btn{font:inherit;cursor:pointer;border:1px solid var(--linie);background:var(--karte);
 color:var(--dunkel);border-radius:6px;padding:7px 13px}
 button.btn:hover{background:var(--bg)}
+button.btn.an{background:var(--gruen);border-color:var(--gruen);color:#1d2b00;font-weight:600}
 .hinweis{border-left:4px solid var(--gruen)}
 .hinweis p{margin:0 0 10px}.hinweis p:last-child{margin-bottom:0}
 </style></head><body>
@@ -178,6 +239,12 @@ erfolgreichsten wikifolios (Überlebenden-Verzerrung). Details dazu stehen in
 Punkteregel im Katalog und zählen nicht in die Blöcke.</p>
 </div></div>
 
+<div class="karte"><h2>Grenzwerte</h2><div class="inhalt">
+<button class="btn an" id="w-fest">Faustregel (Kennzahlen-Katalog)</button>
+<button class="btn" id="w-herg">aus Daten hergeleitet</button>
+<div class="klein" id="regel-text" style="margin-top:8px"></div>
+</div></div>
+
 <div class="karte"><h2>Blockgewichte einstellen <span class="klein">— die Rangliste rechnet sofort neu</span></h2>
 <div class="inhalt"><div class="regler" id="regler"></div>
 <div style="margin-top:14px"><button class="btn" id="zuruecksetzen">Auf Standard zurücksetzen</button>
@@ -191,6 +258,10 @@ Punkteregel im Katalog und zählen nicht in die Blöcke.</p>
 </main><script>const DATEN = __DATEN__;
 const D = DATEN;
 const gewichte = Object.assign({}, D.standard);
+let regelsatz = "fest";   // "fest" = Faustregel-Katalog, "herg" = aus Daten hergeleitet
+
+function punkteVon(a) { return regelsatz === "fest" ? a.punkte : a.punkte_h; }
+function bloeckeVon(a) { return regelsatz === "fest" ? a.bloecke : a.bloecke_h; }
 
 function fmt(w, stellen, vz) {
   if (w === null || w === undefined) return "—";
@@ -201,8 +272,9 @@ function fmt(w, stellen, vz) {
 
 function gesamtpunkte(a) {
   let summe = 0, gewicht = 0;
+  const bl = bloeckeVon(a);
   D.bloecke.forEach(function (b) {
-    const w = a.bloecke[b];
+    const w = bl[b];
     if (w === null || w === undefined) return;
     summe += w * gewichte[b];
     gewicht += gewichte[b];
@@ -212,12 +284,29 @@ function gesamtpunkte(a) {
 
 function farbe(p) { return p === 1 ? "gut" : (p === 0 ? "mittel" : (p === -1 ? "schwach" : "")); }
 
+// Firmennamen/Ticker/Halter kommen aus SEC-/wikifolio-Rohdaten, nicht garantiert
+// harmlos. Das "<"-Maskieren beim Einbetten der DATEN schuetzt nur die JSON-Nutzlast
+// selbst - hier vor dem Einsetzen per innerHTML nochmal escapen, sonst koennte ein
+// Firmenname wie "<img onerror=...>" echten HTML-Code ausfuehren.
+function esc(s) {
+  return String(s == null ? "" : s).replace(/&/g, "&amp;").replace(/</g, "&lt;")
+    .replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+}
+
+function kennzahlKopf(k) {
+  const empf = regelsatz === "herg" ? D.hergeleitet_werte[k.k] : null;
+  if (!empf) return "<th class=\\"zahl\\">" + k.kurz + "</th>";
+  return "<th class=\\"zahl\\">" + k.kurz + '<div class="klein" style="font-weight:400">' +
+    fmt(empf.empfehlung, k.s, false) + " " + (empf.einheit || "") + "<br>" +
+    empf.richtung_text + "</div></th>";
+}
+
 function kopfBauen() {
   let h = '<th class="rang">#</th><th>Aktie</th><th class="l">gehalten von</th><th class="l">erster Kauf</th>' +
     '<th class="zahl">Gesamt</th><th></th>';
   D.bloecke.forEach(function (b) { h += "<th class=\\"zahl\\">" + b + "</th>"; });
-  D.kennzahlen.forEach(function (k) { h += "<th class=\\"zahl\\">" + k.kurz + "</th>"; });
-  D.anzeige.forEach(function (k) { h += "<th class=\\"zahl klein\\">" + k.kurz + "</th>"; });
+  D.kennzahlen.forEach(function (k) { h += kennzahlKopf(k); });
+  D.anzeige.forEach(function (k) { h += kennzahlKopf(k); });
   h += '<th class="zahl">Rendite seit Kauf</th>';
   document.getElementById("kopf").innerHTML = h;
 }
@@ -234,25 +323,27 @@ function tabelleBauen() {
   const koerper = document.getElementById("rangliste");
   koerper.innerHTML = liste.map(function (e, i) {
     const a = e.a;
+    const bl = bloeckeVon(a);
     const bloecke = D.bloecke.map(function (b) {
-      const w = a.bloecke[b];
+      const w = bl[b];
       return '<td class="zahl">' + (w === null || w === undefined ? "—" : Math.round(w)) + "</td>";
     }).join("");
     const zellen = D.kennzahlen.map(function (k) {
-      const w = a.werte[k.k], p = a.punkte[k.k];
+      const w = a.werte[k.k], p = punkteVon(a)[k.k];
       return '<td class="zahl ' + farbe(p) + '">' + fmt(w, k.s, false) + "</td>";
     }).join("");
     const anzeige = D.anzeige.map(function (k) {
-      return '<td class="zahl klein">' + fmt(a.werte[k.k], k.s, false) + "</td>";
+      const p = punkteVon(a)[k.k];
+      return '<td class="zahl klein ' + farbe(p) + '">' + fmt(a.werte[k.k], k.s, false) + "</td>";
     }).join("");
     const breite = e.punkte === null ? 0 : Math.max(2, e.punkte);
     const r = a.rendite_seit_kauf;
     const renditeZelle = r === null || r === undefined ? '<td class="zahl klein">—</td>' :
       '<td class="zahl klein">' + (r >= 0 ? "+" : "−") + Math.round(Math.abs(r)) + " %</td>";
     return '<tr><td class="rang">' + (i + 1) + "</td>" +
-      "<td><b>" + a.name + '</b><div class="klein">' + (a.ticker || "") + "</div></td>" +
-      '<td class="l klein">' + a.halter.join(", ") + "</td>" +
-      '<td class="l klein">' + (a.kaufdatum || "—") + "</td>" +
+      "<td><b>" + esc(a.name) + '</b><div class="klein">' + esc(a.ticker || "") + "</div></td>" +
+      '<td class="l klein">' + esc(a.halter.join(", ")) + "</td>" +
+      '<td class="l klein">' + esc(a.kaufdatum || "—") + "</td>" +
       '<td class="zahl gesamt">' + (e.punkte === null ? "—" : Math.round(e.punkte)) + "</td>" +
       '<td><div class="leiste"><i style="width:' + breite + '%"></i></div></td>' +
       bloecke + zellen + anzeige + renditeZelle + "</tr>";
@@ -284,7 +375,37 @@ document.getElementById("zuruecksetzen").addEventListener("click", function () {
   });
   alles();
 });
+function regelTextSetzen() {
+  const t = document.getElementById("regel-text");
+  if (regelsatz === "fest") {
+    t.innerHTML = "Feste Richtwerte aus dem Kennzahlen-Katalog. Gelten f\u00fcr alle 14 " +
+      "Kennzahlen, sind aber nicht an Kursdaten gepr\u00fcft.";
+  } else if (D.hergeleitet_fuer.length) {
+    t.innerHTML = "Empfohlener Wert = Median der eigenen wikifolio-K\u00e4ufe (siehe " +
+      "<b>aktien-grenzwerte.html</b>) \u2014 Achtung, nur 39 F\u00e4lle, ausschlie\u00dflich " +
+      "Gewinner-Aktien, keine unabh\u00e4ngige Pr\u00fcfung. Richtung (h\u00f6her/niedriger " +
+      "besser) ist feststehende Bilanzlehre, nicht geraten. Gilt f\u00fcr " +
+      D.hergeleitet_fuer.length + " Kennzahlen: <b>" + D.hergeleitet_fuer.join(", ") +
+      "</b>.";
+  } else {
+    t.innerHTML = "F\u00fcr keine Kennzahl blieb ein unauff\u00e4lliger, hergeleiteter Wert \u00fcbrig \u2014 es gibt " +
+      "daher keine hergeleiteten Grenzwerte. Details in <b>aktien-grenzwerte.html</b>.";
+  }
+}
+
+function umschalten(neu) {
+  regelsatz = neu;
+  document.getElementById("w-fest").classList.toggle("an", neu === "fest");
+  document.getElementById("w-herg").classList.toggle("an", neu === "herg");
+  regelTextSetzen();
+  kopfBauen();
+  alles();
+}
+document.getElementById("w-fest").addEventListener("click", function () { umschalten("fest"); });
+document.getElementById("w-herg").addEventListener("click", function () { umschalten("herg"); });
+
 kopfBauen();
+regelTextSetzen();
 alles();
 </script></body></html>"""
 

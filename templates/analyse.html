@@ -1,0 +1,59 @@
+{% extends "rahmen.html" %}
+{% block inhalt %}
+
+{% if kz_fehlt or gw_fehlt %}
+<div class="hinweis schlecht">
+  Analyse-Daten {{ "unvollständig" if (kz_fehlt and not gw_fehlt) or (gw_fehlt and not kz_fehlt) else "noch nicht vorhanden" }}.
+  {% if kz_fehlt %}Kaufzeitpunkt-Tabelle fehlt.{% endif %}
+  {% if gw_fehlt %}Empfohlene Werte fehlen.{% endif %}
+  Erst <code>analyse/skripte/kaufzeitpunkt_bauen.py</code> und
+  <code>analyse/skripte/grenzwerte_herleiten.py</code> laufen lassen.
+</div>
+{% endif %}
+
+<div class="karte">
+  <h2>Analysierte Aktien <span class="zahl">{{ aktien|length }}</span>
+    <span class="klein-text">Kennzahlen zum ersten Kaufdatum · Stand {{ stand_kaufzeitpunkt or "—" }}</span>
+  </h2>
+  <div class="tabelle-rollen"><table>
+    <thead><tr>
+      <th>Aktie</th><th>Kauf</th>
+      {% for k, kurz, s in kennzahlen %}<th class="rechts">{{ kurz }}</th>{% endfor %}
+    </tr></thead>
+    <tbody>
+      {% for a in aktien %}
+      <tr>
+        <td><b>{{ a.name }}</b><div class="klein-text">{{ a.ticker or "" }}</div></td>
+        <td class="klein-text">{{ a.kaufdatum or "—" }}</td>
+        {% for k, kurz, s in kennzahlen %}
+          <td class="rechts">{{ a.get(k)|zahl(s) if a.get(k) is not none else "—" }}</td>
+        {% endfor %}
+      </tr>
+      {% endfor %}
+    </tbody>
+  </table></div>
+</div>
+
+<div class="karte">
+  <h2>Empfohlener Wert je Kennzahl <span class="klein-text">Median dieser Aktien · Stand {{ stand_grenzwerte or "—" }}</span></h2>
+  <div class="inhalt">
+    <p class="klein-text">Zahl = Median-Wert der Aktien oben. Richtung (höher/niedriger besser) ist
+      feststehende Bilanzlehre, nicht aus den Daten geraten.</p>
+  </div>
+  <div class="tabelle-rollen"><table>
+    <thead><tr><th>Kennzahl</th><th class="rechts">Empfehlung</th><th>Richtung</th></tr></thead>
+    <tbody>
+      {% for k in empfehlungen %}
+      <tr>
+        <td><b>{{ k.anzeige }}</b><div class="klein-text">{{ k.kategorie }} · n={{ k.n }}</div></td>
+        <td class="rechts">
+          {% if k.get("empfehlung") is not none %}{{ k.get("richtung_symbol") }} {{ k.get("empfehlung")|zahl(1) }} {{ k.get("einheit") }}{% else %}—{% endif %}
+        </td>
+        <td class="klein-text">{{ k.richtung_text or "" }}</td>
+      </tr>
+      {% endfor %}
+    </tbody>
+  </table></div>
+</div>
+
+{% endblock %}

@@ -40,6 +40,7 @@
     <a class="tab {{ 'aktiv' if seite == 'trades' }}" href="{{ url_for('seite_trades') }}">Trades</a>
     <a class="tab {{ 'aktiv' if seite == 'portfolios' }}" href="{{ url_for('seite_portfolios') }}">Portfolios</a>
     <a class="tab {{ 'aktiv' if seite == 'einstellungen' }}" href="{{ url_for('seite_einstellungen') }}">Einstellungen</a>
+    <a class="tab {{ 'aktiv' if seite == 'analyse' }}" href="{{ url_for('seite_analyse') }}">Analyse</a>
   </div>
 
   {% block inhalt %}{% endblock %}

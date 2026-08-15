@@ -38,33 +38,25 @@ ANFORDERUNGEN = [
                "aus 16 wikifolios."),
 
     dict(id="U2",
-         text="Fuer jede dieser Aktien die Kennzahlen zu ihrem ERSTEN Kaufzeitpunkt "
-              "bestimmen - 16 Kennzahlen aus dem Kennzahlen-Katalog. Wo das nicht geht, "
-              "steht im Datensatz, welches Feld fehlt und warum.",
+         text="Fuer jede dieser Aktien alle 16 Kennzahlen aus dem Kennzahlen-Katalog zu "
+              "ihrem ERSTEN Kaufzeitpunkt bestimmen. Wo das nicht geht, steht im "
+              "Datensatz, welches Feld fehlt und warum.",
          abnahme="daten/kaufzeitpunkt.json enthaelt je Aktie entweder einen Wert je "
                  "Kennzahl oder einen Eintrag in 'luecken' mit dem Grund. Kein Feld "
                  "bleibt kommentarlos leer.",
          status="teilweise",
-         beleg="63 Positionen, 39 davon mit Kennzahlen zum Kaufzeitpunkt (35 aus SEC "
-               "EDGAR mit echtem Einreichungsdatum, 4 aus Yahoo mit 75-Tage-Schaetzung). "
-               "15 der 16 Katalog-Kennzahlen sind berechnet: KGV, KBV, KUV, KCV, "
-               "EV/EBITDA, ROIC, EBIT-Marge, Umsatz-/Gewinnwachstum, Debt/Equity, "
-               "EK-Quote, Zinsdeckung, Liquiditaet, Ausschuettungsquote, "
-               "Dividendenwachstum.",
-         hinweis="Dividendenrendite (16. Kennzahl) fehlt noch, ist aber aus "
-                 "vorhandenen Daten (Dividende/Kurs) berechenbar. "
-                 "Fuer 6 deutsche/europaeische Aktien vor 2023 (Bayer, Rheinmetall, "
-                 "Infineon, Commerzbank, Lufthansa, Porsche) fehlt eine Datenquelle - "
-                 "EDGAR kennt sie nicht, Yahoo reicht nicht zurueck. Offene "
-                 "Nutzer-Entscheidung: kostenpflichtige API (EODHD/Finage) oder "
-                 "Geschaeftsberichte von Hand auswerten. "
-                 "7 Aktien bleiben ohne Kaufdatum (wikifolio-Handelshistorie reicht "
-                 "nur bis 01/2022) - dafuer gibt es keine Datenquelle, das Problem ist "
-                 "nicht die Kennzahl, sondern der fehlende Zeitpunkt. "
-                 "8 Positionen sind keine Aktien (ETF/Zertifikat/Optionsschein/SpaceX)."),
+         beleg="63 Positionen, 39 mit allen 16 Kennzahlen (34 aus SEC EDGAR, 5 aus "
+               "Yahoo/75-Tage-Schaetzung).",
+         hinweis="24 Positionen ohne Kennzahlen - Grund je Aktie in kaufzeitpunkt.json. "
+                 "Kurz: 7 deutsche Aktien vor 2023 (EDGAR kennt sie nicht, Yahoo reicht "
+                 "nicht zurueck - Abhilfe: Bundesanzeiger oder IR-Geschaeftsberichte, "
+                 "Handarbeit), 7 ohne Kaufdatum (wikifolio-Historie endet 01/2022, keine "
+                 "Quelle bekannt), 9 keine Einzelaktien (ETF/Zertifikat/Optionsschein/"
+                 "SpaceX, bleiben aussen vor), 1 zu jung fuer einen SEC-Jahresbericht "
+                 "(CoreWeave, Boersenpropekt waere die Abhilfe)."),
 
     dict(id="U3",
-         text="Die 16 Kennzahlen nach festen Richtwerten aus dem Kennzahlen-Katalog "
+         text="Die Kennzahlen nach festen Richtwerten aus dem Kennzahlen-Katalog "
               "in Punkte umrechnen und zu einer Rangliste zusammenfassen, mit "
               "einstellbarer Gewichtung der Kategorien.",
          abnahme="Eine Seite zeigt alle Aktien mit Kennzahlen zum Kaufzeitpunkt sortiert "
@@ -80,14 +72,18 @@ ANFORDERUNGEN = [
          text="Aus den tatsaechlichen Daten - nicht geraten - ableiten, welche "
               "Kennzahlen-Grenzwerte fuer kuenftige Kaufentscheidungen empfohlen "
               "werden koennen.",
-         abnahme="Grenzwerte, die aus Daten hergeleitet sind, nicht aus den 39 "
-                 "eigenen wikifolio-Kaeufen allein (die sind durch Ueberlebende "
-                 "verzerrt: nur Gewinner, keine Vergleichsgruppe der NICHT "
-                 "gekauften Firmen).",
-         status="offen",
-         beleg="",
-         hinweis="Methode noch nicht festgelegt - eigener Auftrag, erst nach "
-                 "Abstimmung mit dem Nutzer."),
+         abnahme="NUTZER-VORGABE 15.08.2026: Quelle sind die 39 eigenen wikifolio-Kaeufe "
+                 "(kein externes Firmen-Universum), fuer ALLE 16 Kennzahlen genau EIN "
+                 "empfohlener Wert.",
+         status="erfuellt",
+         beleg="daten/grenzwerte.json + Desktop/aktien-grenzwerte.html. Empfehlung = "
+               "Median-Wert dieser Kennzahl ueber alle 39 Kaeufe. Richtung (hoeher/"
+               "niedriger besser) ist feststehende Bilanzlehre, nicht aus den 39 "
+               "Faellen geraten - 14 der 16 Kennzahlen zaehlen im Punkte-Umschalter "
+               "mit, 2 (Dividendenrendite, Ausschuettungsquote) haben einen idealen "
+               "Mittelbereich statt einer Richtung.",
+         hinweis="Ueberlebenden-Verzerrung bleibt bestehen: nur Kaeufe erfolgreicher "
+                 "wikifolios, keine Vergleichsgruppe nicht gekaufter Firmen."),
 ]
 
 STATUS_TEXT = {"erfuellt": "erfüllt", "teilweise": "teilweise", "offen": "offen"}
@@ -139,6 +135,10 @@ border-bottom:1px solid #f8fafc}
 .lbl{color:var(--mut);font-size:12px;font-weight:600;text-transform:uppercase;
 letter-spacing:.03em}
 .hin{color:var(--warn)}
+.q{border-left:3px solid var(--line);padding:0 0 0 10px;margin:0 0 10px}
+.q:last-child{margin-bottom:0}
+.ql{font-weight:650}
+.qw{color:var(--mut);margin-top:2px}
 .merk{font-size:11px;padding:2px 9px;border-radius:20px;font-weight:700;white-space:nowrap}
 .m-ok{background:var(--okbg);color:var(--ok)}
 .m-warn{background:var(--warnbg);color:var(--warn)}
@@ -172,6 +172,12 @@ letter-spacing:.03em}
         if a.get("hinweis"):
             t.append(f'<div class="z"><div class="lbl">Fehlt noch</div>'
                       f'<div class="hin">{esc(a["hinweis"])}</div></div>')
+        if a.get("quellen"):
+            t.append('<div class="z"><div class="lbl">Quelle</div><div>')
+            for luecke, woher in a["quellen"]:
+                t.append(f'<div class="q"><div class="ql">{esc(luecke)}</div>'
+                          f'<div class="qw">{esc(woher)}</div></div>')
+            t.append("</div></div>")
         t.append("</div>")
 
     t.append("</div></body></html>")

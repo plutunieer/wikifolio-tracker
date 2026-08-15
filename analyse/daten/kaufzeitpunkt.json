@@ -1,5 +1,5 @@
 {
- "stand": "2026-08-13",
+ "stand": "2026-08-15",
  "aktien": [
   {
    "isin": "DE0007030009",
@@ -39,12 +39,13 @@
    "gewinn_wachstum": null,
    "ausschuettung": null,
    "div_wachstum": null,
+   "div_rendite": null,
    "kurs_kauf": 84.87999725341797,
    "kurstag": "2022-01-03",
    "kurs_heute": 1142.199951171875,
    "rendite_seit_kauf": 1329.9397633285073,
-   "haltedauer_jahre": 4.607802874743326,
-   "rendite_pa": 78.12739731439027
+   "haltedauer_jahre": 4.61327857631759,
+   "rendite_pa": 78.00537612325009
   },
   {
    "isin": "US67066G1040",
@@ -84,12 +85,13 @@
    "gewinn_wachstum": 54.93562231759657,
    "ausschuettung": 9.275362318840578,
    "div_wachstum": 0.0,
+   "div_rendite": 0.05872206170339738,
    "kurs_kauf": 27.246999740600586,
    "kurstag": "2022-01-07",
    "kurs_heute": 224.08999633789062,
    "rendite_seit_kauf": 725.0374167318398,
-   "haltedauer_jahre": 4.596851471594798,
-   "rendite_pa": 58.259526604292674,
+   "haltedauer_jahre": 4.602327173169062,
+   "rendite_pa": 58.173111681630374,
    "split_faktor_eps": 40.0,
    "split_faktor_stueck": 10.0
   },
@@ -112,7 +114,8 @@
    "quelle": "SEC EDGAR (echtes Einreichungsdatum)",
    "luecken": {
     "ausschuettung": "Dividende je Aktie oder Gewinn je Aktie fehlt",
-    "div_wachstum": "Dividende je Aktie fehlt"
+    "div_wachstum": "Dividende je Aktie fehlt",
+    "div_rendite": "Dividende je Aktie fehlt"
    },
    "bilanzjahr": "2020-12-31",
    "eingereicht": "2021-02-03",
@@ -131,12 +134,13 @@
    "gewinn_wachstum": 84.07835692095271,
    "ausschuettung": null,
    "div_wachstum": null,
+   "div_rendite": null,
    "kurs_kauf": 161.48599243164062,
    "kurstag": "2022-01-10",
    "kurs_heute": 267.2799987792969,
    "rendite_seit_kauf": 65.51280687236101,
-   "haltedauer_jahre": 4.588637919233402,
-   "rendite_pa": 11.606601208399315,
+   "haltedauer_jahre": 4.594113620807666,
+   "rendite_pa": 11.591994867122747,
    "split_faktor_eps": 20.0,
    "split_faktor_stueck": 20.0
   },
@@ -178,12 +182,13 @@
    "gewinn_wachstum": null,
    "ausschuettung": null,
    "div_wachstum": null,
+   "div_rendite": null,
    "kurs_kauf": 51.619998931884766,
    "kurstag": "2022-01-21",
    "kurs_heute": 48.95000076293945,
    "rendite_seit_kauf": 3.238601027723753,
-   "haltedauer_jahre": 4.558521560574949,
-   "rendite_pa": 0.7016380782174148
+   "haltedauer_jahre": 4.563997262149213,
+   "rendite_pa": 0.700793338123562
   },
   {
    "isin": "NL0000226223",
@@ -201,7 +206,8 @@
    "quelle": "SEC EDGAR (echtes Einreichungsdatum)",
    "luecken": {
     "ausschuettung": "Dividende je Aktie oder Gewinn je Aktie fehlt",
-    "div_wachstum": "Dividende je Aktie fehlt"
+    "div_wachstum": "Dividende je Aktie fehlt",
+    "div_rendite": "Dividende je Aktie fehlt"
    },
    "bilanzjahr": "2020-12-31",
    "eingereicht": "2021-02-24",
@@ -220,12 +226,13 @@
    "gewinn_wachstum": 7.170542635658905,
    "ausschuettung": null,
    "div_wachstum": null,
+   "div_rendite": null,
    "kurs_kauf": 44.33000183105469,
    "kurstag": "2022-01-26",
    "kurs_heute": 47.755001068115234,
    "rendite_seit_kauf": 25.44724830858931,
-   "haltedauer_jahre": 4.544832306639288,
-   "rendite_pa": 5.114932651197668,
+   "haltedauer_jahre": 4.550308008213553,
+   "rendite_pa": 5.108622888296077,
    "kurs_quelle": "STM (US-Notierung, USD)"
   },
   {
@@ -247,7 +254,8 @@
    "luecken": {
     "ev_ebitda": "EBITDA negativ oder nicht ableitbar",
     "ausschuettung": "Dividende je Aktie oder Gewinn je Aktie fehlt",
-    "div_wachstum": "Dividende je Aktie fehlt"
+    "div_wachstum": "Dividende je Aktie fehlt",
+    "div_rendite": "Dividende je Aktie fehlt"
    },
    "bilanzjahr": "2021-12-25",
    "eingereicht": "2022-02-03",
@@ -266,12 +274,13 @@
    "gewinn_wachstum": 26.987951807228903,
    "ausschuettung": null,
    "div_wachstum": null,
+   "div_rendite": null,
    "kurs_kauf": 116.61000061035156,
    "kurstag": "2022-02-24",
    "kurs_heute": 482.92999267578125,
    "rendite_seit_kauf": 314.14114582631356,
-   "haltedauer_jahre": 4.465434633812457,
-   "rendite_pa": 37.46928345497253,
+   "haltedauer_jahre": 4.470910335386721,
+   "rendite_pa": 37.41571533609527,
    "split_faktor_eps": 1.0,
    "split_faktor_stueck": 1.0
   },
@@ -294,7 +303,8 @@
    "quelle": "SEC EDGAR (echtes Einreichungsdatum)",
    "luecken": {
     "ausschuettung": "Dividende je Aktie oder Gewinn je Aktie fehlt",
-    "div_wachstum": "Dividende je Aktie fehlt"
+    "div_wachstum": "Dividende je Aktie fehlt",
+    "div_rendite": "Dividende je Aktie fehlt"
    },
    "bilanzjahr": "2021-09-02",
    "eingereicht": "2021-10-08",
@@ -313,12 +323,13 @@
    "gewinn_wachstum": 118.12430219575734,
    "ausschuettung": null,
    "div_wachstum": null,
+   "div_rendite": null,
    "kurs_kauf": 79.66999816894531,
    "kurstag": "2022-03-16",
    "kurs_heute": 911.2899780273438,
    "rendite_seit_kauf": 1070.1099365290747,
-   "haltedauer_jahre": 4.4106776180698155,
-   "rendite_pa": 74.65903462820525,
+   "haltedauer_jahre": 4.41615331964408,
+   "rendite_pa": 74.53830598181861,
    "split_faktor_eps": 1.0,
    "split_faktor_stueck": 1.0
   },
@@ -359,12 +370,13 @@
    "gewinn_wachstum": 64.9161310550243,
    "ausschuettung": 15.151515151515149,
    "div_wachstum": 6.91823899371069,
+   "div_rendite": 0.5695523778568437,
    "kurs_kauf": 149.24000549316406,
    "kurstag": "2022-05-17",
    "kurs_heute": 302.25,
    "rendite_seit_kauf": 106.76985053117183,
-   "haltedauer_jahre": 4.240930869267625,
-   "rendite_pa": 18.683687013544258,
+   "haltedauer_jahre": 4.246406570841889,
+   "rendite_pa": 18.65747517264036,
    "split_faktor_eps": 1.0,
    "split_faktor_stueck": 1.0
   },
@@ -404,12 +416,13 @@
    "gewinn_wachstum": 22.404933196300103,
    "ausschuettung": 85.0828729281768,
    "div_wachstum": 10.000000000000009,
+   "div_rendite": 1.9948187317060058,
    "kurs_kauf": 77.19999694824219,
    "kurstag": "2022-06-23",
    "kurs_heute": 85.77999877929688,
    "rendite_seit_kauf": 24.190734049705863,
-   "haltedauer_jahre": 4.139630390143737,
-   "rendite_pa": 5.372889102204703,
+   "haltedauer_jahre": 4.145106091718001,
+   "rendite_pa": 5.365604398931434,
    "split_faktor_eps": 1.0,
    "split_faktor_stueck": 1.0
   },
@@ -447,12 +460,13 @@
    "gewinn_wachstum": null,
    "ausschuettung": null,
    "div_wachstum": null,
+   "div_rendite": null,
    "kurs_kauf": 6.734000205993652,
    "kurstag": "2022-08-15",
    "kurs_heute": 8.239999771118164,
    "rendite_seit_kauf": 39.62811584122703,
-   "haltedauer_jahre": 3.994524298425736,
-   "rendite_pa": 8.715858993233372
+   "haltedauer_jahre": 4.0,
+   "rendite_pa": 8.703422864144361
   },
   {
    "isin": "DE0006231004",
@@ -489,12 +503,13 @@
    "gewinn_wachstum": null,
    "ausschuettung": null,
    "div_wachstum": null,
+   "div_rendite": null,
    "kurs_kauf": 24.96500015258789,
    "kurstag": "2022-08-26",
    "kurs_heute": 62.849998474121094,
    "rendite_seit_kauf": 161.05803788837352,
-   "haltedauer_jahre": 3.9644079397672827,
-   "rendite_pa": 27.385390683922807
+   "haltedauer_jahre": 3.969883641341547,
+   "rendite_pa": 27.34286918088431
   },
   {
    "isin": "DE000PAH0038",
@@ -531,12 +546,13 @@
    "gewinn_wachstum": null,
    "ausschuettung": null,
    "div_wachstum": null,
+   "div_rendite": null,
    "kurs_kauf": 69.30000305175781,
    "kurstag": "2022-09-12",
    "kurs_heute": 28.639999389648438,
    "rendite_seit_kauf": -49.16884353324217,
-   "haltedauer_jahre": 3.917864476386037,
-   "rendite_pa": -15.86197791469438
+   "haltedauer_jahre": 3.923340177960301,
+   "rendite_pa": -15.84169408318309
   },
   {
    "isin": "US5949181045",
@@ -572,12 +588,13 @@
    "gewinn_wachstum": 18.71521600757291,
    "ausschuettung": 25.699481865284973,
    "div_wachstum": 10.714285714285698,
+   "div_rendite": 1.0223431368127371,
    "kurs_kauf": 242.5800018310547,
    "kurstag": "2023-01-23",
    "kurs_heute": 492.42999267578125,
    "rendite_seit_kauf": 108.77605019129675,
-   "haltedauer_jahre": 3.5537303216974676,
-   "rendite_pa": 23.014517983968695,
+   "haltedauer_jahre": 3.5592060232717317,
+   "rendite_pa": 22.975323818274806,
    "split_faktor_eps": 1.0,
    "split_faktor_stueck": 1.0
   },
@@ -602,12 +619,12 @@
    "quelle": "SEC EDGAR (echtes Einreichungsdatum)",
    "luecken": {
     "kgv": "Verlustjahr - ein KGV gibt es dann nicht",
-    "ev_ebitda": "Finanzschulden nicht ausgewiesen",
+    "ev_ebitda": "EBITDA negativ oder nicht ableitbar",
     "debt_equity": "Finanzschulden nicht getrennt ausgewiesen",
-    "roic": "Finanzschulden nicht ausgewiesen",
     "gewinn_wachstum": "Vorjahresgewinn fehlt oder war 0/negativ",
     "ausschuettung": "Dividende je Aktie oder Gewinn je Aktie fehlt",
-    "div_wachstum": "Dividende je Aktie fehlt"
+    "div_wachstum": "Dividende je Aktie fehlt",
+    "div_rendite": "Dividende je Aktie fehlt"
    },
    "bilanzjahr": "2021-12-31",
    "eingereicht": "2022-02-24",
@@ -620,18 +637,19 @@
    "debt_equity": null,
    "current_ratio": 4.33785665264271,
    "zinsdeckung": -112.92472527472528,
-   "roic": null,
+   "roic": -13.456152909390099,
    "kcv": 54.596184513294936,
    "umsatz_wachstum": 41.11165920636823,
    "gewinn_wachstum": null,
    "ausschuettung": null,
    "div_wachstum": null,
+   "div_rendite": null,
    "kurs_kauf": 8.989999771118164,
    "kurstag": "2023-02-02",
    "kurs_heute": 171.0399932861328,
    "rendite_seit_kauf": 1802.5583719771228,
-   "haltedauer_jahre": 3.5263518138261465,
-   "rendite_pa": 130.56513411357784
+   "haltedauer_jahre": 3.5318275154004106,
+   "rendite_pa": 130.2667140205745
   },
   {
    "isin": "DE000LS9HCE8",
@@ -667,7 +685,8 @@
    "umsatz_wachstum": null,
    "gewinn_wachstum": null,
    "ausschuettung": null,
-   "div_wachstum": null
+   "div_wachstum": null,
+   "div_rendite": null
   },
   {
    "isin": "DE000CBK1001",
@@ -704,12 +723,13 @@
    "gewinn_wachstum": null,
    "ausschuettung": null,
    "div_wachstum": null,
+   "div_rendite": null,
    "kurs_kauf": 11.680000305175781,
    "kurstag": "2023-03-03",
    "kurs_heute": 39.20000076293945,
    "rendite_seit_kauf": 271.88737717315985,
-   "haltedauer_jahre": 3.4469541409993156,
-   "rendite_pa": 46.38033821521081
+   "haltedauer_jahre": 3.4524298425735798,
+   "rendite_pa": 46.29190104474687
   },
   {
    "isin": "DE0005493092",
@@ -731,7 +751,8 @@
     "umsatz_wachstum": "Vorjahresumsatz fehlt oder war 0/negativ",
     "gewinn_wachstum": "Vorjahresgewinn fehlt oder war 0/negativ",
     "ausschuettung": "Dividende je Aktie oder Gewinn je Aktie fehlt",
-    "div_wachstum": "Dividende je Aktie fehlt"
+    "div_wachstum": "Dividende je Aktie fehlt",
+    "div_rendite": "Dividende je Aktie fehlt"
    },
    "bilanzjahr": "2022-06-30",
    "eingereicht": null,
@@ -750,12 +771,13 @@
    "gewinn_wachstum": null,
    "ausschuettung": null,
    "div_wachstum": null,
+   "div_rendite": null,
    "kurs_kauf": 3.799999952316284,
    "kurstag": "2023-03-17",
    "kurs_heute": 3.134999990463257,
    "rendite_seit_kauf": -14.415793092194907,
-   "haltedauer_jahre": 3.4086242299794662,
-   "rendite_pa": -4.464213528195382
+   "haltedauer_jahre": 3.4140999315537304,
+   "rendite_pa": -4.4572155963682025
   },
   {
    "isin": "DE0005659700",
@@ -776,7 +798,8 @@
     "umsatz_wachstum": "Vorjahresumsatz fehlt oder war 0/negativ",
     "gewinn_wachstum": "Vorjahresgewinn fehlt oder war 0/negativ",
     "ausschuettung": "Dividende je Aktie oder Gewinn je Aktie fehlt",
-    "div_wachstum": "Dividende je Aktie fehlt"
+    "div_wachstum": "Dividende je Aktie fehlt",
+    "div_rendite": "Dividende je Aktie fehlt"
    },
    "bilanzjahr": "2022-12-31",
    "eingereicht": null,
@@ -795,12 +818,13 @@
    "gewinn_wachstum": null,
    "ausschuettung": null,
    "div_wachstum": null,
+   "div_rendite": null,
    "kurs_kauf": 12.493975639343262,
    "kurstag": "2023-03-31",
    "kurs_heute": 13.9399995803833,
    "rendite_seit_kauf": 15.814780008435058,
-   "haltedauer_jahre": 3.370294318959617,
-   "rendite_pa": 4.452637800631254
+   "haltedauer_jahre": 3.375770020533881,
+   "rendite_pa": 4.445257155766291
   },
   {
    "isin": "US00287Y1091",
@@ -836,12 +860,13 @@
    "gewinn_wachstum": 2.5472188528851136,
    "ausschuettung": 86.1236802413273,
    "div_wachstum": 7.53295668549907,
+   "div_rendite": 3.9807584375442797,
    "kurs_kauf": 143.44000244140625,
    "kurstag": "2023-05-18",
    "kurs_heute": 248.75999450683594,
    "rendite_seit_kauf": 94.48710811531915,
-   "haltedauer_jahre": 3.238877481177276,
-   "rendite_pa": 22.79897309219805
+   "haltedauer_jahre": 3.24435318275154,
+   "rendite_pa": 22.756414620764986
   },
   {
    "isin": "DE000LS9J0L2",
@@ -878,7 +903,8 @@
    "umsatz_wachstum": null,
    "gewinn_wachstum": null,
    "ausschuettung": null,
-   "div_wachstum": null
+   "div_wachstum": null,
+   "div_rendite": null
   },
   {
    "isin": "DE000HAG0005",
@@ -901,7 +927,8 @@
     "umsatz_wachstum": "Vorjahresumsatz fehlt oder war 0/negativ",
     "gewinn_wachstum": "Vorjahresgewinn fehlt oder war 0/negativ",
     "ausschuettung": "Dividende je Aktie oder Gewinn je Aktie fehlt",
-    "div_wachstum": "Dividende je Aktie fehlt"
+    "div_wachstum": "Dividende je Aktie fehlt",
+    "div_rendite": "Dividende je Aktie fehlt"
    },
    "bilanzjahr": "2022-12-31",
    "eingereicht": null,
@@ -920,12 +947,13 @@
    "gewinn_wachstum": null,
    "ausschuettung": null,
    "div_wachstum": null,
+   "div_rendite": null,
    "kurs_kauf": 28.5,
    "kurstag": "2024-02-01",
    "kurs_heute": 90.5,
    "rendite_seit_kauf": 224.70329154447026,
-   "haltedauer_jahre": 2.529774127310062,
-   "rendite_pa": 59.28933654486164
+   "haltedauer_jahre": 2.535249828884326,
+   "rendite_pa": 59.12924969217996
   },
   {
    "isin": "FR0000121329",
@@ -949,7 +977,8 @@
     "umsatz_wachstum": "Vorjahresumsatz fehlt oder war 0/negativ",
     "gewinn_wachstum": "Vorjahresgewinn fehlt oder war 0/negativ",
     "ausschuettung": "Dividende je Aktie oder Gewinn je Aktie fehlt",
-    "div_wachstum": "Dividende je Aktie fehlt"
+    "div_wachstum": "Dividende je Aktie fehlt",
+    "div_rendite": "Dividende je Aktie fehlt"
    },
    "bilanzjahr": "2022-12-31",
    "eingereicht": null,
@@ -968,12 +997,13 @@
    "gewinn_wachstum": null,
    "ausschuettung": null,
    "div_wachstum": null,
+   "div_rendite": null,
    "kurs_kauf": 134.0,
    "kurstag": "2024-02-19",
    "kurs_heute": 267.79998779296875,
    "rendite_seit_kauf": 110.24716759058771,
-   "haltedauer_jahre": 2.4804928131416837,
-   "rendite_pa": 34.92961223071633
+   "haltedauer_jahre": 2.485968514715948,
+   "rendite_pa": 34.84060497769319
   },
   {
    "isin": "US4581401001",
@@ -993,7 +1023,8 @@
    "quelle": "SEC EDGAR (echtes Einreichungsdatum)",
    "luecken": {
     "ausschuettung": "Dividende je Aktie oder Gewinn je Aktie fehlt",
-    "div_wachstum": "Dividende je Aktie fehlt"
+    "div_wachstum": "Dividende je Aktie fehlt",
+    "div_rendite": "Dividende je Aktie fehlt"
    },
    "bilanzjahr": "2023-12-30",
    "eingereicht": "2024-01-26",
@@ -1012,12 +1043,13 @@
    "gewinn_wachstum": -78.92438233092089,
    "ausschuettung": null,
    "div_wachstum": null,
+   "div_rendite": null,
    "kurs_kauf": 30.719999313354492,
    "kurstag": "2024-05-24",
    "kurs_heute": 100.94999694824219,
    "rendite_seit_kauf": 230.69787436112117,
-   "haltedauer_jahre": 2.212183436002738,
-   "rendite_pa": 71.71366256326634,
+   "haltedauer_jahre": 2.217659137577002,
+   "rendite_pa": 71.4845849060286,
    "split_faktor_eps": 1.0,
    "split_faktor_stueck": 1.0
   },
@@ -1054,7 +1086,8 @@
    "umsatz_wachstum": null,
    "gewinn_wachstum": null,
    "ausschuettung": null,
-   "div_wachstum": null
+   "div_wachstum": null,
+   "div_rendite": null
   },
   {
    "isin": "US7475251036",
@@ -1088,12 +1121,13 @@
    "gewinn_wachstum": -44.09400123685838,
    "ausschuettung": 48.28660436137071,
    "div_wachstum": 8.391608391608397,
+   "div_rendite": 1.7806881872656382,
    "kurs_kauf": 174.08999633789062,
    "kurstag": "2024-10-15",
    "kurs_heute": 163.07000732421875,
    "rendite_seit_kauf": -2.756372727704526,
-   "haltedauer_jahre": 1.8261464750171115,
-   "rendite_pa": -1.5189316715463752,
+   "haltedauer_jahre": 1.8316221765913758,
+   "rendite_pa": -1.5144253291355714,
    "split_faktor_eps": 1.0,
    "split_faktor_stueck": 1.0
   },
@@ -1134,12 +1168,13 @@
    "gewinn_wachstum": -58.13804857264593,
    "ausschuettung": 171.13821138211384,
    "div_wachstum": 14.40217391304348,
+   "div_rendite": 0.9175711461564626,
    "kurs_kauf": 229.41000366210938,
    "kurstag": "2025-01-16",
    "kurs_heute": 416.04998779296875,
    "rendite_seit_kauf": 83.66941642825768,
-   "haltedauer_jahre": 1.571526351813826,
-   "rendite_pa": 47.235655134461396,
+   "haltedauer_jahre": 1.5770020533880904,
+   "rendite_pa": 47.03800941808929,
    "split_faktor_eps": 1.0,
    "split_faktor_stueck": 1.0
   },
@@ -1162,7 +1197,8 @@
    "luecken": {
     "zinsdeckung": "Zinsaufwand nicht gesondert gemeldet",
     "ausschuettung": "Dividende je Aktie oder Gewinn je Aktie fehlt",
-    "div_wachstum": "Dividende je Aktie fehlt"
+    "div_wachstum": "Dividende je Aktie fehlt",
+    "div_rendite": "Dividende je Aktie fehlt"
    },
    "bilanzjahr": "2023-12-31",
    "eingereicht": "2024-02-23",
@@ -1181,12 +1217,13 @@
    "gewinn_wachstum": 104.77178423236512,
    "ausschuettung": null,
    "div_wachstum": null,
+   "div_rendite": null,
    "kurs_kauf": 2012.800048828125,
    "kurstag": "2025-02-06",
    "kurs_heute": 1828.2900390625,
    "rendite_seit_kauf": -9.166832536249625,
-   "haltedauer_jahre": 1.514031485284052,
-   "rendite_pa": -6.152878613924651
+   "haltedauer_jahre": 1.5195071868583163,
+   "rendite_pa": -6.13140018257694
   },
   {
    "isin": "LU0411078552",
@@ -1221,7 +1258,8 @@
    "umsatz_wachstum": null,
    "gewinn_wachstum": null,
    "ausschuettung": null,
-   "div_wachstum": null
+   "div_wachstum": null,
+   "div_rendite": null
   },
   {
    "isin": "US21873S1087",
@@ -1258,12 +1296,13 @@
    "gewinn_wachstum": null,
    "ausschuettung": null,
    "div_wachstum": null,
+   "div_rendite": null,
    "kurs_kauf": 170.0,
    "kurstag": "2025-06-18",
    "kurs_heute": 107.7300033569336,
    "rendite_seit_kauf": -36.629409790039055,
-   "haltedauer_jahre": 1.1526351813826146,
-   "rendite_pa": -32.68337543612868
+   "haltedauer_jahre": 1.158110882956879,
+   "rendite_pa": -32.5572933179198
   },
   {
    "isin": "CA06849F1080",
@@ -1286,7 +1325,8 @@
     "ev_ebitda": "EBITDA negativ oder nicht ableitbar",
     "zinsdeckung": "Zinsaufwand nicht gesondert gemeldet",
     "ausschuettung": "Dividende je Aktie oder Gewinn je Aktie fehlt",
-    "div_wachstum": "Dividende je Aktie fehlt"
+    "div_wachstum": "Dividende je Aktie fehlt",
+    "div_rendite": "Dividende je Aktie fehlt"
    },
    "bilanzjahr": "2024-12-31",
    "eingereicht": "2025-03-14",
@@ -1305,12 +1345,13 @@
    "gewinn_wachstum": 58.11571940604199,
    "ausschuettung": null,
    "div_wachstum": null,
+   "div_rendite": null,
    "kurs_kauf": 23.860000610351562,
    "kurstag": "2025-08-13",
    "kurs_heute": 57.470001220703125,
    "rendite_seit_kauf": 78.99558743208841,
-   "haltedauer_jahre": 0.999315537303217,
-   "rendite_pa": 79.06697811325137,
+   "haltedauer_jahre": 1.0047912388774811,
+   "rendite_pa": 78.49936420702034,
    "kurs_quelle": "B (US-Notierung, USD)"
   },
   {
@@ -1339,7 +1380,8 @@
     "umsatz_wachstum": "Umsatz fehlt",
     "gewinn_wachstum": "Vorjahresgewinn fehlt oder war 0/negativ",
     "ausschuettung": "Dividende je Aktie oder Gewinn je Aktie fehlt",
-    "div_wachstum": "Dividende je Aktie fehlt"
+    "div_wachstum": "Dividende je Aktie fehlt",
+    "div_rendite": "Dividende je Aktie fehlt"
    },
    "bilanzjahr": "2024-12-31",
    "eingereicht": "2025-03-20",
@@ -1358,12 +1400,13 @@
    "gewinn_wachstum": null,
    "ausschuettung": null,
    "div_wachstum": null,
+   "div_rendite": null,
    "kurs_kauf": 1.6299999952316284,
    "kurstag": "2025-09-19",
    "kurs_heute": 11.770000457763672,
    "rendite_seit_kauf": 622.0859197665897,
-   "haltedauer_jahre": 0.8980150581793293,
-   "rendite_pa": 803.8498751588829,
+   "haltedauer_jahre": 0.9034907597535934,
+   "rendite_pa": 791.8704591945918,
    "split_faktor_eps": 1.0,
    "split_faktor_stueck": 1.0
   },
@@ -1399,12 +1442,13 @@
    "gewinn_wachstum": -12.908777969018937,
    "ausschuettung": 193.1034482758621,
    "div_wachstum": 0.0,
+   "div_rendite": 1.3827160493827162,
    "kurs_kauf": 81.0,
    "kurstag": "2025-09-23",
    "kurs_heute": 167.44000244140625,
    "rendite_seit_kauf": 108.12685605742702,
-   "haltedauer_jahre": 0.8870636550308009,
-   "rendite_pa": 128.48411405144628,
+   "haltedauer_jahre": 0.892539356605065,
+   "rendite_pa": 127.32878951176984,
    "split_faktor_eps": 1.0,
    "split_faktor_stueck": 1.0
   },
@@ -1440,12 +1484,13 @@
    "gewinn_wachstum": -59.98634540437515,
    "ausschuettung": 84.80138169257341,
    "div_wachstum": 4.4680851063829685,
+   "div_rendite": 2.572027321626029,
    "kurs_kauf": 190.89999389648438,
    "kurstag": "2025-10-13",
    "kurs_heute": 260.8599853515625,
    "rendite_seit_kauf": 39.041174380381925,
-   "haltedauer_jahre": 0.8323066392881588,
-   "rendite_pa": 48.58809086136373,
+   "haltedauer_jahre": 0.837782340862423,
+   "rendite_pa": 48.20399962788464,
    "split_faktor_eps": 1.0,
    "split_faktor_stueck": 1.0
   },
@@ -1467,7 +1512,8 @@
    "luecken": {
     "ev_ebitda": "EBITDA negativ oder nicht ableitbar",
     "ausschuettung": "Dividende je Aktie oder Gewinn je Aktie fehlt",
-    "div_wachstum": "Dividende je Aktie fehlt"
+    "div_wachstum": "Dividende je Aktie fehlt",
+    "div_rendite": "Dividende je Aktie fehlt"
    },
    "bilanzjahr": "2024-12-31",
    "eingereicht": "2025-02-27",
@@ -1486,12 +1532,13 @@
    "gewinn_wachstum": -2.355423433800008,
    "ausschuettung": null,
    "div_wachstum": null,
+   "div_rendite": null,
    "kurs_kauf": 162.50999450683594,
    "kurstag": "2025-11-03",
    "kurs_heute": 185.17999267578125,
    "rendite_seit_kauf": 14.69827420812444,
-   "haltedauer_jahre": 0.7748117727583846,
-   "rendite_pa": 19.36204759334046
+   "haltedauer_jahre": 0.7802874743326489,
+   "rendite_pa": 19.21388684647716
   },
   {
    "isin": "US26740W1099",
@@ -1515,7 +1562,8 @@
     "kcv": "operativer Cashflow nicht gemeldet oder negativ",
     "gewinn_wachstum": "Vorjahresgewinn fehlt oder war 0/negativ",
     "ausschuettung": "Dividende je Aktie oder Gewinn je Aktie fehlt",
-    "div_wachstum": "Dividende je Aktie fehlt"
+    "div_wachstum": "Dividende je Aktie fehlt",
+    "div_rendite": "Dividende je Aktie fehlt"
    },
    "bilanzjahr": "2024-12-31",
    "eingereicht": "2025-03-14",
@@ -1534,12 +1582,13 @@
    "gewinn_wachstum": null,
    "ausschuettung": null,
    "div_wachstum": null,
+   "div_rendite": null,
    "kurs_kauf": 33.09000015258789,
    "kurstag": "2025-11-03",
    "kurs_heute": 20.739999771118164,
    "rendite_seit_kauf": -37.322454894288846,
-   "haltedauer_jahre": 0.7748117727583846,
-   "rendite_pa": -45.28008597441501
+   "haltedauer_jahre": 0.7802874743326489,
+   "rendite_pa": -45.04806591176085
   },
   {
    "isin": "US46222L1089",
@@ -1564,7 +1613,8 @@
     "kcv": "operativer Cashflow nicht gemeldet oder negativ",
     "gewinn_wachstum": "Vorjahresgewinn fehlt oder war 0/negativ",
     "ausschuettung": "Dividende je Aktie oder Gewinn je Aktie fehlt",
-    "div_wachstum": "Dividende je Aktie fehlt"
+    "div_wachstum": "Dividende je Aktie fehlt",
+    "div_rendite": "Dividende je Aktie fehlt"
    },
    "bilanzjahr": "2024-12-31",
    "eingereicht": "2025-02-26",
@@ -1583,12 +1633,13 @@
    "gewinn_wachstum": null,
    "ausschuettung": null,
    "div_wachstum": null,
+   "div_rendite": null,
    "kurs_kauf": 58.400001525878906,
    "kurstag": "2025-11-03",
    "kurs_heute": 45.20000076293945,
    "rendite_seit_kauf": -22.602740441864732,
-   "haltedauer_jahre": 0.7748117727583846,
-   "rendite_pa": -28.156872868260386
+   "haltedauer_jahre": 0.7802874743326489,
+   "rendite_pa": -27.98996024798098
   },
   {
    "isin": "NL0009805522",
@@ -1609,7 +1660,8 @@
     "ev_ebitda": "EBITDA negativ oder nicht ableitbar",
     "zinsdeckung": "Zinsaufwand nicht gesondert gemeldet",
     "ausschuettung": "Dividende je Aktie oder Gewinn je Aktie fehlt",
-    "div_wachstum": "Dividende je Aktie fehlt"
+    "div_wachstum": "Dividende je Aktie fehlt",
+    "div_rendite": "Dividende je Aktie fehlt"
    },
    "bilanzjahr": "2024-12-31",
    "eingereicht": "2025-04-30",
@@ -1628,12 +1680,13 @@
    "gewinn_wachstum": -365.8101947782843,
    "ausschuettung": null,
    "div_wachstum": null,
+   "div_rendite": null,
    "kurs_kauf": 120.47000122070312,
    "kurstag": "2025-11-03",
    "kurs_heute": 259.20001220703125,
    "rendite_seit_kauf": 115.15730852544141,
-   "haltedauer_jahre": 0.7748117727583846,
-   "rendite_pa": 168.82336912618098
+   "haltedauer_jahre": 0.7802874743326489,
+   "rendite_pa": 166.96431672173128
   },
   {
    "isin": "US8334451098",
@@ -1656,7 +1709,8 @@
     "roic": "Finanzschulden nicht ausgewiesen",
     "gewinn_wachstum": "Vorjahresgewinn fehlt oder war 0/negativ",
     "ausschuettung": "Dividende je Aktie oder Gewinn je Aktie fehlt",
-    "div_wachstum": "Dividende je Aktie fehlt"
+    "div_wachstum": "Dividende je Aktie fehlt",
+    "div_rendite": "Dividende je Aktie fehlt"
    },
    "bilanzjahr": "2025-01-31",
    "eingereicht": "2025-03-21",
@@ -1675,12 +1729,13 @@
    "gewinn_wachstum": null,
    "ausschuettung": null,
    "div_wachstum": null,
+   "div_rendite": null,
    "kurs_kauf": 277.1400146484375,
    "kurstag": "2025-11-03",
    "kurs_heute": 332.260009765625,
    "rendite_seit_kauf": 19.888862020559994,
-   "haltedauer_jahre": 0.7748117727583846,
-   "rendite_pa": 26.37896886128315
+   "haltedauer_jahre": 0.7802874743326489,
+   "rendite_pa": 26.1715098583559
   },
   {
    "isin": "CA6979001089",
@@ -1699,7 +1754,8 @@
    "luecken": {
     "gewinn_wachstum": "Vorjahresgewinn fehlt oder war 0/negativ",
     "ausschuettung": "Dividende je Aktie oder Gewinn je Aktie fehlt",
-    "div_wachstum": "Dividende je Aktie fehlt"
+    "div_wachstum": "Dividende je Aktie fehlt",
+    "div_rendite": "Dividende je Aktie fehlt"
    },
    "bilanzjahr": "2024-12-31",
    "eingereicht": "2025-02-19",
@@ -1718,12 +1774,13 @@
    "gewinn_wachstum": null,
    "ausschuettung": null,
    "div_wachstum": null,
+   "div_rendite": null,
    "kurs_kauf": 37.59000015258789,
    "kurstag": "2025-11-11",
    "kurs_heute": 73.0999984741211,
    "rendite_seit_kauf": 40.1053111588022,
-   "haltedauer_jahre": 0.7529089664613279,
-   "rendite_pa": 56.501439143420875,
+   "haltedauer_jahre": 0.758384668035592,
+   "rendite_pa": 55.99614675919877,
    "kurs_quelle": "PAAS (US-Notierung, USD)"
   },
   {
@@ -1747,7 +1804,8 @@
     "umsatz_wachstum": "Vorjahresumsatz fehlt oder war 0/negativ",
     "gewinn_wachstum": "Vorjahresgewinn fehlt oder war 0/negativ",
     "ausschuettung": "Dividende je Aktie oder Gewinn je Aktie fehlt",
-    "div_wachstum": "Dividende je Aktie fehlt"
+    "div_wachstum": "Dividende je Aktie fehlt",
+    "div_rendite": "Dividende je Aktie fehlt"
    },
    "bilanzjahr": "2025-12-31",
    "eingereicht": null,
@@ -1766,11 +1824,12 @@
    "gewinn_wachstum": null,
    "ausschuettung": null,
    "div_wachstum": null,
+   "div_rendite": null,
    "kurs_kauf": 15.960000038146973,
    "kurstag": "2026-04-14",
    "kurs_heute": 41.599998474121094,
    "rendite_seit_kauf": 160.65161888903754,
-   "haltedauer_jahre": 0.33127994524298426,
+   "haltedauer_jahre": 0.33675564681724846,
    "rendite_pa": null
   },
   {
@@ -1789,7 +1848,8 @@
    "quelle": "SEC EDGAR (echtes Einreichungsdatum)",
    "luecken": {
     "ausschuettung": "Dividende je Aktie oder Gewinn je Aktie fehlt",
-    "div_wachstum": "Dividende je Aktie fehlt"
+    "div_wachstum": "Dividende je Aktie fehlt",
+    "div_rendite": "Dividende je Aktie fehlt"
    },
    "bilanzjahr": "2025-12-31",
    "eingereicht": "2026-03-26",
@@ -1808,11 +1868,12 @@
    "gewinn_wachstum": 148.49094567404427,
    "ausschuettung": null,
    "div_wachstum": null,
+   "div_rendite": null,
    "kurs_kauf": 32.790000915527344,
    "kurstag": "2026-04-24",
    "kurs_heute": 38.290000915527344,
    "rendite_seit_kauf": -14.392513990808887,
-   "haltedauer_jahre": 0.30390143737166325,
+   "haltedauer_jahre": 0.30937713894592744,
    "rendite_pa": null,
    "split_faktor_eps": 1.0,
    "split_faktor_stueck": 1.0,
@@ -1837,7 +1898,8 @@
     "ev_ebitda": "EBITDA negativ oder nicht ableitbar",
     "gewinn_wachstum": "Vorjahresgewinn fehlt oder war 0/negativ",
     "ausschuettung": "Dividende je Aktie oder Gewinn je Aktie fehlt",
-    "div_wachstum": "Dividende je Aktie fehlt"
+    "div_wachstum": "Dividende je Aktie fehlt",
+    "div_rendite": "Dividende je Aktie fehlt"
    },
    "bilanzjahr": "2025-12-31",
    "eingereicht": "2026-01-29",
@@ -1856,11 +1918,12 @@
    "gewinn_wachstum": null,
    "ausschuettung": null,
    "div_wachstum": null,
+   "div_rendite": null,
    "kurs_kauf": 78.12000274658203,
    "kurstag": "2026-05-04",
    "kurs_heute": 74.33000183105469,
    "rendite_seit_kauf": -4.851511498049921,
-   "haltedauer_jahre": 0.27652292950034224,
+   "haltedauer_jahre": 0.28199863107460643,
    "rendite_pa": null
   },
   {
@@ -1885,7 +1948,8 @@
     "kcv": "operativer Cashflow nicht gemeldet oder negativ",
     "gewinn_wachstum": "Vorjahresgewinn fehlt oder war 0/negativ",
     "ausschuettung": "Dividende je Aktie oder Gewinn je Aktie fehlt",
-    "div_wachstum": "Dividende je Aktie fehlt"
+    "div_wachstum": "Dividende je Aktie fehlt",
+    "div_rendite": "Dividende je Aktie fehlt"
    },
    "bilanzjahr": "2025-06-29",
    "eingereicht": "2025-08-26",
@@ -1904,11 +1968,12 @@
    "gewinn_wachstum": null,
    "ausschuettung": null,
    "div_wachstum": null,
+   "div_rendite": null,
    "kurs_kauf": 35.939998626708984,
    "kurstag": "2026-05-04",
    "kurs_heute": 31.709999084472656,
    "rendite_seit_kauf": -11.76961520274734,
-   "haltedauer_jahre": 0.27652292950034224,
+   "haltedauer_jahre": 0.28199863107460643,
    "rendite_pa": null
   },
   {
@@ -1948,11 +2013,12 @@
    "gewinn_wachstum": null,
    "ausschuettung": null,
    "div_wachstum": null,
+   "div_rendite": 0.0,
    "kurs_kauf": 49.95000076293945,
    "kurstag": "2026-05-11",
    "kurs_heute": 51.970001220703125,
    "rendite_seit_kauf": 4.044044898718835,
-   "haltedauer_jahre": 0.25735797399041754,
+   "haltedauer_jahre": 0.26283367556468173,
    "rendite_pa": null
   },
   {
@@ -1975,7 +2041,8 @@
     "debt_equity": "Finanzschulden nicht getrennt ausgewiesen",
     "gewinn_wachstum": "Vorjahresgewinn fehlt oder war 0/negativ",
     "ausschuettung": "Dividende je Aktie oder Gewinn je Aktie fehlt",
-    "div_wachstum": "Dividende je Aktie fehlt"
+    "div_wachstum": "Dividende je Aktie fehlt",
+    "div_rendite": "Dividende je Aktie fehlt"
    },
    "bilanzjahr": "2025-12-31",
    "eingereicht": "2026-03-06",
@@ -1994,11 +2061,12 @@
    "gewinn_wachstum": null,
    "ausschuettung": null,
    "div_wachstum": null,
+   "div_rendite": null,
    "kurs_kauf": 4.690000057220459,
    "kurstag": "2026-05-11",
    "kurs_heute": 4.639999866485596,
    "rendite_seit_kauf": -1.0661021348578825,
-   "haltedauer_jahre": 0.25735797399041754,
+   "haltedauer_jahre": 0.26283367556468173,
    "rendite_pa": null
   },
   {
@@ -2021,7 +2089,8 @@
     "kcv": "operativer Cashflow nicht gemeldet oder negativ",
     "gewinn_wachstum": "Vorjahresgewinn fehlt oder war 0/negativ",
     "ausschuettung": "Dividende je Aktie oder Gewinn je Aktie fehlt",
-    "div_wachstum": "Dividende je Aktie fehlt"
+    "div_wachstum": "Dividende je Aktie fehlt",
+    "div_rendite": "Dividende je Aktie fehlt"
    },
    "bilanzjahr": "2025-12-31",
    "eingereicht": "2026-03-27",
@@ -2040,11 +2109,12 @@
    "gewinn_wachstum": null,
    "ausschuettung": null,
    "div_wachstum": null,
+   "div_rendite": null,
    "kurs_kauf": 20.459999084472656,
    "kurstag": "2026-05-20",
    "kurs_heute": 13.079999923706055,
    "rendite_seit_kauf": -36.07037874389434,
-   "haltedauer_jahre": 0.2327173169062286,
+   "haltedauer_jahre": 0.23819301848049282,
    "rendite_pa": null,
    "split_faktor_eps": 1.0,
    "split_faktor_stueck": 1.0
@@ -2085,11 +2155,12 @@
    "gewinn_wachstum": 94.90084985835693,
    "ausschuettung": 27.145969498910677,
    "div_wachstum": 15.370370370370367,
+   "div_rendite": 0.5752963974424888,
    "kurs_kauf": 1082.9200439453125,
    "kurstag": "2026-05-27",
    "kurs_heute": 1220.280029296875,
    "rendite_seit_kauf": 12.684222267336587,
-   "haltedauer_jahre": 0.2135523613963039,
+   "haltedauer_jahre": 0.2190280629705681,
    "rendite_pa": null,
    "split_faktor_eps": 1.0,
    "split_faktor_stueck": 1.0
@@ -2123,7 +2194,8 @@
     "umsatz_wachstum": "Vorjahresumsatz fehlt oder war 0/negativ",
     "gewinn_wachstum": "Vorjahresgewinn fehlt oder war 0/negativ",
     "ausschuettung": "Dividende je Aktie oder Gewinn je Aktie fehlt",
-    "div_wachstum": "Dividende je Aktie fehlt"
+    "div_wachstum": "Dividende je Aktie fehlt",
+    "div_rendite": "Dividende je Aktie fehlt"
    },
    "bilanzjahr": "2025-12-31",
    "eingereicht": "2026-02-25",
@@ -2142,11 +2214,12 @@
    "gewinn_wachstum": null,
    "ausschuettung": null,
    "div_wachstum": null,
+   "div_rendite": null,
    "kurs_kauf": 160.05999755859375,
    "kurstag": "2026-06-15",
    "kurs_heute": 205.25999450683594,
    "rendite_seit_kauf": 28.239408745271067,
-   "haltedauer_jahre": 0.16153319644079397,
+   "haltedauer_jahre": 0.16700889801505817,
    "rendite_pa": null
   },
   {
@@ -2184,11 +2257,12 @@
    "gewinn_wachstum": 29.268292682926834,
    "ausschuettung": 24.193548387096776,
    "div_wachstum": 17.97752808988764,
+   "div_rendite": 0.4589762557985832,
    "kurs_kauf": 457.5400085449219,
    "kurstag": "2026-07-14",
    "kurs_heute": 484.5,
    "rendite_seit_kauf": 6.067362522971598,
-   "haltedauer_jahre": 0.08213552361396304,
+   "haltedauer_jahre": 0.08761122518822724,
    "rendite_pa": null,
    "split_faktor_eps": 1.0,
    "split_faktor_stueck": 1.0
@@ -2227,11 +2301,12 @@
    "gewinn_wachstum": 32.01422321660441,
    "ausschuettung": 7.678075855689176,
    "div_wachstum": 38.33333333333333,
+   "div_rendite": 0.21978022333227065,
    "kurs_kauf": 377.6499938964844,
    "kurstag": "2026-08-04",
    "kurs_heute": 343.5400085449219,
    "rendite_seit_kauf": -9.032168913767336,
-   "haltedauer_jahre": 0.024640657084188913,
+   "haltedauer_jahre": 0.030116358658453114,
    "rendite_pa": null,
    "split_faktor_eps": 1.0,
    "split_faktor_stueck": 1.0
@@ -2269,7 +2344,8 @@
    "umsatz_wachstum": null,
    "gewinn_wachstum": null,
    "ausschuettung": null,
-   "div_wachstum": null
+   "div_wachstum": null,
+   "div_rendite": null
   },
   {
    "isin": "US84615Q1031",
@@ -2304,7 +2380,8 @@
    "umsatz_wachstum": null,
    "gewinn_wachstum": null,
    "ausschuettung": null,
-   "div_wachstum": null
+   "div_wachstum": null,
+   "div_rendite": null
   },
   {
    "isin": "DE000TKMS001",
@@ -2340,11 +2417,12 @@
    "gewinn_wachstum": null,
    "ausschuettung": null,
    "div_wachstum": null,
+   "div_rendite": null,
    "kurs_kauf": 89.5999984741211,
    "kurstag": "2026-08-04",
    "kurs_heute": 86.80000305175781,
    "rendite_seit_kauf": -3.1249949442487934,
-   "haltedauer_jahre": 0.024640657084188913,
+   "haltedauer_jahre": 0.030116358658453114,
    "rendite_pa": null
   },
   {
@@ -2378,7 +2456,8 @@
    "umsatz_wachstum": null,
    "gewinn_wachstum": null,
    "ausschuettung": null,
-   "div_wachstum": null
+   "div_wachstum": null,
+   "div_rendite": null
   },
   {
    "isin": "LU0274211480",
@@ -2411,7 +2490,8 @@
    "umsatz_wachstum": null,
    "gewinn_wachstum": null,
    "ausschuettung": null,
-   "div_wachstum": null
+   "div_wachstum": null,
+   "div_rendite": null
   },
   {
    "isin": "DE0005664809",
@@ -2444,7 +2524,8 @@
    "umsatz_wachstum": null,
    "gewinn_wachstum": null,
    "ausschuettung": null,
-   "div_wachstum": null
+   "div_wachstum": null,
+   "div_rendite": null
   },
   {
    "isin": "DE000A0ETBQ4",
@@ -2477,7 +2558,8 @@
    "umsatz_wachstum": null,
    "gewinn_wachstum": null,
    "ausschuettung": null,
-   "div_wachstum": null
+   "div_wachstum": null,
+   "div_rendite": null
   },
   {
    "isin": "US7960502018",
@@ -2510,7 +2592,8 @@
    "umsatz_wachstum": null,
    "gewinn_wachstum": null,
    "ausschuettung": null,
-   "div_wachstum": null
+   "div_wachstum": null,
+   "div_rendite": null
   },
   {
    "isin": "DE000ENER6Y0",
@@ -2543,7 +2626,8 @@
    "umsatz_wachstum": null,
    "gewinn_wachstum": null,
    "ausschuettung": null,
-   "div_wachstum": null
+   "div_wachstum": null,
+   "div_rendite": null
   },
   {
    "isin": "US8825081040",
@@ -2576,7 +2660,8 @@
    "umsatz_wachstum": null,
    "gewinn_wachstum": null,
    "ausschuettung": null,
-   "div_wachstum": null
+   "div_wachstum": null,
+   "div_rendite": null
   },
   {
    "isin": "DE0007507501",
@@ -2609,7 +2694,8 @@
    "umsatz_wachstum": null,
    "gewinn_wachstum": null,
    "ausschuettung": null,
-   "div_wachstum": null
+   "div_wachstum": null,
+   "div_rendite": null
   },
   {
    "isin": "DE0005933923",
@@ -2642,7 +2728,8 @@
    "umsatz_wachstum": null,
    "gewinn_wachstum": null,
    "ausschuettung": null,
-   "div_wachstum": null
+   "div_wachstum": null,
+   "div_rendite": null
   },
   {
    "isin": "DE0005933972",
@@ -2675,7 +2762,8 @@
    "umsatz_wachstum": null,
    "gewinn_wachstum": null,
    "ausschuettung": null,
-   "div_wachstum": null
+   "div_wachstum": null,
+   "div_rendite": null
   }
  ]
 }

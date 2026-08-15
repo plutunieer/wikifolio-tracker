@@ -6,10 +6,12 @@ wikifolio nachschaut. Laeuft nur auf 127.0.0.1, also nicht im WLAN sichtbar.
 """
 from __future__ import annotations
 
+import json
 import logging
 import threading
 import time
 from datetime import datetime, timezone
+from pathlib import Path
 from zoneinfo import ZoneInfo
 
 from flask import Flask, abort, jsonify, redirect, render_template, request, url_for
@@ -20,6 +22,9 @@ import wikifolio as wf
 PORT = 8793
 app = Flask(__name__)
 log = logging.getLogger("tracker")
+
+# Strang B (Aktien-Analyse) liest hier nur mit - siehe /analyse weiter unten.
+ANALYSE_DATEN = Path(__file__).resolve().parent / "analyse" / "daten"
 
 # Nur diese Adressen duerfen die App ansprechen. Schuetzt gegen "DNS-Rebinding":
 # eine fremde Webseite koennte sonst per Umweg localhost:8793 auslesen.
@@ -196,6 +201,58 @@ def seite_portfolios():
         gewaehlt=gewaehlt,
         positionen=db.positionen_lesen(gewaehlt) if gewaehlt else [],
         kopf=_kopfdaten(),
+    )
+
+
+# Kennzahl, Kurzname, Nachkommastellen - Reihenfolge wie im Kennzahlen-Katalog.
+# Werte selbst kommen aus Strang B (analyse/), diese Route liest nur mit.
+KENNZAHLEN_ANALYSE = [
+    ("kgv", "KGV", 1), ("kbv", "KBV", 2), ("kuv", "KUV", 2), ("kcv", "KCV", 1),
+    ("ev_ebitda", "EV/EBITDA", 1), ("div_rendite", "Div.-Rendite %", 1),
+    ("roic", "ROIC %", 1), ("ebit_marge", "EBIT-Marge %", 1),
+    ("umsatz_wachstum", "Umsatzwachstum %", 1), ("gewinn_wachstum", "Gewinnwachstum %", 1),
+    ("ek_quote", "EK-Quote %", 1), ("debt_equity", "Schulden/EK %", 0),
+    ("zinsdeckung", "Zinsdeckung", 1), ("current_ratio", "Liquidität", 2),
+    ("ausschuettung", "Ausschüttung %", 1), ("div_wachstum", "Div.-Wachstum %", 1),
+]
+
+
+@app.route("/analyse")
+def seite_analyse():
+    """
+    Strang B (Aktien-Analyse) angezeigt: Kennzahlen zum Kaufzeitpunkt aller
+    analysierten Aktien, darunter die daraus empfohlenen Werte je Kennzahl.
+    Nur-Lese-Ansicht auf analyse/daten/*.json - kein Knopf loest hier etwas aus.
+    """
+    def laden(datei):
+        p = ANALYSE_DATEN / datei
+        if not p.exists():
+            return None
+        try:
+            return json.load(open(p, encoding="utf-8"))
+        except (json.JSONDecodeError, OSError):
+            # Strang B laeuft unabhaengig als eigene Skript-Pipeline - eine kaputte
+            # oder halb geschriebene Datei darf die ganze Tracker-App nicht mit
+            # 500 abschiessen, nur diese eine Seite leer/mit Hinweis zeigen.
+            log.exception("Analyse-Datei nicht lesbar: %s", p)
+            return None
+
+    kz = laden("kaufzeitpunkt.json")
+    gw = laden("grenzwerte.json")
+    aktien = [a for a in (kz or {}).get("aktien", []) if a.get("bilanzjahr")]
+    aktien.sort(key=lambda a: a.get("name") or "")
+
+    return render_template(
+        "analyse.html",
+        seite="analyse",
+        kopf=_kopfdaten(),
+        aktien=aktien,
+        kennzahlen=KENNZAHLEN_ANALYSE,
+        stand_kaufzeitpunkt=(kz or {}).get("stand"),
+        empfehlungen=(gw or {}).get("kennzahlen", []),
+        stand_grenzwerte=(gw or {}).get("stand"),
+        kz_fehlt=kz is None,
+        gw_fehlt=gw is None,
     )
 
 

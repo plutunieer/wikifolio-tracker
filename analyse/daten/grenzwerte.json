@@ -1,0 +1,183 @@
+{
+ "stand": "2026-08-15",
+ "quelle": "wikifolio-Kaufzeitpunkt-Tabelle (39 Aktien)",
+ "n_aktien": 39,
+ "kennzahlen": [
+  {
+   "name": "kgv",
+   "anzeige": "KGV",
+   "einheit": "",
+   "kategorie": "Bewertung",
+   "n": 25,
+   "empfehlung": 38.0,
+   "richtung": "niedrig",
+   "richtung_symbol": "<",
+   "richtung_text": "kleiner als"
+  },
+  {
+   "name": "kbv",
+   "anzeige": "KBV",
+   "einheit": "",
+   "kategorie": "Bewertung",
+   "n": 36,
+   "empfehlung": 8.857669786515755,
+   "richtung": "niedrig",
+   "richtung_symbol": "<",
+   "richtung_text": "kleiner als"
+  },
+  {
+   "name": "kuv",
+   "anzeige": "KUV",
+   "einheit": "",
+   "kategorie": "Bewertung",
+   "n": 37,
+   "empfehlung": 5.579676118863597,
+   "richtung": "niedrig",
+   "richtung_symbol": "<",
+   "richtung_text": "kleiner als"
+  },
+  {
+   "name": "kcv",
+   "anzeige": "KCV",
+   "einheit": "",
+   "kategorie": "Bewertung",
+   "n": 28,
+   "empfehlung": 20.447668047325436,
+   "richtung": "niedrig",
+   "richtung_symbol": "<",
+   "richtung_text": "kleiner als"
+  },
+  {
+   "name": "ev_ebitda",
+   "anzeige": "EV/EBITDA",
+   "einheit": "",
+   "kategorie": "Bewertung",
+   "n": 23,
+   "empfehlung": 18.887328032180545,
+   "richtung": "niedrig",
+   "richtung_symbol": "<",
+   "richtung_text": "kleiner als"
+  },
+  {
+   "name": "div_rendite",
+   "anzeige": "Dividendenrendite",
+   "einheit": "%",
+   "kategorie": "Bewertung",
+   "n": 13,
+   "empfehlung": 0.9175711461564626,
+   "richtung": null,
+   "richtung_symbol": "≈",
+   "richtung_text": "nahe dran an"
+  },
+  {
+   "name": "roic",
+   "anzeige": "ROIC",
+   "einheit": "%",
+   "kategorie": "Rentabilität",
+   "n": 35,
+   "empfehlung": 9.559705951296078,
+   "richtung": "hoch",
+   "richtung_symbol": ">",
+   "richtung_text": "größer als"
+  },
+  {
+   "name": "ebit_marge",
+   "anzeige": "EBIT-Marge",
+   "einheit": "%",
+   "kategorie": "Rentabilität",
+   "n": 37,
+   "empfehlung": 12.94647225755945,
+   "richtung": "hoch",
+   "richtung_symbol": ">",
+   "richtung_text": "größer als"
+  },
+  {
+   "name": "umsatz_wachstum",
+   "anzeige": "Umsatzwachstum",
+   "einheit": "%",
+   "kategorie": "Wachstum",
+   "n": 32,
+   "empfehlung": 20.256757750000574,
+   "richtung": "hoch",
+   "richtung_symbol": ">",
+   "richtung_text": "größer als"
+  },
+  {
+   "name": "gewinn_wachstum",
+   "anzeige": "Gewinnwachstum",
+   "einheit": "%",
+   "kategorie": "Wachstum",
+   "n": 22,
+   "empfehlung": 24.6964425017645,
+   "richtung": "hoch",
+   "richtung_symbol": ">",
+   "richtung_text": "größer als"
+  },
+  {
+   "name": "ek_quote",
+   "anzeige": "EK-Quote",
+   "einheit": "%",
+   "kategorie": "Stabilität",
+   "n": 39,
+   "empfehlung": 48.708316179497736,
+   "richtung": "hoch",
+   "richtung_symbol": ">",
+   "richtung_text": "größer als"
+  },
+  {
+   "name": "debt_equity",
+   "anzeige": "Schulden/EK",
+   "einheit": "%",
+   "kategorie": "Stabilität",
+   "n": 31,
+   "empfehlung": 35.29934478180806,
+   "richtung": "niedrig",
+   "richtung_symbol": "<",
+   "richtung_text": "kleiner als"
+  },
+  {
+   "name": "zinsdeckung",
+   "anzeige": "Zinsdeckung",
+   "einheit": "",
+   "kategorie": "Stabilität",
+   "n": 32,
+   "empfehlung": 9.673058631963919,
+   "richtung": "hoch",
+   "richtung_symbol": ">",
+   "richtung_text": "größer als"
+  },
+  {
+   "name": "current_ratio",
+   "anzeige": "Liquidität",
+   "einheit": "",
+   "kategorie": "Stabilität",
+   "n": 39,
+   "empfehlung": 1.6247204716405774,
+   "richtung": "hoch",
+   "richtung_symbol": ">",
+   "richtung_text": "größer als"
+  },
+  {
+   "name": "ausschuettung",
+   "anzeige": "Ausschüttungsquote",
+   "einheit": "%",
+   "kategorie": "Dividende",
+   "n": 12,
+   "empfehlung": 37.7162869301407,
+   "richtung": null,
+   "richtung_symbol": "≈",
+   "richtung_text": "nahe dran an"
+  },
+  {
+   "name": "div_wachstum",
+   "anzeige": "Dividendenwachstum",
+   "einheit": "%",
+   "kategorie": "Dividende",
+   "n": 12,
+   "empfehlung": 9.195804195804204,
+   "richtung": "hoch",
+   "richtung_symbol": ">",
+   "richtung_text": "größer als"
+  }
+ ]
+}
